@@ -281,3 +281,17 @@ body {
     box-shadow: var(--cb-shadow-hover);
     transform: translateY(-4px);
 }
+
+/* Forgot Password - OTP input */
+.fp-otp {
+    font-size: 1.5rem;
+    letter-spacing: .6rem;
+    font-weight: 700;
+}
+.forgot-pass {
+    color: var(--cb-main);
+}
+.forgot-pass:hover {
+    color: var(--cb-primary-dark);
+    text-decoration: underline;
+}

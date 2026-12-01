@@ -126,6 +126,10 @@
                         <li class="nav-item">
                             <a class="nav-link hvr-underline-from-center" href="contact.html">ទំនាក់ទំនង</a>
                         </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link hvr-underline-from-center" href="about.html">អំពីយើង</a>
+                        </li>
                     </ul>
 
                     <div class="nav-actions d-flex align-items-center gap-3">
@@ -234,7 +238,7 @@
                                         class="fa-solid fa-gear me-3 fg-secondary"></i>ការកំណត់</a>
                                 <a class="menu-item" href="#" data-theme-toggle><i class="fa-solid fa-moon me-3 fg-secondary"></i><span>ងងឹត (Dark mode)</span></a>
                                 <hr class="menu-divider">
-                                <a class="menu-item" href="index.html">
+                                <a class="menu-item" href="#" data-bs-toggle="dialog" data-bs-target="#logoutDialog">
                                 <i  class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
                             </div>
                         </div>
@@ -728,6 +732,7 @@
                         <li class="mb-3"><a href="Home-Page.html#featured-section">ស្វែងរកការងារ</a></li>
                         <li class="mb-3"><a href="schorlarship.html">អាហារូបករណ៍</a></li>
                         <li class="mb-3"><a href="Cv-Cover-letter.html">ធនធាន CV</a></li>
+                        <li class="mb-3"><a href="about.html">អំពីយើង</a></li>
                     </ul>
                 </div>
 
@@ -767,6 +772,32 @@
             </div>
         </div>
     </footer>
+
+    <!-- Logout confirmation -->
+    <dialog class="dialog rounded-6 border-0" id="logoutDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4" style="font-size:2.6rem;color:#dc3545"><i class="fa-solid fa-right-from-bracket"></i></div>
+            <h4 class="fw-bold mb-3">តើអ្នកប្រាកដថាចង់ចាកចេញមែនទេ?</h4>
+            <p class="fg-secondary small mb-7">អ្នកនឹងត្រូវចូលប្រើប្រាស់ម្តងទៀត ដើម្បីបន្តប្រើគណនីរបស់អ្នក។</p>
+            <div class="d-flex gap-3 justify-content-center">
+                <button type="button" class="btn-outline theme-secondary rounded-5 py-3 px-6 fw-bold"
+                    data-bs-dismiss="dialog">បោះបង់</button>
+                <button type="button" class="btn-solid theme-danger rounded-5 py-3 px-6 fw-bold"
+                    data-bs-toggle="dialog" data-bs-target="#logoutSuccessDialog" data-bs-dismiss="dialog">ចាកចេញ</button>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Logout success -->
+    <dialog class="dialog rounded-6 border-0" id="logoutSuccessDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4 text-success" style="font-size:3rem"><i class="fa-solid fa-circle-check"></i></div>
+            <h4 class="fw-bold mb-3">ចាកចេញបានជោគជ័យ!</h4>
+            <p class="fg-secondary small mb-7">អ្នកបានចាកចេញពីគណនីរបស់អ្នករួចរាល់។ ជួបគ្នាម្តងទៀត!</p>
+            <a href="index.html" class="btn-solid theme-primary rounded-5 py-3 px-6 fw-bold"
+                style="text-decoration:none">ទៅទំព័រដើម</a>
+        </div>
+    </dialog>
 
     <script type="module">
         import * as bootstrap from './assets/vendor/bootstrap/js/bootstrap.bundle.js';

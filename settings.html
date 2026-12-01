@@ -128,6 +128,10 @@
                         <li class="nav-item">
                             <a class="nav-link hvr-underline-from-center" href="contact.html">ទំនាក់ទំនង</a>
                         </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link hvr-underline-from-center" href="about.html">អំពីយើង</a>
+                        </li>
                     </ul>
 
                     <div class="nav-actions d-flex align-items-center gap-3">
@@ -236,7 +240,7 @@
                                         class="fa-solid fa-gear me-3 fg-secondary"></i>ការកំណត់</a>
                                 <a class="menu-item" href="#" data-theme-toggle><i class="fa-solid fa-moon me-3 fg-secondary"></i><span>ងងឹត (Dark mode)</span></a>
                                 <hr class="menu-divider">
-                                <a class="menu-item" href="index.html">
+                                <a class="menu-item" href="#" data-bs-toggle="dialog" data-bs-target="#logoutDialog">
                                 <i  class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
                             </div>
                         </div>
@@ -322,8 +326,8 @@
               <h4 style="color:#dc3545"><i class="fa-solid fa-triangle-exclamation"></i>តំបន់គ្រោះថ្នាក់</h4>
               <p class="sub">សកម្មភាពទាំងនេះមិនអាចត្រឡប់វិញបានទេ។</p>
               <div class="d-flex flex-wrap gap-3">
-                <a class="sbtn o" href="index.html" style="text-decoration:none"><i class="fa-solid fa-right-from-bracket me-2"></i>ចាកចេញ</a>
-                <button class="sbtn d" type="button" id="openDelete"><i class="fa-regular fa-trash-can me-2"></i>លុបគណនី</button>
+                <a class="sbtn o" href="#" data-bs-toggle="dialog" data-bs-target="#logoutDialog" style="text-decoration:none"><i class="fa-solid fa-right-from-bracket me-2"></i>ចាកចេញ</a>
+                <button class="sbtn d" type="button" data-bs-toggle="dialog" data-bs-target="#deleteDialog"><i class="fa-regular fa-trash-can me-2"></i>លុបគណនី</button>
               </div>
             </section>
           </div>
@@ -331,13 +335,30 @@
       </div>
     </main>
 
-    <dialog class="confirm" id="deleteDialog" data-bs-theme="light">
-      <h4 class="mb-2">លុបគណនីរបស់អ្នក?</h4>
-      <p class="mb-4" style="color:#6c757d">ទិន្នន័យកំណត់ទាំងអស់នឹងត្រូវលុបចេញពីឧបករណ៍នេះ ហើយអ្នកនឹងត្រូវចាកចេញ។</p>
-      <div class="d-flex gap-3 justify-content-end">
-        <button class="sbtn o" type="button" id="cancelDelete">បោះបង់</button>
-        <button class="sbtn d" type="button" id="confirmDelete">លុបគណនី</button>
-      </div>
+    <!-- Delete account confirmation -->
+    <dialog class="dialog rounded-6 border-0" id="deleteDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4" style="font-size:2.6rem;color:#dc3545"><i class="fa-solid fa-triangle-exclamation"></i></div>
+            <h4 class="fw-bold mb-3">តើអ្នកប្រាកដថាចង់លុបគណនីមែនទេ?</h4>
+            <p class="fg-secondary small mb-7">សកម្មភាពនេះមិនអាចត្រឡប់វិញបានទេ។ ទិន្នន័យកំណត់ទាំងអស់នឹងត្រូវលុបចេញពីឧបករណ៍នេះ ហើយអ្នកនឹងត្រូវចាកចេញ។</p>
+            <div class="d-flex gap-3 justify-content-center">
+                <button type="button" class="btn-outline theme-secondary rounded-5 py-3 px-6 fw-bold"
+                    data-bs-dismiss="dialog">បោះបង់</button>
+                <button type="button" class="btn-solid theme-danger rounded-5 py-3 px-6 fw-bold"
+                    data-bs-toggle="dialog" data-bs-target="#deleteSuccessDialog" data-bs-dismiss="dialog">លុបគណនី</button>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Delete success -->
+    <dialog class="dialog rounded-6 border-0" id="deleteSuccessDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4 text-success" style="font-size:3rem"><i class="fa-solid fa-circle-check"></i></div>
+            <h4 class="fw-bold mb-3">លុបគណនីបានជោគជ័យ!</h4>
+            <p class="fg-secondary small mb-7">គណនីរបស់អ្នកត្រូវបានលុបរួចរាល់។ សូមអរគុណដែលបានប្រើប្រាស់ CareerBridge។</p>
+            <a href="index.html" class="btn-solid theme-primary rounded-5 py-3 px-6 fw-bold"
+                style="text-decoration:none">ទៅទំព័រដើម</a>
+        </div>
     </dialog>
     <div class="toast-s" id="toast" role="status" aria-live="polite">បានរក្សាទុក ✓</div>
 
@@ -369,6 +390,7 @@
                         <li class="mb-3"><a href="Home-Page.html#featured-section">ស្វែងរកការងារ</a></li>
                         <li class="mb-3"><a href="schorlarship.html">អាហារូបករណ៍</a></li>
                         <li class="mb-3"><a href="Cv-Cover-letter.html">ធនធាន CV</a></li>
+                        <li class="mb-3"><a href="about.html">អំពីយើង</a></li>
                     </ul>
                 </div>
 
@@ -409,11 +431,37 @@
         </div>
     </footer>
 
+    <!-- Logout confirmation -->
+    <dialog class="dialog rounded-6 border-0" id="logoutDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4" style="font-size:2.6rem;color:#dc3545"><i class="fa-solid fa-right-from-bracket"></i></div>
+            <h4 class="fw-bold mb-3">តើអ្នកប្រាកដថាចង់ចាកចេញមែនទេ?</h4>
+            <p class="fg-secondary small mb-7">អ្នកនឹងត្រូវចូលប្រើប្រាស់ម្តងទៀត ដើម្បីបន្តប្រើគណនីរបស់អ្នក។</p>
+            <div class="d-flex gap-3 justify-content-center">
+                <button type="button" class="btn-outline theme-secondary rounded-5 py-3 px-6 fw-bold"
+                    data-bs-dismiss="dialog">បោះបង់</button>
+                <button type="button" class="btn-solid theme-danger rounded-5 py-3 px-6 fw-bold"
+                    data-bs-toggle="dialog" data-bs-target="#logoutSuccessDialog" data-bs-dismiss="dialog">ចាកចេញ</button>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Logout success -->
+    <dialog class="dialog rounded-6 border-0" id="logoutSuccessDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4 text-success" style="font-size:3rem"><i class="fa-solid fa-circle-check"></i></div>
+            <h4 class="fw-bold mb-3">ចាកចេញបានជោគជ័យ!</h4>
+            <p class="fg-secondary small mb-7">អ្នកបានចាកចេញពីគណនីរបស់អ្នករួចរាល់។ ជួបគ្នាម្តងទៀត!</p>
+            <a href="index.html" class="btn-solid theme-primary rounded-5 py-3 px-6 fw-bold"
+                style="text-decoration:none">ទៅទំព័រដើម</a>
+        </div>
+    </dialog>
+
     <script type="module">
         import * as bootstrap from './assets/vendor/bootstrap/js/bootstrap.bundle.js';
         window.bootstrap = bootstrap;
     </script>
-    <script>
+    <!-- <script>
     (function () {
       var K = 'cb-settings';
       function load() { try { return JSON.parse(localStorage.getItem(K)) || {}; } catch (e) { return {}; } }
@@ -437,14 +485,6 @@
         save(data); say('បានរក្សាទុកគណនី ✓');
       });
 
-      var dlg = document.getElementById('deleteDialog');
-      document.getElementById('openDelete').addEventListener('click', function () { dlg.showModal(); });
-      document.getElementById('cancelDelete').addEventListener('click', function () { dlg.close(); });
-      document.getElementById('confirmDelete').addEventListener('click', function () {
-        try { localStorage.removeItem(K); } catch (e) {}
-        location.href = 'index.html';
-      });
-
       // highlight the side link of the section in view
       var links = document.querySelectorAll('.settings-side a');
       var io = new IntersectionObserver(function (es) {
@@ -452,7 +492,7 @@
       }, { rootMargin: '-30% 0px -60% 0px' });
       document.querySelectorAll('.settings-card').forEach(function (s) { io.observe(s); });
     })();
-    </script>
+    </script> -->
 </body>
 
 </html>
