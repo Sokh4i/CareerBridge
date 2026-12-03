@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html lang="km">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>អំពីយើង | CareerBridge</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Kantumruy+Pro:wght@100..700&display=swap"
+        rel="stylesheet">
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="assets/vendor/Bootstrap/css/bootstrap.min.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+    <!-- Existing CSS -->
+    <link rel="stylesheet" href="assets/css/navbar-footer.css">
+    <link rel="stylesheet" href="assets/css/about.css">
+    <!-- hover -->
+    <link rel="stylesheet" href="assets/css/hover.css">
+</head>
+
+<body>
+
+    <!-- Top Announcement Bar -->
+    <div class="top-bar py-3">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <span class="badge theme-warning me-3">NEW</span>
+                <small>វេទិកាការងារ & អាហារូបករណ៍លេខ១ សម្រាប់និស្សិតកម្ពុជា 🎓</small>
+            </div>
+            <div class="d-none md:d-block">
+                <small><i class="fa-solid fa-graduation-cap me-1"></i> CareerBridge</small>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Navigation Bar -->
+    <nav class="navbar lg:navbar-expand sticky-top border-bottom">
+        <div class="container">
+            <!-- Brand Logo -->
+            <a class="navbar-brand d-flex align-items-center" href="Home-Page.html">
+                <img class="logo" src="assets/img/Logo head.png" alt="CareerBridge">
+            </a>
+
+            <!-- Mobile Toggle (now opens a Drawer instead of Collapse) -->
+            <button class="btn-icon navbar-toggler border border-1" type="button" data-bs-toggle="drawer"
+                data-bs-target="#navbarMain" data-bs-theme="light" aria-controls="navbarMain" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+
+            <!-- Nav Links (Drawer on mobile, inline from lg up) -->
+            <dialog class="drawer drawer-end" tabindex="-1" id="navbarMain" aria-labelledby="navbarMainLabel"
+                data-bs-theme="light">
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="navbarMainLabel">CareerBridge</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                </div>
+
+                <div class="drawer-body">
+                    <ul class="navbar-nav m-auto lg:mb-0 mb-3 lg:align-items-center ">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="Home-Page.html">ទំព័រដើម</a>
+                        </li>
+
+                        <!-- Jobs Menu -->
+                        <li class="nav-item">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu"
+                                aria-expanded="false">
+                                ការងារ (Jobs) <i class="fa-solid fa-chevron-down ms-1 small"></i>
+                            </button>
+                            <div class="menu" data-bs-theme="light">
+                                <a class="menu-item" href="Internship.html"><i
+                                        class="fa-solid fa-user-graduate me-3 fg-info hat"></i>ការងារហាត់ការ
+                                    (Internship)</a>
+                                <a class="menu-item" href="part-time.html"><i
+                                        class="fa-solid fa-clock me-3 fg-warning"></i>ការងារភាគម៉ោង (Part-time)</a>
+                                <a class="menu-item" href="Home-Page.html#featured-section"><i
+                                        class="fa-solid fa-briefcase me-3 fg-success"></i>ការងារពេញម៉ោង
+                                    (Full-time)</a>
+
+                            </div>
+                        </li>
+
+                        <!-- Scholarships Menu -->
+                        <li class="nav-item">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu"
+                                aria-expanded="false">
+                                អាហារូបករណ៍ <i class="fa-solid fa-chevron-down ms-1 small"></i>
+                            </button>
+                            <div class="menu" data-bs-theme="light">
+                                <a class="menu-item" href="local.html"><i
+                                        class="fa-solid fa-flag me-3 fg-danger"></i>អាហារូបករណ៍ក្នុងប្រទេស (Local)</a>
+                                <a class="menu-item" href="international.html"><i
+                                        class="fa-solid fa-globe me-3 fg-primary"></i>អាហារូបករណ៍ក្រៅប្រទេស
+                                    (International)</a>
+
+                            </div>
+                        </li>
+
+                        <!-- Career Resources Menu -->
+                        <li class="nav-item">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu"
+                                aria-expanded="false">
+                                ឯកសារផ្សេងៗ <i class="fa-solid fa-chevron-down ms-1 small"></i>
+                            </button>
+                            <div class="menu" data-bs-theme="light">
+                                <a class="menu-item" href="Cv-Cover-letter.html"><i
+                                        class="fa-solid fa-file-lines me-3 fg-primary"></i>គន្លឹះសរសេរ CV &
+                                    ពាក្យការងារ</a>
+                                <a class="menu-item" href="Cv-Cover-letter.html"><i
+                                        class="fa-solid fa-download me-3 fg-success"></i>ទាញយក CV Templates
+                                    ឥតគិតថ្លៃ</a>
+                                <a class="menu-item" href="Home-Page.html#resources-section"><i
+                                        class="fa-solid fa-comments me-3 fg-warning"></i>គន្លឹះសម្ភាសន៍ការងារ</a>
+
+                            </div>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link hvr-underline-from-center" href="contact.html">ទំនាក់ទំនង</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link hvr-underline-from-center active" aria-current="page"
+                                href="about.html">អំពីយើង</a>
+                        </li>
+                    </ul>
+
+                    <div class="nav-actions d-flex align-items-center gap-3">
+                        <!-- Notification Bell Menu -->
+                        <div class="position-relative d-flex align-items-center gap-3">
+                            <button type="button"
+                                class="btn-text theme-secondary btn-icon nav-noti-btn position-relative"
+                                id="notificationDropdown" data-bs-toggle="menu" data-bs-placement="bottom-end"
+                                title="ការជូនដំណឹង" aria-label="ការជូនដំណឹង">
+                                <i class="fa-regular fa-bell fs-lg"></i>
+                                <span
+                                    class="position-absolute top-0 start-100 translate-middle badge theme-danger rounded-pill shadow-sm"
+                                    id="notiBadge">
+                                    3
+                                    <span class="visually-hidden">unread notifications</span>
+                                </span>
+                            </button>
+
+                            <div class="menu noti-menu shadow-lg" aria-labelledby="notificationDropdown">
+                                <div
+                                    class="noti-header d-flex justify-content-between align-items-center bg-1 p-5 border-bottom">
+                                    <h6 class="m-0 fw-bold fg-1 fs-md">
+                                        <i class="fa-solid fa-bell fg-primary me-3"></i>ការជូនដំណឹង (Notifications)
+                                    </h6>
+                                </div>
+
+                                <div class="noti-list">
+                                    <!-- Alert 1: Application Sent -->
+                                    <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5"
+                                        href="#">
+                                        <div
+                                            class="noti-icon bg-subtle-success fg-emphasis-success rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
+                                            <i class="fa-solid fa-circle-check fs-md"></i>
+                                        </div>
+                                        <div class="flex-grow-1 text-wrap">
+                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                                <strong class="fg-1 small">ដាក់ពាក្យជោគជ័យ</strong>
+                                                <span class="fg-2 noti-time">10 នាទីមុន</span>
+                                            </div>
+                                            <p class="mb-0 fg-2 small lh-sm">
+                                                ការដាក់ពាក្យរបស់អ្នកសម្រាប់ <strong>Junior Web Developer</strong>
+                                                ត្រូវបានបញ្ជូនជោគជ័យ។
+                                            </p>
+                                        </div>
+                                    </a>
+
+                                    <!-- Alert 2: CV Status / Interview Alert -->
+                                    <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5"
+                                        href="#">
+                                        <div
+                                            class="noti-icon bg-subtle-primary fg-emphasis-primary rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
+                                            <i class="fa-solid fa-user-tie fs-md"></i>
+                                        </div>
+                                        <div class="flex-grow-1 text-wrap">
+                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                                <strong class="fg-1 small">កំពុងពិនិត្យ CV / ហៅសម្ភាសន៍</strong>
+                                                <span class="fg-2 noti-time">2 ម៉ោងមុន</span>
+                                            </div>
+                                            <p class="mb-0 fg-2 small lh-sm">
+                                                ធនាគារ <strong>ABA Bank</strong> បានពិនិត្យ CV របស់អ្នក
+                                                និងបានអញ្ជើញអ្នកចូលរួមសម្ភាសន៍។
+                                            </p>
+                                        </div>
+                                    </a>
+                                    <!-- Alert 3: Deadline Alert -->
+                                    <a class="menu-item p-5 unread d-flex align-items-start gap-5" href="#">
+                                        <div
+                                            class="noti-icon bg-subtle-warning fg-emphasis-warning rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
+                                            <i class="fa-solid fa-triangle-exclamation fs-md"></i>
+                                        </div>
+                                        <div class="flex-grow-1 text-wrap">
+                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                                <strong class="fg-1 small">ជិតផុតកំណត់ដាក់ពាក្យ</strong>
+                                                <span class="fg-2 noti-time">1 ថ្ងៃមុន</span>
+                                            </div>
+                                            <p class="mb-0 fg-2 small lh-sm">
+                                                អាហារូបករណ៍ <strong>MEXT Japan Scholarship</strong>
+                                                នឹងផុតកំណត់ទទួលពាក្យក្នុងពេល 2 ថ្ងៃទៀត!
+                                            </p>
+                                        </div>
+                                    </a>
+                                </div>
+
+                                <div class="noti-footer text-center p-3 bg-1 border-top">
+                                    <a href="Profile.html" class="fg-primary fw-semibold text-decoration-none small">
+                                        មើលប្រវត្តិដាក់ពាក្យទាំងអស់ <i class="fa-solid fa-arrow-right ms-1"></i>
+                                    </a>
+                                </div>
+                            </div>
+
+                            <!-- Userrrr -->
+                            <button type="button" class="btn-text theme-secondary btn-icon nav-user-btn"
+                                id="userDropdown" data-bs-toggle="menu" data-bs-placement="bottom-end" title="គណនី"
+                                aria-label="គណនី">
+                                <span class="avatar avatar-lg">
+                                    <img class="avatar-img" src="assets/img/Sokhai/profile/_MG_2053%20copy5.jpg"
+                                        alt="Profile">
+                                </span>
+                            </button>
+                            <!-- User list Menu  -->
+                            <div class="menu user-menu shadow-lg" aria-labelledby="userDropdown">
+                                <a class="menu-item" href="Profile.html"><i
+                                        class="fa-regular fa-user me-3 fg-primary"></i>ព័ត៌មានផ្ទាល់ខ្លួន</a>
+                                <a class="menu-item" href="settings.html"><i
+                                        class="fa-solid fa-gear me-3 fg-secondary"></i>ការកំណត់</a>
+                                <a class="menu-item" href="#" data-theme-toggle><i
+                                        class="fa-solid fa-moon me-3 fg-secondary"></i><span>ងងឹត (Dark mode)</span></a>
+                                <hr class="menu-divider">
+                                <a class="menu-item" href="#" data-bs-toggle="dialog" data-bs-target="#logoutDialog">
+                                    <i class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </dialog>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="about-hero">
+        <div class="container">
+            <div class="about-breadcrumb">
+                <a href="Home-Page.html">ទំព័រដើម</a>
+                <i class="fa-solid fa-chevron-right mx-2 small" style="color: var(--cb-muted);"></i>
+                <span>អំពីយើង</span>
+            </div>
+
+            <span class="about-hero-label"><i class="fa-solid fa-circle-info me-2"></i>ABOUT US</span>
+
+            <h1>ស្ពានតភ្ជាប់យុវជនកម្ពុជា<br>ទៅកាន់ <span>អនាគតដ៏ភ្លឺស្វាង</span></h1>
+
+            <p>
+                CareerBridge ផ្តល់ព័ត៌មានការងារ អាហារូបករណ៍ និងការអភិវឌ្ឍជំនាញ
+                សម្រាប់សិស្ស-និស្សិត ព្រមទាំងអ្នកទើបបញ្ចប់ការសិក្សា ដោយឥតគិតថ្លៃ។
+            </p>
+
+            <div class="about-hero-actions">
+                <a href="#our-team" class="btn-solid theme-primary rounded-pill px-6">ជួបក្រុមការងារ</a>
+                <a href="contact.html" class="btn-outline theme-primary rounded-pill px-6">ទាក់ទងមកយើង</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="stats-wrap">
+        <div class="container">
+            <div class="stats-strip">
+                <div class="stat-item">
+                    <div class="stat-num">៤</div>
+                    <div class="stat-text">សមាជិកក្រុម</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">៣</div>
+                    <div class="stat-text">ប្រភេទការងារ</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">២</div>
+                    <div class="stat-text">ប្រភេទអាហារូបករណ៍</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-num">១០០%</div>
+                    <div class="stat-text">ឥតគិតថ្លៃ</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- WHO WE ARE -->
+    <section class="ab-section" id="who-we-are">
+        <div class="container">
+            <div class="who-grid">
+                <div class="who-text">
+                    <span class="ab-eyebrow">WHO WE ARE</span>
+                    <h2 class="ab-title">យើងជានរណា? <span>CareerBridge</span></h2>
+                    <p>
+                        CareerBridge គឺជាកន្លែងមួយដែលផ្តល់សេវាកម្មព័ត៌មានការងារ អាហារូបករណ៍
+                        និងការអភិវឌ្ឍជំនាញសម្រាប់សិស្ស-និស្សិត ព្រមទាំងអ្នកទើបបញ្ចប់ការសិក្សា។
+                        អ្នកប្រើប្រាស់អាចស្វែងរកការងារក្រៅម៉ោង ការងារហាត់ការ (Internship)
+                        ឬអាហារូបករណ៍ទាំងក្នុង និងក្រៅប្រទេស តាមតម្រូវការរបស់ខ្លួន។
+                    </p>
+                    <p class="mb-0">
+                        គោលបំណងរបស់យើងគឺផ្តល់ឱកាសការងារ និងការអប់រំដែលមានគុណភាព ច្បាស់លាស់
+                        និងអាចជឿទុកចិត្តបាន ដើម្បីបំពេញតម្រូវការរបស់យុវជនកម្ពុជា។
+                    </p>
+                </div>
+
+                <div class="who-list">
+                    <div class="who-item">
+                        <div class="ab-icon ic-blue"><i class="fa-solid fa-briefcase"></i></div>
+                        <div>
+                            <h6>ការងារគ្រប់ប្រភេទ</h6>
+                            <p>ការងារហាត់ការ ការងារភាគម៉ោង និងការងារពេញម៉ោង។</p>
+                        </div>
+                    </div>
+                    <div class="who-item">
+                        <div class="ab-icon ic-green"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div>
+                            <h6>អាហារូបករណ៍ក្នុង និងក្រៅប្រទេស</h6>
+                            <p>ព័ត៌មានអាហារូបករណ៍សិក្សា ដែលអាចដាក់ពាក្យបានដោយផ្ទាល់។</p>
+                        </div>
+                    </div>
+                    <div class="who-item">
+                        <div class="ab-icon ic-amber"><i class="fa-solid fa-file-pen"></i></div>
+                        <div>
+                            <h6>ធនធានអភិវឌ្ឍខ្លួន</h6>
+                            <p>គន្លឹះសរសេរ CV គំរូឯកសារ និងការត្រៀមខ្លួនសម្ភាសន៍។</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MISSION / VISION / VALUES -->
+    <section class="ab-section alt" id="mission">
+        <div class="container">
+            <div class="ab-head">
+                <span class="ab-eyebrow">OUR PURPOSE</span>
+                <h2 class="ab-title">អ្វីដែលយើង <span>ជឿជាក់</span></h2>
+                <p class="ab-lead">ទិសដៅដែលនាំយើងបង្កើត CareerBridge ឡើង។</p>
+            </div>
+
+            <div class="ab-grid cols-3">
+                <div class="mvv-card" style="--mvv: #0d6efd;">
+                    <div class="ab-icon ic-blue"><i class="fa-solid fa-bullseye"></i></div>
+                    <h5>បេសកកម្ម</h5>
+                    <p>ជួយសិស្ស-និស្សិត និងអ្នកទើបបញ្ចប់ការសិក្សា ឱ្យស្វែងរកឱកាសការងារ និងអាហារូបករណ៍បានងាយស្រួល រហ័ស
+                        និងឥតគិតថ្លៃ។</p>
+                </div>
+                <div class="mvv-card" style="--mvv: #198754;">
+                    <div class="ab-icon ic-green"><i class="fa-solid fa-eye"></i></div>
+                    <h5>ចក្ខុវិស័យ</h5>
+                    <p>ក្លាយជាស្ពានតភ្ជាប់ដ៏ទុកចិត្តបាន រវាងយុវជនកម្ពុជា ជាមួយឱកាសការងារ និងការអប់រំដែលមានគុណភាព។</p>
+                </div>
+                <div class="mvv-card" style="--mvv: #ffc107;">
+                    <div class="ab-icon ic-amber"><i class="fa-solid fa-heart"></i></div>
+                    <h5>តម្លៃស្នូល</h5>
+                    <p>ភាពច្បាស់លាស់ ភាពស្មោះត្រង់ និងភាពងាយស្រួលក្នុងការប្រើប្រាស់ ដើម្បីឱ្យគ្រប់គ្នាមានឱកាសស្មើគ្នា។
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHAT WE OFFER -->
+    <section class="ab-section" id="what-we-offer">
+        <div class="container">
+            <div class="ab-head">
+                <span class="ab-eyebrow">WHAT WE OFFER</span>
+                <h2 class="ab-title">សេវាកម្មសម្រាប់ <span>អ្នកប្រើប្រាស់</span></h2>
+                <p class="ab-lead">គ្រប់អ្វីដែលអ្នកត្រូវការ ចាប់ពីការស្វែងរក រហូតដល់ការទទួលបានឱកាស។</p>
+            </div>
+
+            <div class="ab-grid cols-4">
+                <div class="offer-card">
+                    <div class="ab-icon ic-blue"><i class="fa-solid fa-magnifying-glass"></i></div>
+                    <h6>ស្វែងរក និងចម្រោះ</h6>
+                    <p>ស្វែងរកការងារ ឬអាហារូបករណ៍ ហើយចម្រោះតាមប្រភេទ ទីតាំង ឬកម្រិតជំនាញ
+                        ព្រមទាំងមើលប្រាក់ខែ/ប្រាក់ឧបត្ថម្ភ។</p>
+                </div>
+                <div class="offer-card">
+                    <div class="ab-icon ic-green"><i class="fa-solid fa-paper-plane"></i></div>
+                    <h6>ដាក់ពាក្យស្នើសុំ</h6>
+                    <p>ដាក់ពាក្យភ្ជាប់ជាមួយ CV ឬដាក់ពាក្យអាហារូបករណ៍ ហើយតាមដានស្ថានភាព៖ កំពុងរង់ចាំ, បានពិនិត្យ,
+                        ឬបានទទួលយក។</p>
+                </div>
+                <div class="offer-card">
+                    <div class="ab-icon ic-amber"><i class="fa-solid fa-file-lines"></i></div>
+                    <h6>ធនធាន និងគន្លឹះអាជីព</h6>
+                    <p>គន្លឹះសរសេរ CV និងពាក្យស្នើសុំការងារ ទាញយកគំរូឥតគិតថ្លៃ និងត្រៀមខ្លួនសម្ភាសន៍។</p>
+                </div>
+                <div class="offer-card">
+                    <div class="ab-icon ic-cyan"><i class="fa-regular fa-bell"></i></div>
+                    <h6>ការជូនដំណឹង</h6>
+                    <p>ទទួលដំណឹងពេលដាក់ពាក្យជោគជ័យ ពេលក្រុមហ៊ុនពិនិត្យ CV ឬកោះហៅសម្ភាសន៍ និងការរំលឹកកាលបរិច្ឆេទផុតកំណត់។
+                    </p>
+                </div>
+                <div class="offer-card">
+                    <div class="ab-icon ic-red"><i class="fa-regular fa-bookmark"></i></div>
+                    <h6>បញ្ជីរក្សាទុក</h6>
+                    <p>រក្សាទុកការងារ ឬអាហារូបករណ៍ដែលចូលចិត្ត លុបចេញបានគ្រប់ពេល និងមើលចំនួនសរុបដែលបានរក្សាទុក។</p>
+                </div>
+                <div class="offer-card">
+                    <div class="ab-icon ic-purple"><i class="fa-regular fa-id-card"></i></div>
+                    <h6>ប្រវត្តិរូបផ្ទាល់ខ្លួន</h6>
+                    <p>កែប្រែព័ត៌មានផ្ទាល់ខ្លួន ដាក់រូប Profile និងមើលប្រវត្តិនៃការដាក់ពាក្យស្នើសុំទាំងអស់។</p>
+                </div>
+                <div class="offer-card">
+                    <div class="ab-icon ic-blue"><i class="fa-solid fa-user-shield"></i></div>
+                    <h6>គណនីសុវត្ថិភាព</h6>
+                    <p>ចុះឈ្មោះ ចូលប្រើដោយ Email និង Password ប្តូរពាក្យសម្ងាត់ពេលភ្លេច និងចាកចេញបានគ្រប់ពេល។</p>
+                </div>
+                <div class="offer-card">
+                    <div class="ab-icon ic-green"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                    <h6>ប្រើបានគ្រប់ឧបករណ៍</h6>
+                    <p>រចនាបែប Responsive ប្រើបានស្រួលលើទូរស័ព្ទ ថេប្លេត និងកុំព្យូទ័រ។</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="ab-section alt" id="how-it-works">
+        <div class="container">
+            <div class="ab-head">
+                <span class="ab-eyebrow">HOW IT WORKS</span>
+                <h2 class="ab-title">ចាប់ផ្តើមតែ <span>៤ ជំហាន</span></h2>
+            </div>
+
+            <div class="steps">
+                <div class="step">
+                    <div class="step-num">១</div>
+                    <h6>ចុះឈ្មោះ</h6>
+                    <p>បង្កើតគណនីដោយឥតគិតថ្លៃ ហើយបំពេញប្រវត្តិរូបរបស់អ្នក។</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">២</div>
+                    <h6>ស្វែងរក</h6>
+                    <p>រកការងារ ឬអាហារូបករណ៍ដែលសមស្របនឹងជំនាញរបស់អ្នក។</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">៣</div>
+                    <h6>ដាក់ពាក្យ</h6>
+                    <p>ផ្ញើ CV ឬពាក្យស្នើសុំអាហារូបករណ៍ក្នុងរយៈពេលខ្លី។</p>
+                </div>
+                <div class="step">
+                    <div class="step-num">៤</div>
+                    <h6>តាមដាន</h6>
+                    <p>មើលស្ថានភាព និងទទួលការជូនដំណឹងអំពីលទ្ធផល។</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OUR TEAM (moved from contact.html) -->
+    <section class="team-section" id="our-team">
+        <div class="container">
+            <div class="ab-head">
+                <span class="ab-eyebrow">OUR TEAM</span>
+                <h2 class="ab-title">ក្រុមការងារ <span>របស់យើង</span></h2>
+                <p class="ab-lead">ជួបជាមួយក្រុមការងារ CareerBridge ដែលត្រៀមខ្លួនជួយអ្នក។</p>
+            </div>
+
+            <div class="team-grid">
+                <article class="team-card">
+                    <div class="team-photo">
+                        <img src="assets/img/Sokhai/profile/_MG_2053 copy5.jpg" alt="ហេង សុខហៃ" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h5><a href="#member-1" class="stretched-link team-link">ហេង សុខហៃ</a></h5>
+                        <p class="team-desc">ជាអ្នករៀបចំទំព័រដំបូង, ទំនាក់ទំនង និង ព័ត៍មានផ្ទាល់ខ្លួន</p>
+                        <div class="team-social">
+                            <a href="https://facebook.com/yourname" target="_blank" rel="noopener"
+                                aria-label="Facebook"><i class="fa-brands fa-facebook-f"
+                                    style="color: var(--cb-main);"></i></a>
+                            <a href="https://t.me/yourname" target="_blank" rel="noopener" aria-label="Telegram"><i
+                                    class="fa-brands fa-telegram" style="color: var(--cb-main);"></i></a>
+                            <a href="https://instagram.com/yourname" target="_blank" rel="noopener"
+                                aria-label="Instagram"><i class="fa-brands fa-instagram"
+                                    style="color: var(--cb-main);"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-footer">
+                        <i class="fa-regular fa-lightbulb" style="color: var(--cb-main);"></i>
+                        <span class="team-role">ប្រធាន</span>
+                    </div>
+                </article>
+                <article class="team-card">
+                    <div class="team-photo">
+                        <img src="assets/img/Sokhai/profile/Virak.png" alt="ភាង បូរាណវីរៈ" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h5><a href="#member-2" class="stretched-link team-link">ភាង បូរាណវីរៈ</a></h5>
+                        <p class="team-desc">ជាអ្នករៀបចំទំព័រCV, ការដាក់ពាក្យការងារ និងគន្លឹះក្នុងការសម្ភាស៍ការងារ</p>
+                        <div class="team-social">
+                            <a href="https://facebook.com/yourname" target="_blank" rel="noopener"
+                                aria-label="Facebook"><i class="fa-brands fa-facebook-f"
+                                    style="color: var(--cb-main);"></i></a>
+                            <a href="https://t.me/yourname" target="_blank" rel="noopener" aria-label="Telegram"><i
+                                    class="fa-brands fa-telegram" style="color: var(--cb-main);"></i></a>
+                            <a href="https://instagram.com/yourname" target="_blank" rel="noopener"
+                                aria-label="Instagram"><i class="fa-brands fa-instagram"
+                                    style="color: var(--cb-main);"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-footer">
+                        <i class="fa-solid fa-layer-group" style="color: var(--cb-main);"></i>
+                        <span class="team-role">សមាជិក</span>
+                    </div>
+                </article>
+                <article class="team-card">
+                    <div class="team-photo">
+                        <img src="assets/img/Sokhai/profile/Phallyka.png" alt="ភ័ក្រ្ត ច័ន្ទផល្លីកា" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h5><a href="#member-3" class="stretched-link team-link">ភ័ក្រ្ត ច័ន្ទផល្លីកា</a></h5>
+                        <p class="team-desc">ជាអ្នករៀបចំទំព័រអាហារូបករណ៍ ទាំងក្នុងស្រុកនិងក្រៅប្រទេស</p>
+                        <div class="team-social">
+                            <a href="https://facebook.com/yourname" target="_blank" rel="noopener"
+                                aria-label="Facebook"><i class="fa-brands fa-facebook-f"
+                                    style="color: var(--cb-main);"></i></a>
+                            <a href="https://t.me/yourname" target="_blank" rel="noopener" aria-label="Telegram"><i
+                                    class="fa-brands fa-telegram" style="color: var(--cb-main);"></i></a>
+                            <a href="https://instagram.com/yourname" target="_blank" rel="noopener"
+                                aria-label="Instagram"><i class="fa-brands fa-instagram"
+                                    style="color: var(--cb-main);"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-footer">
+                        <i class="fa-solid fa-pen-nib" style="color: var(--cb-main);"></i>
+                        <span class="team-role">សមាជិក</span>
+                    </div>
+                </article>
+                <article class="team-card">
+                    <div class="team-photo">
+                        <img src="assets/img/Sokhai/profile/Chenda.png" alt="លឹម ស្រីពេជ្រចិន្តា" loading="lazy">
+                    </div>
+                    <div class="team-info">
+                        <h5><a href="#member-4" class="stretched-link team-link">លឹម ស្រីពេជ្រចិន្តា</a></h5>
+                        <p class="team-desc">ជាអ្នករៀបចំទំព័រស្វែងរកនិងដាក់ពាក្យការងារ ទាំងហាត់ការ, ការងារក្រៅម៉ោង
+                            និងពេញម៉ោង</p>
+                        <div class="team-social">
+                            <a href="https://facebook.com/yourname" target="_blank" rel="noopener"
+                                aria-label="Facebook"><i class="fa-brands fa-facebook-f"
+                                    style="color: var(--cb-main);"></i></a>
+                            <a href="https://t.me/yourname" target="_blank" rel="noopener" aria-label="Telegram"><i
+                                    class="fa-brands fa-telegram" style="color: var(--cb-main);"></i></a>
+                            <a href="https://instagram.com/yourname" target="_blank" rel="noopener"
+                                aria-label="Instagram"><i class="fa-brands fa-instagram"
+                                    style="color: var(--cb-main);"></i></a>
+                        </div>
+                    </div>
+                    <div class="team-footer">
+                        <i class="fa-solid fa-code" style="color: var(--cb-main);"></i>
+                        <span class="team-role">សមាជិក</span>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- TOOLS -->
+    <section class="ab-section alt" id="technology">
+        <div class="container">
+            <div class="ab-head">
+                <span class="ab-eyebrow">TECHNOLOGY</span>
+                <h2 class="ab-title">បច្ចេកវិទ្យា និង <span>Tool ដែលប្រើ</span></h2>
+                <p class="ab-lead">គេហទំព័រនេះត្រូវបានបង្កើតឡើងដោយប្រើ HTML5, CSS3 និង Bootstrap ជាមូលដ្ឋាន។</p>
+            </div>
+
+            <div class="tech-wrap">
+                <span class="tech-chip"><i class="fa-solid fa-code"></i>Visual Studio Code</span>
+                <span class="tech-chip"><i class="fa-solid fa-palette"></i>Adobe Photoshop CC</span>
+                <span class="tech-chip"><i class="fa-brands fa-html5"></i>HTML5</span>
+                <span class="tech-chip"><i class="fa-brands fa-css3-alt"></i>CSS3</span>
+                <span class="tech-chip"><i class="fa-brands fa-bootstrap"></i>Bootstrap</span>
+                <span class="tech-chip"><i class="fa-brands fa-js"></i>JavaScript</span>
+                <span class="tech-chip"><i class="fa-solid fa-layer-group"></i>Swiper.js</span>
+                <span class="tech-chip"><i class="fa-brands fa-font-awesome"></i>Font Awesome</span>
+                <span class="tech-chip"><i class="fa-solid fa-wand-magic-sparkles"></i>Animate.css</span>
+                <span class="tech-chip"><i class="fa-solid fa-scroll"></i>AOS.js</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECT INFO + CTA -->
+    <section class="ab-section" id="project">
+        <div class="container">
+            <div class="project-card mb-5">
+                <div class="project-item"><small>ប្រធានបទ</small><strong>CareerBridge</strong></div>
+                <div class="project-item"><small>ក្រុមទី</small><strong>១០</strong></div>
+                <div class="project-item"><small>សម្រាប់វគ្គ</small><strong>HTML5 + CSS3 + Bootstrap</strong></div>
+                <div class="project-item"><small>បង្រៀនដោយលោកគ្រូ</small><strong>Yoeun Chhaiya</strong></div>
+            </div>
+
+            <div class="about-cta">
+                <h2>ត្រៀមខ្លួនចាប់ផ្តើមដំណើររបស់អ្នកហើយឬនៅ?</h2>
+                <p>ស្វែងរកឱកាសការងារ និងអាហារូបករណ៍ដែលសមស្របនឹងអ្នក នៅថ្ងៃនេះ។</p>
+                <div class="cta-actions">
+                    <a href="Home-Page.html#featured-section" class="cta-btn light">ស្វែងរកការងារ</a>
+                    <a href="contact.html" class="cta-btn ghost">ទាក់ទងមកយើង</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="pt-12 pb-7">
+        <div class="container">
+            <div class="row g-7">
+                <!-- Brand Info -->
+                <div class="lg:col-4">
+                    <a class="navbar-brand d-flex align-items-center cb-text-white mb-5" href="Home-Page.html">
+                        <img src="assets/img/logo 3.png" alt="CareerBridge" class="logo">
+                    </a>
+                    <p class="small cb-text-white mb-5 text-footer">
+                        CareerBridge គឺជាវេទិការស្វែងរកការងារ និងអាហារូបករណ៍ឥតគិតថ្លៃ
+                        រចនាឡើងយ៉ាងពិសេសសម្រាប់សិស្ស-និស្សិត និងអ្នកទើបបញ្ចប់ការសិក្សានៅកម្ពុជា។
+                    </p>
+                    <div class="d-flex gap-5">
+                        <a href="#" class="cb-text-white" aria-label="Facebook"><i
+                                class="fa-brands fa-facebook fs-lg"></i></a>
+                        <a href="#" class="cb-text-white" aria-label="Telegram"><i
+                                class="fa-brands fa-telegram fs-lg"></i></a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-6 lg:col-2">
+                    <h5>តំណភ្ជាប់រហ័ស</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-3"><a href="Home-Page.html">ទំព័រដើម</a></li>
+                        <li class="mb-3"><a href="Home-Page.html#featured-section">ស្វែងរកការងារ</a></li>
+                        <li class="mb-3"><a href="schorlarship.html">អាហារូបករណ៍</a></li>
+                        <li class="mb-3"><a href="Cv-Cover-letter.html">ធនធាន CV</a></li>
+                        <li class="mb-3"><a href="about.html">អំពីយើង</a></li>
+                    </ul>
+                </div>
+
+                <!-- Categories Links -->
+                <div class="col-6 lg:col-2">
+                    <h5>ប្រភេទការងារ</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-3"><a href="Internship.html">Internships</a></li>
+                        <li class="mb-3"><a href="part-time.html">Part-Time Jobs</a></li>
+                        <li class="mb-3"><a href="Home-Page.html#featured-section">Full-Time Jobs</a></li>
+                        <li class="mb-3"><a href="international.html">អាហារូបករណ៍ក្រៅប្រទេស</a></li>
+                    </ul>
+                </div>
+
+                <!-- Academic Assignment Credit -->
+                <div class="lg:col-4">
+                    <h5>ទំនាក់ទំនង</h5>
+                    <p class="small cb-text-white-75 mb-3">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <strong>#42 ផ្លូវ 606 សង្កាត់បឹងកក់ ២ ខណ្ឌទួលគោក រាជធានីភ្នំពេញ, Phnom Penh, Cambodia</strong>
+                    </p>
+                    <p class="small cb-text-white-75 mb-3">
+                        <i class="fa-solid fa-phone"></i>
+                        <strong>+123 12345678</strong>
+                    </p>
+                    <p class="small cb-text-white-75 mb-3">
+                        <i class="fa-solid fa-envelope"></i>
+                        <strong>Email : CareerBridge@gmail.com</strong>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bottom Copyright -->
+            <div class="footer-bottom text-center small">
+                <p class="mb-0">&copy; ២០២៦ CareerBridge KH. រក្សាសិទ្ធិគ្រប់យ៉ាងដោយ
+                    រៀបចំឡើងសម្រាប់និស្សិតកម្ពុជាដែលទើបបញ្ចប់ការសិក្សា។</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Popup: member 1 -->
+    <div class="team-overlay" id="member-1">
+        <a href="#our-team" class="team-overlay-backdrop" aria-label="Close"></a>
+        <div class="team-dialog">
+            <a href="#our-team" class="team-overlay-x" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+            <img src="assets/img/Sokhai/profile/_MG_2053 copy5.jpg" alt="ហេង សុខហៃ">
+            <div class="team-dialog-body">
+                <span class="team-dialog-role" style="color: var(--cb-main);">ប្រធាន</span>
+                <h3>ហេង សុខហៃ</h3>
+                <p>ជាអ្នករៀបចំទំព័រដំបូង, ទំនាក់ទំនង និង ព័ត៍មានផ្ទាល់ខ្លួន</p>
+                <div class="team-social">
+                    <a href="https://facebook.com/yourname" target="_blank" rel="noopener" aria-label="Facebook"><i
+                            class="fa-brands fa-facebook-f" style="color: var(--cb-main);"></i></a>
+                    <a href="https://t.me/yourname" target="_blank" rel="noopener" aria-label="Telegram"><i
+                            class="fa-brands fa-telegram" style="color: var(--cb-main);"></i></a>
+                    <a href="https://instagram.com/yourname" target="_blank" rel="noopener" aria-label="Instagram"><i
+                            class="fa-brands fa-instagram" style="color: var(--cb-main);"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup: member 2 -->
+    <div class="team-overlay" id="member-2">
+        <a href="#our-team" class="team-overlay-backdrop" aria-label="Close"></a>
+        <div class="team-dialog">
+            <a href="#our-team" class="team-overlay-x" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+            <img src="assets/img/Sokhai/profile/Virak.png" alt="ភាង បូរាណវីរៈ">
+            <div class="team-dialog-body">
+                <span class="team-dialog-role" style="color: var(--cb-main);">សមាជិក</span>
+                <h3>ភាង បូរាណវីរៈ</h3>
+                <p>ជាអ្នករៀបចំទំព័រCV, ការដាក់ពាក្យការងារ និងគន្លឹះក្នុងការសម្ភាស៍ការងារ</p>
+                <div class="team-social">
+                    <a href="https://facebook.com/yourname" target="_blank" rel="noopener" aria-label="Facebook"><i
+                            class="fa-brands fa-facebook-f" style="color: var(--cb-main);"></i></a>
+                    <a href="https://t.me/yourname" target="_blank" rel="noopener" aria-label="Telegram"><i
+                            class="fa-brands fa-telegram" style="color: var(--cb-main);"></i></a>
+                    <a href="https://instagram.com/yourname" target="_blank" rel="noopener" aria-label="Instagram"><i
+                            class="fa-brands fa-instagram" style="color: var(--cb-main);"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup: member 3 -->
+    <div class="team-overlay" id="member-3">
+        <a href="#our-team" class="team-overlay-backdrop" aria-label="Close"></a>
+        <div class="team-dialog">
+            <a href="#our-team" class="team-overlay-x" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+            <img src="assets/img/Sokhai/profile/Phallyka.png" alt="ភ័ក្រ្ត ច័ន្ទផល្លីកា">
+            <div class="team-dialog-body">
+                <span class="team-dialog-role" style="color: var(--cb-main);">សមាជិក</span>
+                <h3>ភ័ក្រ្ត ច័ន្ទផល្លីកា</h3>
+                <p>ជាអ្នករៀបចំទំព័រអាហារូបករណ៍ ទាំងក្នុងស្រុកនិងក្រៅប្រទេស</p>
+                <div class="team-social">
+                    <a href="https://facebook.com/yourname" target="_blank" rel="noopener" aria-label="Facebook"><i
+                            class="fa-brands fa-facebook-f" style="color: var(--cb-main);"></i></a>
+                    <a href="https://t.me/yourname" target="_blank" rel="noopener" aria-label="Telegram"><i
+                            class="fa-brands fa-telegram" style="color: var(--cb-main);"></i></a>
+                    <a href="https://instagram.com/yourname" target="_blank" rel="noopener" aria-label="Instagram"><i
+                            class="fa-brands fa-instagram" style="color: var(--cb-main);"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Popup: member 4 -->
+    <div class="team-overlay" id="member-4">
+        <a href="#our-team" class="team-overlay-backdrop" aria-label="Close"></a>
+        <div class="team-dialog">
+            <a href="#our-team" class="team-overlay-x" aria-label="Close"><i class="fa-solid fa-xmark"></i></a>
+            <img src="assets/img/Sokhai/profile/Chenda.png" alt="លឹម ស្រីពេជ្រចិន្តា">
+            <div class="team-dialog-body">
+                <span class="team-dialog-role" style="color: var(--cb-main);">សមាជិក</span>
+                <h3>លឹម ស្រីពេជ្រចិន្តា</h3>
+                <p>ជាអ្នករៀបចំទំព័រស្វែងរកនិងដាក់ពាក្យការងារ ទាំងហាត់ការ, ការងារក្រៅម៉ោង និងពេញម៉ោង</p>
+                <div class="team-social">
+                    <a href="https://facebook.com/yourname" target="_blank" rel="noopener" aria-label="Facebook"><i
+                            class="fa-brands fa-facebook-f" style="color: var(--cb-main);"></i></a>
+                    <a href="https://t.me/yourname" target="_blank" rel="noopener" aria-label="Telegram"><i
+                            class="fa-brands fa-telegram" style="color: var(--cb-main);"></i></a>
+                    <a href="https://instagram.com/yourname" target="_blank" rel="noopener" aria-label="Instagram"><i
+                            class="fa-brands fa-instagram" style="color: var(--cb-main);"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Logout confirmation -->
+    <dialog class="dialog rounded-6 border-0" id="logoutDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4" style="font-size:2.6rem;color:#dc3545"><i class="fa-solid fa-right-from-bracket"></i>
+            </div>
+            <h4 class="fw-bold mb-3">តើអ្នកប្រាកដថាចង់ចាកចេញមែនទេ?</h4>
+            <p class="fg-secondary small mb-7">អ្នកនឹងត្រូវចូលប្រើប្រាស់ម្តងទៀត ដើម្បីបន្តប្រើគណនីរបស់អ្នក។</p>
+            <div class="d-flex gap-3 justify-content-center">
+                <button type="button" class="btn-outline theme-secondary rounded-5 py-3 px-6 fw-bold"
+                    data-bs-dismiss="dialog">បោះបង់</button>
+                <button type="button" class="btn-solid theme-danger rounded-5 py-3 px-6 fw-bold" data-bs-toggle="dialog"
+                    data-bs-target="#logoutSuccessDialog" data-bs-dismiss="dialog">ចាកចេញ</button>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Logout success -->
+    <dialog class="dialog rounded-6 border-0" id="logoutSuccessDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4 text-success" style="font-size:3rem"><i class="fa-solid fa-circle-check"></i></div>
+            <h4 class="fw-bold mb-3">ចាកចេញបានជោគជ័យ!</h4>
+            <p class="fg-secondary small mb-7">អ្នកបានចាកចេញពីគណនីរបស់អ្នករួចរាល់។ ជួបគ្នាម្តងទៀត!</p>
+            <a href="index.html" class="btn-solid theme-primary rounded-5 py-3 px-6 fw-bold"
+                style="text-decoration:none">ទៅទំព័រដើម</a>
+        </div>
+    </dialog>
+
+    <script type="module">
+        import * as bootstrap from './assets/vendor/bootstrap/js/bootstrap.bundle.js';
+        window.bootstrap = bootstrap;
+    </script>
+
+</body>
+
+</html>

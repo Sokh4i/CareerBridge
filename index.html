@@ -95,6 +95,12 @@
                                 ទំនាក់ទំនង
                             </a>
                         </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" data-bs-toggle="dialog" data-bs-target="#loginDialog">
+                                អំពីយើង
+                            </a>
+                        </li>
                     </ul>
                     </ul>
 
@@ -653,6 +659,7 @@
                         <li class="mb-3"><a href="#" data-bs-toggle="dialog" data-bs-target="#loginDialog">ស្វែងរកការងារ</a></li>
                         <li class="mb-3"><a href="#" data-bs-toggle="dialog" data-bs-target="#loginDialog">អាហារូបករណ៍</a></li>
                         <li class="mb-3"><a href="#" data-bs-toggle="dialog" data-bs-target="#loginDialog">ធនធាន CV</a></li>
+                        <li class="mb-3"><a href="#" data-bs-toggle="dialog" data-bs-target="#loginDialog">អំពីយើង</a></li>
                     </ul>
                 </div>
 
@@ -709,6 +716,10 @@
                 <div class="mb-5 text-start">
                     <label class="form-label small fw-semibold">ពាក្យសម្ងាត់ (Password)</label>
                     <input type="password" class="form-control" placeholder="••••••••" required>
+                    <div class="text-end mt-2">
+                        <a href="#" class="small fw-semibold" data-bs-toggle="dialog" data-bs-target="#forgotEmailDialog"
+                            data-bs-dismiss="dialog">ភ្លេចពាក្យសម្ងាត់? (Forgot Password!)</a>
+                    </div>
                 </div>
                 <button type="submit" class="btn-solid theme-primary w-100 py-3 rounded-5 fw-bold mb-5">Log In</button>
             </form>
@@ -716,6 +727,73 @@
                 <a href="#" data-bs-toggle="dialog" data-bs-target="#registerDialog"
                     data-bs-dismiss="dialog">ចុះឈ្មោះនៅទីនេះ</a>
             </small>
+        </div>
+    </dialog>
+
+    <!-- Forgot Password: Email -> OTP -> Reset Password -> Login (no custom JavaScript) -->
+    <dialog class="dialog rounded-6 border-0" id="forgotEmailDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <h4 class="fw-bold mb-3">ភ្លេចពាក្យសម្ងាត់</h4>
+            <p class="fg-secondary small mb-7">សូមបញ្ចូល Email របស់អ្នក ដើម្បីទទួលបានកូដ OTP</p>
+            <div class="mb-5 text-start">
+                <label class="form-label small fw-semibold">អាសយដ្ឋាន Email</label>
+                <input type="email" class="form-control" placeholder="student@example.com" required>
+            </div>
+            <button type="button" class="btn-solid theme-primary w-100 py-3 rounded-5 fw-bold mb-5"
+                data-bs-toggle="dialog" data-bs-target="#forgotOtpDialog" data-bs-dismiss="dialog">ផ្ញើកូដ OTP</button>
+            <small class="fg-secondary">
+                <a href="#" data-bs-toggle="dialog" data-bs-target="#loginDialog" data-bs-dismiss="dialog">← ត្រឡប់ទៅចូលប្រើប្រាស់</a>
+            </small>
+        </div>
+    </dialog>
+
+    <dialog class="dialog rounded-6 border-0" id="forgotOtpDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <h4 class="fw-bold mb-3">បញ្ចូលកូដ OTP</h4>
+            <p class="fg-secondary small mb-7">យើងបានផ្ញើកូដ ៦ ខ្ទង់ទៅ Email របស់អ្នក</p>
+            <div class="mb-5 text-start">
+                <label class="form-label small fw-semibold">កូដ OTP</label>
+                <input type="text" class="form-control text-center fp-otp" inputmode="numeric" maxlength="6"
+                    pattern="[0-9]{6}" placeholder="------" autocomplete="one-time-code" required>
+            </div>
+            <small class="fg-secondary d-block mb-5">មិនបានទទួលកូដ?
+                <a href="#" data-bs-toggle="dialog" data-bs-target="#forgotEmailDialog" data-bs-dismiss="dialog">ផ្ញើម្តងទៀត</a>
+            </small>
+            <button type="button" class="btn-solid theme-primary w-100 py-3 rounded-5 fw-bold mb-5"
+                data-bs-toggle="dialog" data-bs-target="#forgotResetDialog" data-bs-dismiss="dialog">ផ្ទៀងផ្ទាត់កូដ</button>
+            <small class="fg-secondary">
+                <a href="#" data-bs-toggle="dialog" data-bs-target="#loginDialog" data-bs-dismiss="dialog">← ត្រឡប់ទៅចូលប្រើប្រាស់</a>
+            </small>
+        </div>
+    </dialog>
+
+    <dialog class="dialog rounded-6 border-0" id="forgotResetDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <h4 class="fw-bold mb-3">កំណត់ពាក្យសម្ងាត់ថ្មី</h4>
+            <p class="fg-secondary small mb-7">ពាក្យសម្ងាត់ត្រូវមានយ៉ាងតិច ៨ តួអក្សរ</p>
+            <div class="mb-5 text-start">
+                <label class="form-label small fw-semibold">ពាក្យសម្ងាត់ថ្មី</label>
+                <input type="password" class="form-control" placeholder="••••••••" minlength="8" required>
+            </div>
+            <div class="mb-5 text-start">
+                <label class="form-label small fw-semibold">ផ្ទៀងផ្ទាត់ពាក្យសម្ងាត់ថ្មី</label>
+                <input type="password" class="form-control" placeholder="••••••••" minlength="8" required>
+            </div>
+            <button type="button" class="btn-solid theme-primary w-100 py-3 rounded-5 fw-bold mb-5"
+                data-bs-toggle="dialog" data-bs-target="#forgotDoneDialog" data-bs-dismiss="dialog">កំណត់ពាក្យសម្ងាត់ថ្មី</button>
+            <small class="fg-secondary">
+                <a href="#" data-bs-toggle="dialog" data-bs-target="#loginDialog" data-bs-dismiss="dialog">← ត្រឡប់ទៅចូលប្រើប្រាស់</a>
+            </small>
+        </div>
+    </dialog>
+
+    <dialog class="dialog rounded-6 border-0" id="forgotDoneDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4 text-success" style="font-size:3rem"><i class="bi bi-check-circle-fill"></i></div>
+            <h4 class="fw-bold mb-3">ប្តូរពាក្យសម្ងាត់ជោគជ័យ!</h4>
+            <p class="fg-secondary small mb-7">សូមចូលប្រើប្រាស់ម្តងទៀតដោយប្រើពាក្យសម្ងាត់ថ្មីរបស់អ្នក</p>
+            <button type="button" class="btn-solid theme-primary w-100 py-3 rounded-5 fw-bold mb-5"
+                data-bs-toggle="dialog" data-bs-target="#loginDialog" data-bs-dismiss="dialog">ចូលប្រើប្រាស់ (Log In)</button>
         </div>
     </dialog>
 
@@ -774,7 +852,7 @@
                     <input type="password" class="form-control" placeholder="••••••••" required>
                 </div>
                 <button type="submit"
-                    class="btn-solid theme-primary w-100 py-3 rounded-5 fw-bold mb-5">Register</button>
+                    class="btn-solid theme-primary w-100 py-3 rounded-5 fw-bold mb-5" data>Register</button>
             </form>
             <small class="fg-secondary">មានគណនីរួចហើយ?
                 <a href="#" data-bs-toggle="dialog" data-bs-target="#loginDialog"
