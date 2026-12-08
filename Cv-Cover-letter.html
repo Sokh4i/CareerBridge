@@ -21,6 +21,7 @@
     <link rel="stylesheet" href="assets/css/Cv-Cover-letter.css">
     <!-- Hover  -->
     <link rel="stylesheet" href="assets/css/hover.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
 </head>
 
 <body>
@@ -65,14 +66,14 @@
                     <ul class="navbar-nav m-auto lg:mb-0 mb-3 lg:align-items-center ">
 
                         <li class="nav-item">
-                            <a class="nav-link  hvr-underline-from-center" aria-current="page"
+                            <a class="nav-link hvr-underline-from-center" aria-current="page"
                                 href="Home-Page.html">ទំព័រដើម</a>
                         </li>
 
                         <!-- Jobs Menu -->
                         <li class="nav-item">
-                            <button class="nav-link hvr-underline-from-center  hvr-underline-from-center" type="button"
-                                data-bs-toggle="menu" aria-expanded="false">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu"
+                                aria-expanded="false">
                                 ការងារ (Jobs) <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
@@ -90,8 +91,8 @@
 
                         <!-- Scholarships Menu -->
                         <li class="nav-item">
-                            <button class="nav-link hvr-underline-from-center  hvr-underline-from-center" type="button"
-                                data-bs-toggle="menu" aria-expanded="false">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu"
+                                aria-expanded="false">
                                 អាហារូបករណ៍ <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
@@ -123,8 +124,11 @@
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link hvr-underline-from-center  hvr-underline-from-center"
-                                href="contact.html">ទំនាក់ទំនង</a>
+                            <a class="nav-link hvr-underline-from-center" href="contact.html">ទំនាក់ទំនង</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link hvr-underline-from-center" href="about.html">អំពីយើង</a>
                         </li>
                     </ul>
 
@@ -234,7 +238,7 @@
                                 <a class="menu-item" href="#" data-theme-toggle><i
                                         class="fa-solid fa-moon me-3 fg-secondary"></i><span>ងងឹត (Dark mode)</span></a>
                                 <hr class="menu-divider">
-                                <a class="menu-item" href="index.html">
+                                <a class="menu-item" href="#" data-bs-toggle="dialog" data-bs-target="#logoutDialog">
                                     <i class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
                             </div>
                         </div>
@@ -285,7 +289,7 @@
                 <div class="row g-6">
                     <!-- Card 1 -->
                     <div class="col-12 md:col-6 lg:col-4">
-                        <article class="cv-news-card">
+                        <article class="cv-news-card" data-aos="fade-up">
                             <img href="#" src="assets/img/Virak/Educational-Scholarships.jpg"
                                 class="cv-news-thumb"></img>
                             <div class="cv-news-body">
@@ -302,7 +306,7 @@
 
                     <!-- Card 2 -->
                     <div class="col-12 md:col-6 lg:col-4">
-                        <article class="cv-news-card">
+                        <article class="cv-news-card" data-aos="fade-up" data-aos-delay="100">
                             <img href="#" src="assets/img/Virak/Recommend letter.jpg" class="cv-news-thumb">
                             </img>
                             <div class="cv-news-body">
@@ -320,7 +324,7 @@
 
                     <!-- Card 3 -->
                     <div class="col-12 md:col-6 lg:col-4">
-                        <article class="cv-news-card">
+                        <article class="cv-news-card" data-aos="fade-up" data-aos-delay="200">
                             <img href="#" src="assets/img/Virak/Intership.jpg" class="cv-news-thumb">
                             </img>
                             <div class="cv-news-body">
@@ -347,7 +351,7 @@
                 </div>
 
                 <!-- CV structure: sheet + explanation -->
-                <div class="row d-flex gap-5 align-items-start" id="cv-structure">
+                <div class="row d-flex gap-5 align-items-start" id="cv-structure" data-aos="fade-up">
                     <div class="lg:col-5 ">
 
                         <figure class="cv-paper-wrap">
@@ -473,35 +477,35 @@
                     <div class="lg:col-6">
                         <div class="cv-card">
                             <h3 class="cv-h3">តើដាក់អ្វីក្នុងផ្នែកនីមួយៗ?</h3>
-                            <li>
+                            <li data-aos="fade-up">
                                 <h4>ព័ត៌មានផ្ទាល់ខ្លួន និងទំនាក់ទំនង</h4>
                                 <p>បង្ហាញព័ត៌មានសំខាន់ៗដូចជា ឈ្មោះពេញ លេខទូរស័ព្ទ អ៊ីមែល និងទីតាំងរស់នៅ។
                                     ត្រូវប្រាកដថាព័ត៌មានទាំងនេះមានភាពត្រឹមត្រូវ
                                     និងអាចឱ្យនិយោជកទាក់ទងអ្នកបានងាយស្រួល។
                                 </p>
                             </li>
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="50">
                                 <h4>សេចក្តីសង្ខេបអំពីខ្លួន</h4>
                                 <p>អ្នកជានរណា មានជំនាញអ្វីសំខាន់ ហើយកំពុងស្វែងរកអ្វី។
                                     សរសេរឱ្យត្រូវនឹងតួនាទីដែលដាក់ពាក្យ។</p>
                             </li>
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="100">
                                 <h4>ប្រវត្តិការអប់រំ</h4>
                                 <p>បង្ហាញពីកម្រិតសិក្សា ឈ្មោះសាលា ឬសាកលវិទ្យាល័យ មុខជំនាញ និងឆ្នាំសិក្សា។
                                     អ្នកអាចបន្ថែមសមិទ្ធផលសិក្សា ឬគម្រោងដែលបានធ្វើ ដើម្បីបង្ហាញពីចំណេះដឹងរបស់អ្នក។
                                 </p>
                             </li>
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="150">
                                 <h4>បទពិសោធន៍ ហាត់ការ និងការងារស្ម័គ្រចិត្ត</h4>
                                 <p>រៀបរាប់ពីការងារដែលធ្លាប់ធ្វើ កន្លែងធ្វើការ តួនាទី និងរយៈពេល។ គួរបញ្ជាក់ពីភារកិច្ច
                                     សមិទ្ធផល និងជំនាញដែលទទួលបានពីបទពិសោធន៍ទាំងនោះ។</p>
                             </li>
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="200">
                                 <h4>ជំនាញ និងភាសា</h4>
                                 <p>បង្ហាញពីជំនាញដែលអ្នកមាន ដូចជា ជំនាញកុំព្យូទ័រ ការរចនា ការទំនាក់ទំនង ការងារជាក្រុម
                                     និងការដោះស្រាយបញ្ហា។ គួរជ្រើសរើសជំនាញដែលសមស្របនឹងការងារដែលអ្នកចង់ដាក់ពាក្យ។</p>
                             </li>
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="250">
                                 <h4>សកម្មភាព និងសមិទ្ធផល</h4>
                                 <p>បន្ថែមព័ត៌មានអំពីសកម្មភាពសិក្សា ការងារស្ម័គ្រចិត្ត ការចូលរួមក្នុងកម្មវិធីផ្សេងៗ
                                     និងពានរង្វាន់ដែលអ្នកទទួលបាន។ ផ្នែកនេះជួយបង្ហាញពីភាពសកម្ម ការទទួលខុសត្រូវ
@@ -519,7 +523,7 @@
                         <div class="row g-5">
 
                             <!-- Row 1 -->
-                            <div class="col-12 md:col-6">
+                            <div class="col-12 md:col-6" data-aos="fade-up">
                                 <div class="cv-fact">
                                     <i class="fa-solid fa-file"></i>
                                     <h4>ចំនួនទំព័រ</h4>
@@ -532,7 +536,7 @@
                                 </div>
                             </div>
 
-                            <div class="col-12 md:col-6">
+                            <div class="col-12 md:col-6" data-aos="fade-up">
                                 <div class="cv-fact">
                                     <i class="fa-solid fa-font"></i>
                                     <h4>ពុម្ពអក្សរ</h4>
@@ -546,7 +550,7 @@
                             </div>
 
                             <!-- Row 2 -->
-                            <div class="col-12 md:col-6">
+                            <div class="col-12 md:col-6" data-aos="fade-up" data-aos-delay="100">
                                 <div class="cv-fact">
                                     <i class="fa-solid fa-file-pdf"></i>
                                     <h4>ប្រភេទឯកសារ</h4>
@@ -560,7 +564,7 @@
                                 </div>
                             </div>
 
-                            <div class="col-12 md:col-6">
+                            <div class="col-12 md:col-6" data-aos="fade-up" data-aos-delay="100">
                                 <div class="cv-fact">
                                     <i class="fa-solid fa-image-portrait"></i>
                                     <h4>រូបថត</h4>
@@ -588,24 +592,24 @@
                     <div class="lg:col-6">
                         <h4 class="cv-h3">តើដាក់អ្វីក្នុងផ្នែកនីមួយៗ?</h4>
                         <div class="cv-card">
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="50">
                                 <p>
                                     ចាប់ផ្តើមដោយបញ្ជាក់មុខតំណែងដែលអ្នកចង់ដាក់ពាក្យ
                                     និងប្រភពដែលអ្នកបានដឹងពីដំណឹងជ្រើសរើសបុគ្គលិក។
                                     បន្ថែមមូលហេតុខ្លីៗដែលធ្វើឱ្យអ្នកចាប់អារម្មណ៍លើការងារនេះ។
                                 </p>
                             </li>
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="100">
                                 <p>លើកយកបទពិសោធន៍ ជំនាញ ឬស្នាដៃសំខាន់ៗ ២–៣ ដែលពាក់ព័ន្ធនឹងមុខតំណែង។ បញ្ជាក់ថា
                                     អ្នកអាចយកសមត្ថភាពទាំងនោះទៅប្រើប្រាស់ក្នុងការងារបានយ៉ាងដូចម្តេច។
                                 </p>
                             </li>
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="150">
                                 <p>បង្ហាញថាអ្នកបានស្វែងយល់អំពីក្រុមហ៊ុន ឬស្ថាប័ន និងប្រាប់ពីមូលហេតុដែលអ្នកចង់ចូលរួម។
                                     អាចលើកឡើងពីគម្រោង គោលដៅ ឬបរិយាកាសការងារដែលអ្នកចាប់អារម្មណ៍។
                                 </p>
                             </li>
-                            <li>
+                            <li data-aos="fade-up" data-aos-delay="200">
                                 <p>សង្ខេបពីចំណុចខ្លាំងរបស់អ្នក ថ្លែងអំណរគុណចំពោះការពិចារណាពាក្យសុំ
                                     និងបញ្ជាក់ថាអ្នកត្រៀមខ្លួនរួចជាស្រេចក្នុងការចូលរួមសម្ភាសន៍។</p>
                             </li>
@@ -614,7 +618,7 @@
 
                     <!-- Sample letter -->
                     <div class="lg:col-6">
-                        <article class="cv-letter" aria-label="គំរូសំបុត្រ">
+                        <article class="cv-letter" aria-label="គំរូសំបុត្រ" data-aos="fade-up">
                             <p>
                                 ខ្ញុំសូមគោរពដាក់ពាក្យសុំចូលបម្រើការងារក្នុងមុខតំណែង <b>[ឈ្មោះមុខតំណែង]</b>
                                 ដែលខ្ញុំបានឃើញតាមរយៈ
@@ -647,93 +651,101 @@
         </section>
 
         <!-- ============ MISTAKES ============ -->
-        <section class="cv-section d-grid justify-content-center" id="mistakes">
+        <section class="cv-section cv-mistakes" id="mistakes">
             <div class="container">
                 <div class="cv-section-head">
                     <h2>កំហុសដែលជួបញឹកញាប់ និងវិធីកែ</h2>
                 </div>
-                <div class="accordion accordion-gap">
-                    <details class="accordion-item" name="accordionExample" open>
-                        <summary class="accordion-header">
-                            តើធ្វើដូចម្តេចដើម្បីសរសេរប្រវត្តិរូបសង្ខេប (CV) ឱ្យមានភាពទាក់ទាញ និងវិជ្ជាជីវៈ?
+                <div class="cv-mistakes-list">
+                    <details class="cv-mistake-item" name="cvMistakes" open data-aos="fade-up" data-aos-delay="50">
+                        <summary>
+                            <span class="cv-mistake-number">01</span>
+                            <span class="cv-mistake-title">តើធ្វើដូចម្តេចដើម្បីសរសេរប្រវត្តិរូបសង្ខេប (CV) ឱ្យមានភាពទាក់ទាញ និងវិជ្ជាជីវៈ?</span>
                             <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
-                                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
                                 <path d="m2 5 6 6 6-6" />
                             </svg>
                         </summary>
-                        <div class="accordion-body">
+                        <div class="cv-mistake-body">
                             <p>ការសរសេរ CV ឱ្យបានល្អគឺជាជំហានដំបូងក្នុងការស្វែងរកការងារ។ អ្នកគួររៀបចំព័ត៌មានផ្ទាល់ខ្លួន
                                 ប្រវត្តិការសិក្សា បទពិសោធន៍ការងារ ជំនាញបច្ចេកទេស និងជំនាញទន់ (Soft Skills)
                                 ឱ្យមានរបៀបរៀបរយ និងងាយស្រួលអាន។ គួរប្រើពាក្យពេចន៍ខ្លីៗ ច្បាស់លាស់
                                 និងបង្ហាញពីសមត្ថភាពរបស់អ្នក។</p>
                         </div>
                     </details>
-                    <details class="accordion-item" name="accordionExample" open>
-                        <summary class="accordion-header">
-                            តើនិស្សិតដែលមិនទាន់មានបទពិសោធន៍ការងារអាចដាក់ពាក្យសុំការងារបានដែរឬទេ?
+                    <details class="cv-mistake-item" name="cvMistakes" data-aos="fade-up" data-aos-delay="100">
+                        <summary>
+                            <span class="cv-mistake-number">02</span>
+                            <span class="cv-mistake-title">តើនិស្សិតដែលមិនទាន់មានបទពិសោធន៍ការងារអាចដាក់ពាក្យសុំការងារបានដែរឬទេ?</span>
                             <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
-                                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
                                 <path d="m2 5 6 6 6-6" />
                             </svg>
                         </summary>
-                        <div class="accordion-body">
+                        <div class="cv-mistake-body">
                             <p>បាន! ទោះបីជាមិនទាន់មានបទពិសោធន៍ការងារក៏ដោយ អ្នកអាចបង្ហាញពីគម្រោងសិក្សា (Academic
                                 Projects) ការងារស្ម័គ្រចិត្ត (Volunteer Work) ការហាត់ការងារ (Internship)
                                 និងជំនាញផ្ទាល់ខ្លួន។ ចំណុចសំខាន់គឺត្រូវបង្ហាញពីឆន្ទៈក្នុងការរៀនសូត្រ ការទទួលខុសត្រូវ
                                 និងសមត្ថភាពក្នុងការអភិវឌ្ឍខ្លួន។</p>
                         </div>
                     </details>
-                    <details class="accordion-item" name="accordionExample">
-                        <summary class="accordion-header">
-                            តើការសម្ភាសន៍ការងារមានសារៈសំខាន់យ៉ាងដូចម្តេច?
+                    <details class="cv-mistake-item" name="cvMistakes" data-aos="fade-up" data-aos-delay="150">
+                        <summary>
+                            <span class="cv-mistake-number">03</span>
+                            <span class="cv-mistake-title">តើការសម្ភាសន៍ការងារមានសារៈសំខាន់យ៉ាងដូចម្តេច?</span>
                             <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
-                                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
                                 <path d="m2 5 6 6 6-6" />
                             </svg>
                         </summary>
-                        <div class="accordion-body">
+                        <div class="cv-mistake-body">
                             <p>ការសម្ភាសន៍ការងារគឺជាឱកាសសម្រាប់បេក្ខជនបង្ហាញពីសមត្ថភាព ចំណេះដឹង
                                 និងបុគ្គលិកលក្ខណៈរបស់ខ្លួនទៅកាន់និយោជក។ ការត្រៀមខ្លួនជាមុន ដូចជាការសិក្សាអំពីក្រុមហ៊ុន
                                 ការហាត់ឆ្លើយសំណួរ និងការស្លៀកពាក់ឱ្យបានសមរម្យ អាចជួយបង្កើនទំនុកចិត្ត
                                 និងឱកាសទទួលបានការងារ។</p>
                         </div>
                     </details>
-                    <details class="accordion-item" name="accordionExample">
-                        <summary class="accordion-header">
-                            តើជំនាញអ្វីខ្លះដែលនិស្សិតគួរមានមុនពេលចូលបម្រើការងារ?
+                    <details class="cv-mistake-item" name="cvMistakes" data-aos="fade-up" data-aos-delay="200">
+                        <summary>
+                            <span class="cv-mistake-number">04</span>
+                            <span class="cv-mistake-title">តើជំនាញអ្វីខ្លះដែលនិស្សិតគួរមានមុនពេលចូលបម្រើការងារ?</span>
                             <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
-                                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
                                 <path d="m2 5 6 6 6-6" />
                             </svg>
                         </summary>
-                        <div class="accordion-body">
+                        <div class="cv-mistake-body">
                             <p>និស្សិតគួរអភិវឌ្ឍជំនាញសំខាន់ៗដូចជា ការប្រាស្រ័យទាក់ទង (Communication Skills)
                                 ការធ្វើការជាក្រុម (Teamwork) ការដោះស្រាយបញ្ហា (Problem-Solving) ការគ្រប់គ្រងពេលវេលា
                                 (Time Management) និងជំនាញបច្ចេកទេស (Technical Skills)
                                 ដើម្បីត្រៀមខ្លួនសម្រាប់ទីផ្សារការងារ។</p>
                         </div>
                     </details>
-                    <details class="accordion-item" name="accordionExample">
-                        <summary class="accordion-header">
-                            មិនបានពិនិត្យកំហុសអក្ខរាវិរុទ្ធ និងឈ្មោះឯកសារ
+                    <details class="cv-mistake-item" name="cvMistakes" data-aos="fade-up" data-aos-delay="250">
+                        <summary>
+                            <span class="cv-mistake-number">05</span>
+                            <span class="cv-mistake-title">មិនបានពិនិត្យកំហុសអក្ខរាវិរុទ្ធ និងឈ្មោះឯកសារ</span>
                             <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16"
-                                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+                                fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"
+                                aria-hidden="true">
                                 <path d="m2 5 6 6 6-6" />
                             </svg>
                         </summary>
-                        <div class="accordion-body">
+                        <div class="cv-mistake-body">
                             <p>ពិនិត្យម្តងទៀតអំពីឈ្មោះអ្នកទទួល ឈ្មោះក្រុមហ៊ុន និងឈ្មោះឯកសារ
                                 ព្រោះកំហុសតូចៗអាចធ្វើឱ្យអ្នកបាត់ឱកាស។</p>
                         </div>
                     </details>
                 </div>
-
             </div>
         </section>
+        <!-- ============ CTA ============ -->
         <div class="container">
-
-
-            <div class="cv-cta">
+            <div class="cv-cta" data-aos="zoom-in">
                 <div>
                     <h3>ត្រៀមខ្លួនដាក់ពាក្យហើយឬនៅ?</h3>
                     <p>ទាញយកគំរូ CV ឥតគិតថ្លៃ ឬស្វែងរកឱកាសដែលសមនឹងអ្នក។</p>
@@ -971,10 +983,41 @@
                 data-bs-dismiss="dialog">បិទ</button>
         </div>
     </dialog>
+    <!-- Logout confirmation -->
+    <dialog class="dialog rounded-6 border-0" id="logoutDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4" style="font-size:2.6rem;color:#dc3545"><i class="fa-solid fa-right-from-bracket"></i>
+            </div>
+            <h4 class="fw-bold mb-3">តើអ្នកប្រាកដថាចង់ចាកចេញមែនទេ?</h4>
+            <p class="fg-secondary small mb-7">អ្នកនឹងត្រូវចូលប្រើប្រាស់ម្តងទៀត ដើម្បីបន្តប្រើគណនីរបស់អ្នក។</p>
+            <div class="d-flex gap-3 justify-content-center">
+                <button type="button" class="btn-outline theme-secondary rounded-5 py-3 px-6 fw-bold"
+                    data-bs-dismiss="dialog">បោះបង់</button>
+                <button type="button" class="btn-solid theme-danger rounded-5 py-3 px-6 fw-bold" data-bs-toggle="dialog"
+                    data-bs-target="#logoutSuccessDialog" data-bs-dismiss="dialog">ចាកចេញ</button>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Logout success -->
+    <dialog class="dialog rounded-6 border-0" id="logoutSuccessDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4 text-success" style="font-size:3rem"><i class="fa-solid fa-circle-check"></i></div>
+            <h4 class="fw-bold mb-3">ចាកចេញបានជោគជ័យ!</h4>
+            <p class="fg-secondary small mb-7">អ្នកបានចាកចេញពីគណនីរបស់អ្នករួចរាល់។ ជួបគ្នាម្តងទៀត!</p>
+            <a href="index.html" class="btn-solid theme-primary rounded-5 py-3 px-6 fw-bold"
+                style="text-decoration:none">ទៅទំព័រដើម</a>
+        </div>
+    </dialog>
 
     <script type="module">
         import * as bootstrap from './assets/vendor/bootstrap/js/bootstrap.bundle.js';
         window.bootstrap = bootstrap;
+    </script>
+
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
     </script>
 
 </body>
