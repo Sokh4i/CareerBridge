@@ -1,364 +1,568 @@
-<!doctype html >
+<!doctype html>
 <html lang="km" data-bs-theme="light">
 
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>ដាក់ពាក្យ | CareerBridge</title>
-     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="assets/vendor/Bootstrap/css/bootstrap.min.css">
-    <link rel="stylesheet" href="assets/css/phallyka.css">
-    <link rel="stylesheet" href="assets/css/navbar-footer.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ដាក់ពាក្យ | CareerBridge</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/vendor/Bootstrap/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/phallyka.css">
+  <link rel="stylesheet" href="assets/css/navbar-footer.css">
+  <style>
+    :root {
+      --cb-surface: oklab(85.53399999999999% -0.04704 -0.06138 / 0.167);
+      --cb-surface-low: lch(97.93% 1.81 216.06 / 0.895);
+      --cb-card: #FFFFFF;
+      --cb-primary: #183e97;
+      --cb-primary-hover: hwb(218 6% 14%);
+      --cb-primary-soft: hwb(197 77% 2%);
+      --cb-secondary-soft: #b5dcf659;
+      --cb-secondary-text: hwb(194 28% 8%);
+      --cb-ink: #1C1C19;
+      --cb-muted: #50573c;
+      --cb-border: hwb(201 25% 2%);
+    }
+  </style>
 
 <body>
 
-    <!-- Main Navigation Bar -->
-    <nav class="navbar lg:navbar-expand sticky-top border-bottom">
-        <div class="container">
-            <!-- Brand Logo -->
-            <a class="navbar-brand d-flex align-items-center" href="index.html">
-                <img class="logo" src="assets/img/Logo head.png" alt="CareerBridge">
-            </a>
 
-            <!-- Mobile Toggle (now opens a Drawer instead of Collapse) -->
-            <button class="btn-icon navbar-toggler border border-1" type="button" data-bs-toggle="drawer"
-                data-bs-target="#navbarMain" data-bs-theme="light" aria-controls="navbarMain" aria-expanded="false"
-                aria-label="Toggle navigation">
-                <span class="navbar-toggler-icon" aria-hidden="true"></span>
-            </button>
+  <!-- Main Navigation Bar -->
+  <!-- Main Navigation Bar -->
+  <nav class="navbar lg:navbar-expand sticky-top border-bottom">
+    <div class="container">
+      <!-- Brand Logo -->
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img class="logo" src="assets/img/Logo head.png" alt="CareerBridge">
+      </a>
 
-            <!-- Nav Links (Drawer on mobile, inline from lg up) -->
-            <dialog class="drawer drawer-end" tabindex="-1" id="navbarMain" aria-labelledby="navbarMainLabel"
-                data-bs-theme="light">
-                <div class="drawer-header">
-                    <h5 class="drawer-title" id="navbarMainLabel">CareerBridge</h5>
-                    <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      <!-- Mobile Toggle (now opens a Drawer instead of Collapse) -->
+      <button class="btn-icon navbar-toggler border border-1" type="button" data-bs-toggle="drawer"
+        data-bs-target="#navbarMain" data-bs-theme="light" aria-controls="navbarMain" aria-expanded="false"
+        aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+      </button>
+
+      <!-- Nav Links (Drawer on mobile, inline from lg up) -->
+      <dialog class="drawer drawer-end" tabindex="-1" id="navbarMain" aria-labelledby="navbarMainLabel"
+        data-bs-theme="light">
+        <div class="drawer-header">
+          <h5 class="drawer-title" id="navbarMainLabel">CareerBridge</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+        </div>
+
+        <div class="drawer-body">
+          <ul class="navbar-nav m-auto lg:mb-0 mb-3 lg:align-items-center ">
+
+            <li class="nav-item">
+              <a class="nav-link " aria-current="page" href="Home-Page.html">ទំព័រដើម</a>
+            </li>
+
+            <!-- Jobs Menu -->
+            <li class="nav-item">
+              <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+                ការងារ (Jobs) <i class="fa-solid fa-chevron-down ms-1 small"></i>
+              </button>
+              <div class="menu" data-bs-theme="light">
+                <a class="menu-item" href="Internship.html"><i
+                    class="fa-solid fa-user-graduate me-3 fg-info hat"></i>ការងារហាត់ការ
+                  (Internship)</a>
+                <a class="menu-item" href="part-time.html"><i
+                    class="fa-solid fa-clock me-3 fg-warning"></i>ការងារភាគម៉ោង (Part-time)</a>
+                <a class="menu-item" href="full-time.html"><i
+                    class="fa-solid fa-briefcase me-3 fg-success"></i>ការងារពេញម៉ោង
+                  (Full-time)</a>
+
+              </div>
+            </li>
+
+            <!-- Scholarships Menu -->
+            <li class="nav-item">
+              <button class="nav-link active" type="button" data-bs-toggle="menu" aria-expanded="false">
+                អាហារូបករណ៍ <i class="fa-solid fa-chevron-down ms-1 small"></i>
+              </button>
+              <div class="menu" data-bs-theme="light">
+                <a class="menu-item" href="schorlarship.html">
+                  <i class="fa-solid fa-graduation-cap me-3 fg-warning"></i>អាហារូបករណ៍ទូទៅ <span
+                    class="fg-warning">(All Scholarships)</span></a>
+                <a class="menu-item" href="local.html"><i
+                    class="fa-solid fa-flag me-3 fg-danger"></i>អាហារូបករណ៍ក្នុងប្រទេស<span
+                    class="fg-danger">(Local)</span></a>
+                <a class="menu-item" href="international.html"><i
+                    class="fa-solid fa-globe me-3 fg-primary"></i>អាហារូបករណ៍ក្រៅប្រទេស
+                  <span class="fg-primary">(International)</span></a>
+
+              </div>
+            </li>
+
+
+            <!-- Career Resources Menu -->
+            <li class="nav-item">
+              <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+                ឯកសារផ្សេងៗ <i class="fa-solid fa-chevron-down ms-1 small"></i>
+              </button>
+              <div class="menu" data-bs-theme="light">
+                <a class="menu-item" href="Cv-Cover-Letter.html"><i
+                    class="fa-solid fa-file-lines me-3 fg-primary"></i>គន្លឹះសរសេរ CV & Cover
+                  Letter</a>
+                <a class="menu-item" href="CV-Templates.html"><i class="fa-solid fa-download me-3 fg-success"></i>ទាញយក
+                  CV Templates
+                  ឥតគិតថ្លៃ</a>
+                <a class="menu-item" href="Job-Interview-Tips.html"><i
+                    class="fa-solid fa-comments me-3 fg-warning"></i>គន្លឹះសម្ភាសន៍ការងារ</a>
+
+              </div>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link" href="Contact.html">ទំនាក់ទំនង</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link hvr-underline-from-center " aria-current="page" href="about.html">អំពីយើង</a>
+            </li>
+          </ul>
+
+          <div class="nav-actions d-flex align-items-center gap-3">
+            <!-- Notification Bell Menu -->
+            <div class="position-relative d-flex align-items-center gap-3">
+              <button type="button" class="btn-text theme-secondary btn-icon nav-noti-btn position-relative"
+                id="notificationDropdown" data-bs-toggle="menu" data-bs-placement="bottom-end" title="ការជូនដំណឹង"
+                aria-label="ការជូនដំណឹង">
+                <i class="fa-regular fa-bell fs-lg"></i>
+                <span
+                  class="position-absolute top-0 start-100 translate-middle badge theme-danger rounded-pill shadow-sm"
+                  id="notiBadge">
+                  3
+                  <span class="visually-hidden">unread notifications</span>
+                </span>
+              </button>
+
+              <div class="menu noti-menu shadow-lg" aria-labelledby="notificationDropdown">
+                <div class="noti-header d-flex justify-content-between align-items-center bg-1 p-5 border-bottom">
+                  <h6 class="m-0 fw-bold fg-1 fs-md">
+                    <i class="fa-solid fa-bell fg-primary me-3"></i>ការជូនដំណឹង (Notifications)
+                  </h6>
                 </div>
 
-                <div class="drawer-body">
-                    <ul class="navbar-nav m-auto lg:mb-0 mb-3 lg:align-items-center ">
+                <div class="noti-list">
+                  <!-- Alert 1: Application Sent -->
+                  <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5" href="#">
+                    <div
+                      class="noti-icon bg-subtle-success fg-emphasis-success rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
+                      <i class="fa-solid fa-circle-check fs-md"></i>
+                    </div>
+                    <div class="flex-grow-1 text-wrap">
+                      <div class="d-flex justify-content-between align-items-center mb-1">
+                        <strong class="fg-1 small">ដាក់ពាក្យជោគជ័យ</strong>
+                        <span class="fg-2 noti-time">10 នាទីមុន</span>
+                      </div>
+                      <p class="mb-0 fg-2 small lh-sm">
+                        ការដាក់ពាក្យរបស់អ្នកសម្រាប់ <strong>Junior Web Developer</strong>
+                        ត្រូវបានបញ្ជូនជោគជ័យ។
+                      </p>
+                    </div>
+                  </a>
 
-                        <li class="nav-item">
-                            <a class="nav-link " aria-current="page" href="index.html">ទំព័រដើម</a>
-                        </li>
+                  <!-- Alert 2: CV Status / Interview Alert -->
+                  <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5" href="#">
+                    <div
+                      class="noti-icon bg-subtle-primary fg-emphasis-primary rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
+                      <i class="fa-solid fa-user-tie fs-md"></i>
+                    </div>
+                    <div class="flex-grow-1 text-wrap">
+                      <div class="d-flex justify-content-between align-items-center mb-1">
+                        <strong class="fg-1 small">កំពុងពិនិត្យ CV / ហៅសម្ភាសន៍</strong>
+                        <span class="fg-2 noti-time">2 ម៉ោងមុន</span>
+                      </div>
+                      <p class="mb-0 fg-2 small lh-sm">
+                        ធនាគារ <strong>ABA Bank</strong> បានពិនិត្យ CV របស់អ្នក
+                        និងបានអញ្ជើញអ្នកចូលរួមសម្ភាសន៍។
+                      </p>
+                    </div>
+                  </a>
+                  <!-- Alert 3: Deadline Alert -->
+                  <a class="menu-item p-5 unread d-flex align-items-start gap-5" href="#">
+                    <div
+                      class="noti-icon bg-subtle-warning fg-emphasis-warning rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
+                      <i class="fa-solid fa-triangle-exclamation fs-md"></i>
+                    </div>
+                    <div class="flex-grow-1 text-wrap">
+                      <div class="d-flex justify-content-between align-items-center mb-1">
+                        <strong class="fg-1 small">ជិតផុតកំណត់ដាក់ពាក្យ</strong>
+                        <span class="fg-2 noti-time">1 ថ្ងៃមុន</span>
+                      </div>
+                      <p class="mb-0 fg-2 small lh-sm">
+                        អាហារូបករណ៍ <strong>MEXT Japan Scholarship</strong>
+                        នឹងផុតកំណត់ទទួលពាក្យក្នុងពេល 2 ថ្ងៃទៀត!
+                      </p>
+                    </div>
+                  </a>
+                </div>
 
-                        <!-- Jobs Menu -->
-                        <li class="nav-item">
-                            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
-                                ការងារ (Jobs) <i class="fa-solid fa-chevron-down ms-1 small"></i>
-                            </button>
-                            <div class="menu" data-bs-theme="light">
-                                <a class="menu-item" href="#featured-section"><i
-                                        class="fa-solid fa-user-graduate me-3 fg-info hat"></i>ការងារហាត់ការ
-                                    (Internship)</a>
-                                <a class="menu-item" href="#featured-section"><i
-                                        class="fa-solid fa-clock me-3 fg-warning"></i>ការងារភាគម៉ោង (Part-time)</a>
-                                <a class="menu-item" href="#featured-section"><i
-                                        class="fa-solid fa-briefcase me-3 fg-success"></i>ការងារពេញម៉ោង
-                                    (Full-time)</a>
+                <div class="noti-footer text-center p-3 bg-1 border-top">
+                  <a href="applications.html" class="fg-primary fw-semibold text-decoration-none small">
+                    មើលប្រវត្តិដាក់ពាក្យទាំងអស់ <i class="fa-solid fa-arrow-right ms-1"></i>
+                  </a>
+                </div>
+              </div>
 
-                            </div>
-                        </li>
+              <!-- Userrrr -->
+              <button type="button" class="btn-text theme-secondary btn-icon nav-user-btn" id="userDropdown"
+                data-bs-toggle="menu" data-bs-placement="bottom-end" title="គណនី" aria-label="គណនី">
+                <span class="avatar avatar-lg">
+                  <img class="avatar-img" src="assets/img/Sokhai/profile/_MG_2053%20copy5.jpg" alt="Profile">
+                </span>
+              </button>
+              <!-- User list Menu  -->
+              <div class="menu user-menu shadow-lg" aria-labelledby="userDropdown">
+                <a class="menu-item" href="#"><i class="fa-regular fa-user me-3 fg-primary"></i>ព័ត៌មានផ្ទាល់ខ្លួន</a>
+                <a class="menu-item" href="#"><i class="fa-solid fa-gear me-3 fg-secondary"></i>ការកំណត់</a>
+                <hr class="menu-divider">
+                <a class="menu-item" href="#"><i class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
+              </div>
+            </div>
 
-                        <!-- Scholarships Menu -->
-                        <li class="nav-item">
-                            <button class="nav-link active" type="button" data-bs-toggle="menu" aria-expanded="false">
-                                អាហារូបករណ៍ <i class="fa-solid fa-chevron-down ms-1 small"></i>
-                            </button>
-                            <div class="menu" data-bs-theme="light">
-                                <a class="menu-item" href="#featured-section"><i
-                                        class="fa-solid fa-flag me-3 fg-danger"></i>អាហារូបករណ៍ក្នុងប្រទេស (Local)</a>
-                                <a class="menu-item" href="#featured-section"><i
-                                        class="fa-solid fa-globe me-3 fg-primary"></i>អាហារូបករណ៍ក្រៅប្រទេស
-                                    (International)</a>
-
-                            </div>
-                        </li>
-
-                        <!-- Career Resources Menu -->
-                        <li class="nav-item">
-                            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
-                                ឯកសារផ្សេងៗ <i class="fa-solid fa-chevron-down ms-1 small"></i>
-                            </button>
-                            <div class="menu" data-bs-theme="light">
-                                <a class="menu-item" href="#resources-section"><i
-                                        class="fa-solid fa-file-lines me-3 fg-primary"></i>គន្លឹះសរសេរ CV & Cover
-                                    Letter</a>
-                                <a class="menu-item" href="#resources-section"><i
-                                        class="fa-solid fa-download me-3 fg-success"></i>ទាញយក CV Templates
-                                    ឥតគិតថ្លៃ</a>
-                                <a class="menu-item" href="#resources-section"><i
-                                        class="fa-solid fa-comments me-3 fg-warning"></i>គន្លឹះសម្ភាសន៍ការងារ</a>
-
-                            </div>
-                        </li>
-
-                        <li class="nav-item">
-                            <a class="nav-link" href="#contact-section">ទំនាក់ទំនង</a>
-                        </li>
-                    </ul>
-
-                    <div class="nav-actions d-flex align-items-center gap-3">
-                        <!-- Notification Bell Menu -->
-                        <div class="position-relative d-flex align-items-center gap-3">
-                            <button type="button"
-                                class="btn-text theme-secondary btn-icon nav-noti-btn position-relative"
-                                id="notificationDropdown" data-bs-toggle="menu" data-bs-placement="bottom-end"
-                                title="ការជូនដំណឹង" aria-label="ការជូនដំណឹង">
-                                <i class="fa-regular fa-bell fs-lg"></i>
-                                <span
-                                    class="position-absolute top-0 start-100 translate-middle badge theme-danger rounded-pill shadow-sm"
-                                    id="notiBadge">
-                                    3
-                                    <span class="visually-hidden">unread notifications</span>
-                                </span>
-                            </button>
-
-                            <div class="menu noti-menu shadow-lg" aria-labelledby="notificationDropdown">
-                                <div
-                                    class="noti-header d-flex justify-content-between align-items-center bg-1 p-5 border-bottom">
-                                    <h6 class="m-0 fw-bold fg-1 fs-md">
-                                        <i class="fa-solid fa-bell fg-primary me-3"></i>ការជូនដំណឹង (Notifications)
-                                    </h6>
-                                </div>
-
-                                <div class="noti-list">
-                                    <!-- Alert 1: Application Sent -->
-                                    <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5"
-                                        href="#">
-                                        <div
-                                            class="noti-icon bg-subtle-success fg-emphasis-success rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-circle-check fs-md"></i>
-                                        </div>
-                                        <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
-                                                <strong class="fg-1 small">ដាក់ពាក្យជោគជ័យ</strong>
-                                                <span class="fg-2 noti-time">10 នាទីមុន</span>
-                                            </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                ការដាក់ពាក្យរបស់អ្នកសម្រាប់ <strong>Junior Web Developer</strong>
-                                                ត្រូវបានបញ្ជូនជោគជ័យ។
-                                            </p>
-                                        </div>
-                                    </a>
-
-                                    <!-- Alert 2: CV Status / Interview Alert -->
-                                    <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5"
-                                        href="#">
-                                        <div
-                                            class="noti-icon bg-subtle-primary fg-emphasis-primary rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-user-tie fs-md"></i>
-                                        </div>
-                                        <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
-                                                <strong class="fg-1 small">កំពុងពិនិត្យ CV / ហៅសម្ភាសន៍</strong>
-                                                <span class="fg-2 noti-time">2 ម៉ោងមុន</span>
-                                            </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                ធនាគារ <strong>ABA Bank</strong> បានពិនិត្យ CV របស់អ្នក
-                                                និងបានអញ្ជើញអ្នកចូលរួមសម្ភាសន៍។
-                                            </p>
-                                        </div>
-                                    </a>
-                                    <!-- Alert 3: Deadline Alert -->
-                                    <a class="menu-item p-5 unread d-flex align-items-start gap-5" href="#">
-                                        <div
-                                            class="noti-icon bg-subtle-warning fg-emphasis-warning rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-triangle-exclamation fs-md"></i>
-                                        </div>
-                                        <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
-                                                <strong class="fg-1 small">ជិតផុតកំណត់ដាក់ពាក្យ</strong>
-                                                <span class="fg-2 noti-time">1 ថ្ងៃមុន</span>
-                                            </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                អាហារូបករណ៍ <strong>MEXT Japan Scholarship</strong>
-                                                នឹងផុតកំណត់ទទួលពាក្យក្នុងពេល 2 ថ្ងៃទៀត!
-                                            </p>
-                                        </div>
-                                    </a>
-                                </div>
-
-                                <div class="noti-footer text-center p-3 bg-1 border-top">
-                                    <a href="applications.html"
-                                        class="fg-primary fw-semibold text-decoration-none small">
-                                        មើលប្រវត្តិដាក់ពាក្យទាំងអស់ <i class="fa-solid fa-arrow-right ms-1"></i>
-                                    </a>
-                                </div>
-                            </div>
-
-                            <!-- Userrrr -->
-                            <button type="button" class="btn-text theme-secondary btn-icon nav-user-btn"
-                                id="userDropdown" data-bs-toggle="menu" data-bs-placement="bottom-end" title="គណនី"
-                                aria-label="គណនី">
-                                <span class="avatar avatar-lg">
-                                    <img class="avatar-img" src="assets/img/Sokhai/profile/_MG_2053%20copy5.jpg"
-                                        alt="Profile">
-                                </span>
-                            </button>
-                            <!-- User list Menu  -->
-                            <div class="menu user-menu shadow-lg" aria-labelledby="userDropdown">
-                                <a class="menu-item" href="#"><i
-                                        class="fa-regular fa-user me-3 fg-primary"></i>ព័ត៌មានផ្ទាល់ខ្លួន</a>
-                                <a class="menu-item" href="#"><i
-                                        class="fa-solid fa-gear me-3 fg-secondary"></i>ការកំណត់</a>
-                                <hr class="menu-divider">
-                                <a class="menu-item" href="#"><i
-                                        class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
-                            </div>
-                        </div>
-
-                        <!-- Auth Action Buttons -->
-                        <!-- <div class="d-flex align-items-center gap-3">
+            <!-- Auth Action Buttons -->
+            <!-- <div class="d-flex align-items-center gap-3">
 
                         </div> -->
-                    </div>
-                </div>
-            </dialog>
+          </div>
         </div>
-    </nav>
+      </dialog>
+    </div>
+  </nav>
+  <!-- Page Header -->
+  <header class="cb-header">
+    <div class="container" style="max-width: 900px;">
+      <span class="cb-eyebrow mb-3">
+        <i class="fa-solid fa-graduation-cap"></i> APPLICATION FORM
+      </span>
+      <h1 class="fw-bold display-6 mb-2">ទម្រង់ដាក់ពាក្យអាហារូបករណ៍</h1>
+      <p class="mb-4" style="color: var(--cb-muted);">
+        សូមបំពេញព័ត៌មានរបស់អ្នកឱ្យបានត្រឹមត្រូវ និងពិនិត្យម្តងទៀតមុនពេលដាក់ស្នើ។
+      </p>
 
-    <header class="page-head-apply">
-        <div class="container"><span class="eyebrow">APPLICATION FORM</span>
-            <h1 class="fw-bold ">ទម្រង់ដាក់ពាក្យអាហារូបករណ៍</h1>
-            <p class="fw-bold">សូមបំពេញព័ត៌មានរបស់អ្នកឱ្យបានត្រឹមត្រូវ និងពិនិត្យម្តងទៀតមុនពេលដាក់ស្នើ។</p>
+      <!-- 3-Step Section Strip -->
+      <div class="row g-3">
+        <div class="col-md-4">
+          <a href="#personal-info" class="cb-step-pill active d-flex align-items-center gap-3">
+            <span class="cb-step-num">1</span>
+            <div>
+              <div class="fw-semibold small">ព័ត៌មានផ្ទាល់ខ្លួន</div>
+              <div class="small" style="color: var(--cb-muted);">ឈ្មោះ និងទំនាក់ទំនង</div>
+            </div>
+          </a>
         </div>
-    </header>
-    <main class="section">
-        <div class="container">
-            <form class="form-card" action="#" method="post">
-                <h2 class="section-title fs-4 mb-1">ព័ត៌មានផ្ទាល់ខ្លួន</h2>
-                <p class="text-secondary mb-4">សូមបំពេញគ្រប់ប្រអប់ដែលមានសញ្ញា *។</p>
-                <div class="row g-3">
-                    <div class="col-md-6"><label class="form-label">ឈ្មោះពេញ *</label><input class="form-control"
-                            type="text" placeholder="បញ្ចូលឈ្មោះពេញ" required></div>
-                    <div class="col-md-6"><label class="form-label">ថ្ងៃខែឆ្នាំកំណើត *</label><input
-                            class="form-control" type="date" required></div>
-                    <div class="col-md-6"><label class="form-label">អ៊ីមែល *</label><input class="form-control"
-                            type="email" placeholder="example@email.com" required></div>
-                    <div class="col-md-6"><label class="form-label">លេខទូរស័ព្ទ *</label><input class="form-control"
-                            type="tel" placeholder="បញ្ចូលលេខទូរស័ព្ទ" required></div>
-                    <div class="col-md-6"><label class="form-label">អាហារូបករណ៍ដែលចង់ដាក់ពាក្យ *</label><select
-                            class="form-select" required>
-                            <option value="">-- ជ្រើសរើសអាហារូបករណ៍ --</option>
-                            <optgroup label="ក្នុងស្រុក">
-                                <option>អាហារូបករណ៍ថ្នាក់បរិញ្ញាបត្រ (កម្ពុជា)</option>
-                                <option>អាហារូបករណ៍បច្ចេកវិទ្យា (កម្ពុជា)</option>
-                                <option>ជំនួយសិក្សាវិទ្យាសាស្ត្រ (កម្ពុជា)</option>
-                            </optgroup>
-                            <optgroup label="អន្តរជាតិ">
-                                <option>អាហារូបករណ៍ប្រទេសជប៉ុន</option>
-                                <option>អាហារូបករណ៍ប្រទេសចិន</option>
-                                <option>អាហារូបករណ៍ប្រទេសកូរ៉េ</option>
-                                <option>អាហារូបករណ៍ប្រទេសអូស្ត្រាលី</option>
-                            </optgroup>
-                        </select></div>
-                    <div class="col-md-6"><label class="form-label">កម្រិតសិក្សាបច្ចុប្បន្ន *</label><select
-                            class="form-select" required>
-                            <option value="">-- ជ្រើសរើស --</option>
-                            <option>វិទ្យាល័យ</option>
-                            <option>បរិញ្ញាបត្រ</option>
-                            <option>អនុបណ្ឌិត</option>
-                            <option>បណ្ឌិត</option>
-                        </select></div>
-                    <div class="col-md-6"><label class="form-label">សាលា / សាកលវិទ្យាល័យបច្ចុប្បន្ន *</label><input
-                            class="form-control" type="text" placeholder="ឈ្មោះស្ថាប័នសិក្សា" required></div>
-                    <div class="col-md-6"><label class="form-label">ជំនាញដែលចង់សិក្សា *</label><input
-                            class="form-control" type="text" placeholder="ឧ. Computer Science" required></div>
-                    <div class="col-12"><label class="form-label">ហេតុអ្វីអ្នកចង់ទទួលបានអាហារូបករណ៍នេះ?
-                            *</label><textarea class="form-control" rows="4"
-                            placeholder="សរសេរអំពីគោលដៅ និងមូលហេតុរបស់អ្នក..." required></textarea></div>
-                    <div class="col-md-6"><label class="form-label">ភ្ជាប់ CV (PDF)</label><input class="form-control"
-                            type="file" accept=".pdf"></div>
-                    <div class="col-md-6"><label class="form-label">ភ្ជាប់ព្រឹត្តិបត្រពិន្ទុ (PDF)</label><input
-                            class="form-control" type="file" accept=".pdf"></div>
-                    <div class="col-12">
-                        <div class="form-check mt-2"><input class="form-check-input" type="checkbox" id="agree"
-                                required><label class="form-check-label"
-                                for="agree">ខ្ញុំបញ្ជាក់ថាព័ត៌មានដែលបានបំពេញគឺត្រឹមត្រូវ។</label></div>
-                    </div>
-                    <div class="col-12 d-flex flex-wrap gap-2 mt-3"><button type="submit"
-                            class="btn btn-primary rounded-pill px-4 py-2">ដាក់ពាក្យ <i
-                                class="fa-solid fa-paper-plane ms-2"></i></button><a href="schorlarship.html"
-                            class="btn btn-outline-secondary rounded-pill px-4 py-2">ត្រឡប់ទៅទំព័រដើម</a></div>
-                    
-                </div>
-            </form>
+        <div class="col-md-4">
+          <a href="#academic-info" class="cb-step-pill d-flex align-items-center gap-3">
+            <span class="cb-step-num">2</span>
+            <div>
+              <div class="fw-semibold small">ប្រវត្តិសិក្សា</div>
+              <div class="small" style="color: var(--cb-muted);">កម្មវិធី និងសាកលវិទ្យាល័យ</div>
+            </div>
+          </a>
         </div>
-    </main>
+        <div class="col-md-4">
+          <a href="#documents-info" class="cb-step-pill d-flex align-items-center gap-3">
+            <span class="cb-step-num">3</span>
+            <div>
+              <div class="fw-semibold small">គោលបំណង និងឯកសារ</div>
+              <div class="small" style="color: var(--cb-muted);">CV និងព្រឹត្តិបត្រពិន្ទុ</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
 
+  <!-- Main Form Body -->
+  <main class="py-5">
+    <div class="container" style="max-width: 900px;">
+      <form id="applyForm" action="#" method="post" class="d-flex flex-column gap-4">
 
-    <!-- Footer -->
-    <footer class="pt-12 pb-7">
-        <div class="container">
-            <div class="row g-7">
-                <!-- Brand Info -->
-                <div class="lg:col-4">
-                    <a class="navbar-brand d-flex align-items-center cb-text-white mb-5" href="#">
-                        <img src="assets/img/logo 3.png" alt="CareerBridge" class="logo">
-                    </a>
-                    <p class="small cb-text-white mb-5 text-footer">
-                        CareerBridge គឺជាវេទិការស្វែងរកការងារ និងអាហារូបករណ៍ឥតគិតថ្លៃ
-                        រចនាឡើងយ៉ាងពិសេសសម្រាប់សិស្ស-និស្សិត និងអ្នកទើបបញ្ចប់ការសិក្សានៅកម្ពុជា។
-                    </p>
-                    <div class="d-flex gap-5">
-                        <a href="#" class="cb-text-white" aria-label="Facebook"><i
-                                class="fa-brands fa-facebook fs-lg"></i></a>
-                        <a href="#" class="cb-text-white" aria-label="Telegram"><i
-                                class="fa-brands fa-telegram fs-lg"></i></a>
-                    </div>
-                </div>
+        <!-- Section 1: Personal Info -->
+        <section id="personal-info" class="cb-card">
+          <div class="cb-card-header d-flex justify-content-between align-items-start gap-3">
+            <div>
+              <h2 class="fs-4 fw-bold mb-1">ព័ត៌មានផ្ទាល់ខ្លួន</h2>
+              <p class="small mb-0" style="color: var(--cb-muted);">សូមបំពេញគ្រប់ប្រអប់ដែលមានសញ្ញា *។</p>
+            </div>
+            <span class="cb-part-badge">ផ្នែកទី 1</span>
+          </div>
 
-                <!-- Quick Links -->
-                <div class="col-6 lg:col-2">
-                    <h5>តំណភ្ជាប់រហ័ស</h5>
-                    <ul class="list-unstyled">
-                        <li class="mb-3"><a href="#">ទំព័រដើម</a></li>
-                        <li class="mb-3"><a href="#featured-section">ស្វែងរកការងារ</a></li>
-                        <li class="mb-3"><a href="#featured-section">អាហារូបករណ៍</a></li>
-                        <li class="mb-3"><a href="#resources-section">ធនធាន CV</a></li>
-                    </ul>
-                </div>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">ឈ្មោះពេញ *</label>
+              <input class="form-control" type="text" placeholder="បញ្ចូលឈ្មោះពេញ" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">ថ្ងៃខែឆ្នាំកំណើត *</label>
+              <input class="form-control" type="date" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">អ៊ីមែល *</label>
+              <input class="form-control" type="email" placeholder="example@email.com" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">លេខទូរស័ព្ទ *</label>
+              <input class="form-control" type="tel" placeholder="បញ្ចូលលេខទូរស័ព្ទ" required>
+            </div>
+          </div>
+        </section>
 
-                <!-- Categories Links -->
-                <div class="col-6 lg:col-2">
-                    <h5>ប្រភេទការងារ</h5>
-                    <ul class="list-unstyled">
-                        <li class="mb-3"><a href="#">Internships</a></li>
-                        <li class="mb-3"><a href="#">Part-Time Jobs</a></li>
-                        <li class="mb-3"><a href="#">Full-Time Jobs</a></li>
-                        <li class="mb-3"><a href="#">អាហារូបករណ៍ក្រៅប្រទេស</a></li>
-                    </ul>
-                </div>
+        <!-- Section 2: Scholarship & Academic -->
+        <section id="academic-info" class="cb-card">
+          <div class="cb-card-header d-flex justify-content-between align-items-start gap-3">
+            <div>
+              <h2 class="fs-4 fw-bold mb-1">ប្រវត្តិសិក្សា និងអាហារូបករណ៍</h2>
+              <p class="small mb-0" style="color: var(--cb-muted);">ជ្រើសរើសកម្មវិធីអាហារូបករណ៍
+                និងបញ្ជាក់ព័ត៌មានសិក្សាបច្ចុប្បន្ន។</p>
+            </div>
+            <span class="cb-part-badge">ផ្នែកទី 2</span>
+          </div>
 
-                <!-- Academic Assignment Credit -->
-                <div class="lg:col-4">
-                    <h5>ទំនាក់ទំនង</h5>
-                    <p class="small cb-text-white-75 mb-3">
-                        <i class="fa-solid fa-location-dot"></i>
-                        <strong>#42 ផ្លូវ 606 សង្កាត់បឹងកក់ ២ ខណ្ឌទួលគោក រាជធានីភ្នំពេញ, Phnom Penh, Cambodia</strong>
-                    </p>
-                    <p class="small cb-text-white-75 mb-3">
-                        <i class="fa-solid fa-phone"></i>
-                        <strong>+123 12345678</strong>
-                    </p>
-                    <p class="small cb-text-white-75 mb-3">
-                        <i class="fa-solid fa-envelope"></i>
-                        <strong>Email : CareerBridge@gmail.com</strong>
-                    </p>
-                </div>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">អាហារូបករណ៍ដែលចង់ដាក់ពាក្យ *</label>
+              <select class="form-select" required>
+                <option value="">-- ជ្រើសរើសអាហារូបករណ៍ --</option>
+                <optgroup label="ក្នុងស្រុក">
+                  <option>អាហារូបករណ៍ថ្នាក់បរិញ្ញាបត្រ (កម្ពុជា)</option>
+                  <option>អាហារូបករណ៍បច្ចេកវិទ្យា (កម្ពុជា)</option>
+                  <option>ជំនួយសិក្សាវិទ្យាសាស្ត្រ (កម្ពុជា)</option>
+                </optgroup>
+                <optgroup label="អន្តរជាតិ">
+                  <option>អាហារូបករណ៍ប្រទេសជប៉ុន</option>
+                  <option>អាហារូបករណ៍ប្រទេសចិន</option>
+                  <option>អាហារូបករណ៍ប្រទេសកូរ៉េ</option>
+                  <option>អាហារូបករណ៍ប្រទេសអូស្ត្រាលី</option>
+                </optgroup>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">កម្រិតសិក្សាបច្ចុប្បន្ន *</label>
+              <select class="form-select" required>
+                <option value="">-- ជ្រើសរើស --</option>
+                <option>វិទ្យាល័យ</option>
+                <option>បរិញ្ញាបត្រ</option>
+                <option>អនុបណ្ឌិត</option>
+                <option>បណ្ឌិត</option>
+              </select>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">សាលា / សាកលវិទ្យាល័យបច្ចុប្បន្ន *</label>
+              <input class="form-control" type="text" placeholder="ឈ្មោះស្ថាប័នសិក្សា" required>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">ជំនាញដែលចង់សិក្សា *</label>
+              <input class="form-control" type="text" placeholder="ឧ. Computer Science" required>
+            </div>
+          </div>
+        </section>
+
+        <!-- Section 3: Motivation & Attachments -->
+        <section id="documents-info" class="cb-card">
+          <div class="cb-card-header d-flex justify-content-between align-items-start gap-3">
+            <div>
+              <h2 class="fs-4 fw-bold mb-1">គោលបំណង និងឯកសារភ្ជាប់</h2>
+              <p class="small mb-0" style="color: var(--cb-muted);">បង្ហាញពីគោលដៅសិក្សា និងភ្ជាប់ឯកសារ PDF របស់អ្នក។</p>
+            </div>
+            <span class="cb-part-badge">ផ្នែកទី 3</span>
+          </div>
+
+          <div class="row g-3">
+            <div class="col-12">
+              <div class="d-flex justify-content-between align-items-center mb-1">
+                <label class="form-label mb-0">ហេតុអ្វីអ្នកចង់ទទួលបានអាហារូបករណ៍នេះ? *</label>
+                <span id="charCount" class="small" style="color: var(--cb-muted);">0 តួអក្សរ</span>
+              </div>
+              <textarea id="essayInput" class="form-control" rows="4" placeholder="សរសេរអំពីគោលដៅ និងមូលហេតុរបស់អ្នក..."
+                required></textarea>
             </div>
 
-            <!-- Bottom Copyright -->
-            <div class="footer-bottom text-center small">
-                <p class="mb-0">&copy; ២០២៦ CareerBridge KH. រក្សាសិទ្ធិគ្រប់យ៉ាងដោយ
-                    រៀបចំឡើងសម្រាប់និស្សិតកម្ពុជាដែលទើបបញ្ចប់ការសិក្សា។</p>
+            <div class="col-md-6">
+              <label class="cb-dropzone w-100 d-flex flex-column align-items-center text-center gap-2">
+                <span class="cb-dropzone-icon"><i class="fa-solid fa-file-arrow-up"></i></span>
+                <span class="fw-semibold">ភ្ជាប់ CV (PDF)</span>
+                <span id="cvLabel" class="small" style="color: var(--cb-muted);">ចុចដើម្បីជ្រើសរើសឯកសារ PDF</span>
+                <input id="cvInput" type="file" accept=".pdf" class="d-none">
+              </label>
             </div>
+
+            <div class="col-md-6">
+              <label class="cb-dropzone w-100 d-flex flex-column align-items-center text-center gap-2">
+                <span class="cb-dropzone-icon"><i class="fa-solid fa-file-lines"></i></span>
+                <span class="fw-semibold">ភ្ជាប់ព្រឹត្តិបត្រពិន្ទុ (PDF)</span>
+                <span id="transcriptLabel" class="small" style="color: var(--cb-muted);">ចុចដើម្បីជ្រើសរើសឯកសារ
+                  PDF</span>
+                <input id="transcriptInput" type="file" accept=".pdf" class="d-none">
+              </label>
+            </div>
+
+            <div class="col-12">
+              <div class="cb-agree-box form-check d-flex align-items-center gap-2 mb-0">
+                <input class="form-check-input ms-0 mt-0" type="checkbox" id="agree" required>
+                <label class="form-check-label" for="agree">ខ្ញុំបញ្ជាក់ថាព័ត៌មានដែលបានបំពេញគឺត្រឹមត្រូវ។</label>
+              </div>
+            </div>
+
+            <div class="col-12 d-flex flex-wrap gap-3 pt-2">
+              <button type="submit" class="btn btn-cb-primary rounded-pill">
+                ដាក់ពាក្យ <i class="fa-solid fa-paper-plane ms-2"></i>
+              </button>
+              <a href="schorlarship.html" class="btn btn-cb-secondary rounded-pill">
+                ត្រឡប់ទៅទំព័រដើម
+              </a>
+            </div>
+          </div>
+        </section>
+
+      </form>
+    </div>
+  </main>
+
+<!-- Success Dialog -->
+<dialog class="dialog text-center" id="successDialog" aria-labelledby="successDialogTitle">
+  <div class="dialog-header border-0 pb-0 justify-content-end">
+    <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+  </div>
+
+  <div class="dialog-body pt-0 px-3 pb-3">
+    <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3"
+      style="width: 6.25rem; height: 6.25rem; background-color: #DCFCE7; color: #14532D; font-size: 2rem;">
+      <i class="fa-solid fa-circle-check"></i>
+    </div>
+    <div class="mb-3">
+      <span class="d-inline-flex align-items-center px-3 py-1 rounded-pill small fw-semibold"
+        style="background-color: #DCFCE7; color: #14532D;">
+        APPLICATION SUBMITTED • បានដាក់ស្នើដោយជោគជ័យ
+      </span>
+    </div>
+    <h3 id="successDialogTitle" class="dialog-title fs-4 fw-bold mb-2">អរគុណសម្រាប់ការដាក់ពាក្យ!</h3>
+    <p class="small mb-4" style="color: var(--cb-muted);">
+      ពាក្យស្នើសុំអាហារូបករណ៍របស់អ្នកត្រូវបានបញ្ជូនដោយជោគជ័យ។ យើងនឹងពិនិត្យឯកសារ និងជូនដំណឹងតាមអ៊ីមែលឆាប់ៗនេះ។
+    </p>
+    <div class="rounded-3 px-3 py-2 mb-4 d-flex flex-wrap align-items-center justify-content-center gap-2"
+      style="background-color: var(--cb-surface-low);">
+      <span class="small" style="color: var(--cb-muted);">លេខសម្គាល់ពាក្យស្នើសុំ៖</span>
+      <strong id="modalRefCode" style="color: var(--cb-primary);">CB-2026-08492</strong>
+      <button id="copyBtn" type="button" class="btn btn-sm btn-light border rounded-pill px-3 py-1">
+        <i class="fa-regular fa-copy me-1"></i><span id="copyText">ចម្លង</span>
+      </button>
+    </div>
+    <div class="rounded-3 p-3 text-start small" style="background-color: var(--cb-surface-low);">
+      <div class="d-flex justify-content-between gap-2 mb-1">
+        <span style="color: var(--cb-muted);">អាហារូបករណ៍</span>
+        <strong id="summaryScholarship" class="text-end">អាហារូបករណ៍ប្រទេសជប៉ុន</strong>
+      </div>
+      <div class="d-flex justify-content-between gap-2">
+        <span style="color: var(--cb-muted);">ស្ថានភាព</span>
+        <strong style="color: #14532D;">កំពុងរង់ចាំការពិនិត្យ</strong>
+      </div>
+    </div>
+  </div>
+
+  <div class="dialog-footer border-0 justify-content-center gap-2">
+    <a href="Profile.html" href="application" class="btn btn-cb-primary rounded-pill">
+      <i class="fa-solid fa-list-check me-2"></i>មើលប្រវត្តិដាក់ពាក្យ
+    </a>
+    <button type="button" class="btn btn-cb-secondary rounded-pill" data-bs-dismiss="dialog">បិទ</button>
+  </div>
+</dialog>
+
+
+  <!-- Footer -->
+  <footer class="pt-12 pb-7">
+    <div class="container">
+      <div class="row g-7">
+        <!-- Brand Info -->
+        <div class="lg:col-4">
+          <a class="navbar-brand d-flex align-items-center cb-text-white mb-5" href="#">
+            <img src="assets/img/logo 3.png" alt="CareerBridge" class="logo">
+          </a>
+          <p class="small cb-text-white mb-5 text-footer">
+            CareerBridge គឺជាវេទិការស្វែងរកការងារ និងអាហារូបករណ៍ឥតគិតថ្លៃ
+            រចនាឡើងយ៉ាងពិសេសសម្រាប់សិស្ស-និស្សិត និងអ្នកទើបបញ្ចប់ការសិក្សានៅកម្ពុជា។
+          </p>
+          <div class="d-flex gap-5">
+            <a href="#" class="cb-text-white" aria-label="Facebook"><i class="fa-brands fa-facebook fs-lg"></i></a>
+            <a href="#" class="cb-text-white" aria-label="Telegram"><i class="fa-brands fa-telegram fs-lg"></i></a>
+          </div>
         </div>
-    </footer>
+
+        <!-- Quick Links -->
+        <div class="col-6 lg:col-2">
+          <h5>តំណភ្ជាប់រហ័ស</h5>
+          <ul class="list-unstyled">
+            <li class="mb-3"><a href="#">ទំព័រដើម</a></li>
+            <li class="mb-3"><a href="#featured-section">ស្វែងរកការងារ</a></li>
+            <li class="mb-3"><a href="#featured-section">អាហារូបករណ៍</a></li>
+            <li class="mb-3"><a href="#resources-section">ធនធាន CV</a></li>
+          </ul>
+        </div>
+
+        <!-- Categories Links -->
+        <div class="col-6 lg:col-2">
+          <h5>ប្រភេទការងារ</h5>
+          <ul class="list-unstyled">
+            <li class="mb-3"><a href="#">Internships</a></li>
+            <li class="mb-3"><a href="#">Part-Time Jobs</a></li>
+            <li class="mb-3"><a href="#">Full-Time Jobs</a></li>
+            <li class="mb-3"><a href="#">អាហារូបករណ៍ក្រៅប្រទេស</a></li>
+          </ul>
+        </div>
+
+        <!-- Academic Assignment Credit -->
+        <div class="lg:col-4">
+          <h5>ទំនាក់ទំនង</h5>
+          <p class="small cb-text-white-75 mb-3">
+            <i class="fa-solid fa-location-dot"></i>
+            <strong>#42 ផ្លូវ 606 សង្កាត់បឹងកក់ ២ ខណ្ឌទួលគោក រាជធានីភ្នំពេញ, Phnom Penh, Cambodia</strong>
+          </p>
+          <p class="small cb-text-white-75 mb-3">
+            <i class="fa-solid fa-phone"></i>
+            <strong>+123 12345678</strong>
+          </p>
+          <p class="small cb-text-white-75 mb-3">
+            <i class="fa-solid fa-envelope"></i>
+            <strong>Email : CareerBridge@gmail.com</strong>
+          </p>
+        </div>
+      </div>
+
+      <!-- Bottom Copyright -->
+      <div class="footer-bottom text-center small">
+        <p class="mb-0">&copy; ២០២៦ CareerBridge KH. រក្សាសិទ្ធិគ្រប់យ៉ាងដោយ
+          រៀបចំឡើងសម្រាប់និស្សិតកម្ពុជាដែលទើបបញ្ចប់ការសិក្សា។</p>
+      </div>
+    </div>
+  </footer>
 
 
-    
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const successDialog = document.getElementById('successDialog');
+
+document.getElementById('applyForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const selected = document.querySelector('#academic-info select').value;
+  if (selected) document.getElementById('summaryScholarship').textContent = selected;
+  successDialog.showModal();
+});
+
+// Close buttons + click outside to close (works even without Bootstrap's dialog JS)
+successDialog.querySelectorAll('[data-bs-dismiss="dialog"]').forEach(btn =>
+  btn.addEventListener('click', () => successDialog.close())
+);
+successDialog.addEventListener('click', (e) => {
+  if (e.target === successDialog) successDialog.close();
+});
+  </script>
+
+
+
+
 </body>
 
 </html>

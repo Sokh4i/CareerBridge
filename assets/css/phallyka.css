@@ -21,12 +21,139 @@
     --cb-shadow-hover: 0 15px 35px rgba(13, 110, 253, 0.12);
 }
 
+:root {
+      --cb-surface: #FCF9F4;
+      --cb-card: rgba(252, 249, 244, 0.96);
+      --cb-primary: #973318;
+      --cb-primary-soft: #FBDCD4;
+      --cb-accent-bg: #FEB956;
+      --cb-accent-ink: #452B00;
+      --cb-success-bg: #DCFCE7;
+      --cb-success-ink: #14532D;
+      --cb-ink: #1C1C19;
+      --cb-muted: #57423C;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--cb-surface);
+      color: var(--cb-ink);
+      font-family: 'Kantumruy Pro', sans-serif;
+    }
+
+
+
+   h1, .font-headline {
+      font-family: 'Koh Santepheap', sans-serif;
+    }
+
+    .cb-intl-hero {
+      position: relative;
+      background-image:
+        linear-gradient(125deg, rgba(28, 28, 25, 0.86) 0%, rgba(97, 19, 0, 0.72) 100%),
+        url('https://lh3.googleusercontent.com/aida/ALJJyrAobWX5ey5ZJ-Pw7_XqIjYZFsNip_KX25PGFn-Jm8VAs3Hm4k_QimNsAUt_02YEWuOijyM5Al6UvlBiq4oey45a6oCtWw-TN_JlnuXSATroKG_YCjsH2iX4E5gBsQd5CTtqYW6fhcVIA-MHd1cdmNvgr2QnrVbnnZZPyGICcDG6hEf-__V2THKtw71cTEqZFOtSbe1OAVYjdErze0j-Qrzq8dniMskgROO2dsM8D66zQux8ymQVX_tZv4_ej7l-');
+      background-size: cover;
+      background-position: center;
+      padding: 3.25rem 1.5rem;
+      color: #FFFFFF;
+    }
+
+    .cb-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.4rem 0.95rem;
+      border-radius: 9999px;
+      background-color: var(--cb-accent-bg);
+      color: var(--cb-accent-ink);
+      font-size: 0.8rem;
+      font-weight: 700;
+    }
+
+    .cb-hero-subtitle {
+      color: rgba(252, 249, 244, 0.92);
+      line-height: 1.7;
+    }
+
+    .cb-metric-card {
+      background-color: var(--cb-card);
+      border: 1px solid rgba(255, 255, 255, 0.4);
+      border-radius: 18px;
+      padding: 1.35rem 1.25rem;
+      height: 100%;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+      transition: transform 120ms ease-out;
+    }
+
+    .cb-metric-card:hover {
+      transform: translateY(-2px);
+    }
+
+    .cb-metric-icon {
+      width: 2.5rem;
+      height: 2.5rem;
+      border-radius: 12px;
+      background-color: var(--cb-primary-soft);
+      color: var(--cb-primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      margin-bottom: 0.85rem;
+    }
+
+    .cb-metric-card.is-green .cb-metric-icon {
+      background-color: var(--cb-success-bg);
+      color: var(--cb-success-ink);
+    }
+
+    .cb-metric-number {
+      font-family: 'Koh Santepheap', sans-serif;
+      font-size: 1.75rem;
+      font-weight: 700;
+      line-height: 1.2;
+      color: var(--cb-primary);
+      margin-bottom: 0.35rem;
+    }
+
+    .cb-metric-number.green {
+      color: var(--cb-success-ink);
+    }
+
+    .cb-metric-label {
+      font-size: 0.875rem;
+      color: var(--cb-muted);
+      font-weight: 500;
+    }
+
+    .btn-cb-back {
+      background-color: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.45);
+      color: #FFFFFF;
+      font-weight: 600;
+      padding: 0.6rem 1.35rem;
+      transition: background-color 120ms ease-out, border-color 120ms ease-out;
+    }
+
+    .btn-cb-back:hover {
+      background-color: #FFFFFF;
+      border-color: #FFFFFF;
+      color: var(--cb-ink);
+    }
 * {
     box-sizing: border-box
 }
-
+.text-box{
+    background-color: lab(20.9% 1.08 -27 / 0.137) !important;
+    color: hwb(220 1% 68%) !important;
+    font-weight: 900 !important;
+}
 .text-warning {
     color: hsl(55, 100%, 51%) !important;
+    font-size: large;
+}
+.text-blue {
+    color: hwb(208 2% 47%) !important;
     font-size: large;
 }
 
@@ -37,6 +164,10 @@
 
 .text-success {
     color: hsl(152, 88%, 47%) !important;
+    font-size: large;
+}
+.text-primary {
+    color: hsl(208, 86%, 55%) !important;
     font-size: large;
 }
 
@@ -207,7 +338,7 @@ a {
     background: #fff;
     border: 1px solid var(--line);
     border-radius: 20px;
-    padding: 25px;
+    padding:25px 25px;
     height: 100%;
     box-shadow: 0 9px 28px #183c6b08
 }
@@ -279,10 +410,190 @@ a {
     }
 }
 
+body {
+      background-color: var(--cb-surface);
+      color: var(--cb-ink);
+      font-family: 'Kantumruy Pro', sans-serif;
+    }
+
+    h1, h2, h3, .font-headline {
+      font-family: 'Kantumruy Pro', sans-serif;
+    }
+
+    .cb-header {
+      background-color: var(--cb-surface-low);
+      border-bottom: 1px solid rgba(222, 192, 184, 0.6);
+      padding: 3rem 0 2.5rem;
+    }
+
+    .cb-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.375rem 0.875rem;
+      border-radius: 9999px;
+      background-color: var(--cb-secondary-soft);
+      color: var(--cb-secondary-text);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+    }
+
+    .cb-step-pill {
+      background-color: var(--cb-card);
+      border: 1px solid rgba(222, 192, 184, 0.7);
+      border-radius: 16px;
+      padding: 0.875rem 1rem;
+      text-decoration: none;
+      color: inherit;
+      transition: border-color 120ms ease-out;
+    }
+
+    .cb-step-pill:hover,
+    .cb-step-pill.active {
+      border-color: var(--cb-primary);
+    }
+
+    .cb-step-num {
+      width: 2rem;
+      height: 2rem;
+      border-radius: 9999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.85rem;
+      font-weight: 600;
+      flex-shrink: 0;
+      background-color: #EBE8E3;
+      color: var(--cb-ink);
+    }
+
+    .cb-step-pill.active .cb-step-num {
+      background-color: var(--cb-primary);
+      color: #FFFFFF;
+    }
+
+    .cb-card {
+      background-color: var(--cb-card);
+      border-radius: 20px;
+      padding: 2rem;
+      box-shadow: 0 1px 3px #131311af;
+      border: 0;
+    }
+
+    .cb-card-header {
+      border-bottom: 1px solid rgba(222, 192, 184, 0.45);
+      padding-bottom: 1.25rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .cb-part-badge {
+      background-color: var(--cb-surface-low);
+      color: var(--cb-muted);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 0.3rem 0.75rem;
+      border-radius: 9999px;
+    }
+
+    .form-label {
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--cb-ink);
+      margin-bottom: 0.45rem;
+    }
+
+    .form-control,
+    .form-select {
+      background-color: var(--cb-surface-low);
+      border: 1px solid var(--cb-border);
+      border-radius: 12px;
+      padding: 0.75rem 1rem;
+      color: var(--cb-ink);
+      font-size: 0.95rem;
+      transition: background-color 120ms ease-out, border-color 120ms ease-out, box-shadow 120ms ease-out;
+    }
+
+    .form-control:focus,
+    .form-select:focus {
+      background-color: var(--cb-card);
+      border-color: var(--cb-primary);
+      box-shadow: 0 0 0 0.2rem rgba(151, 51, 24, 0.16);
+    }
+
+    .cb-dropzone {
+      background-color: var(--cb-surface-low);
+      border: 1.5px dashed #8B716B;
+      border-radius: 16px;
+      padding: 1.5rem;
+      cursor: pointer;
+      transition: background-color 120ms ease-out, border-color 120ms ease-out;
+    }
+
+    .cb-dropzone:hover {
+      background-color: #F0EDE9;
+      border-color: var(--cb-primary);
+    }
+
+    .cb-dropzone-icon {
+      width: 3rem;
+      height: 3rem;
+      border-radius: 9999px;
+      background-color: var(--cb-primary-soft);
+      color: var(--cb-primary);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+    }
+
+    .cb-agree-box {
+      background-color: var(--cb-surface-low);
+      border-radius: 12px;
+      padding: 1rem 1.25rem;
+    }
+
+    .btn-cb-primary {
+      background-color: var(--cb-primary);
+      border-color: var(--cb-primary);
+      color: #FFFFFF;
+      font-weight: 600;
+      padding: 0.75rem 2rem;
+    }
+
+    .btn-cb-primary:hover {
+      background-color: var(--cb-primary-hover);
+      border-color: var(--cb-primary-hover);
+      color: #FFFFFF;
+    }
+
+    .btn-cb-secondary {
+      background-color: var(--cb-surface-low);
+      border: 1px solid var(--cb-border);
+      color: var(--cb-ink);
+      font-weight: 600;
+      padding: 0.75rem 1.5rem;
+    }
+
+    .btn-cb-secondary:hover {
+      background-color: #F0EDE9;
+      color: var(--cb-ink);
+    }
 
 .page-head {
     padding: 55px 0;
     background-image: url("https://ndac.ac.jp/assets/img/akademeia/bnr_bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+
+}
+.page-head-inter {
+    width: 100%;
+    height: 450px;
+    padding: 55px 0;
+    background-image: url("https://www.westfieldacademy.co.uk/SiteAssets/Images/travel.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -371,98 +682,6 @@ a {
     gap: 10px;
 }
 
-/* =====>scholar-icos */
-.scholar-icon-IT,
-.scholar-icon-bm,
-.scholar-icon-acc,
-.scholar-icon-eng,
-.scholar-icon-hos,
-.scholar-icon-edu,
-.scholar-icon-tour,
-.scholar-icon-plant,
-.scholar-icon-arch,
-.scholar-icon-law {
-    margin: 0;
-    background-size: cover;
-    background-position: center;
-    width: 100%;
-    height: 300px;
-    border-radius: 16px;
-    display: grid;
-    place-items: center;
-    font-size: 1.35rem;
-    margin: 16px;
-}
-
-
-
-.scholar-icon-IT {
-    margin: 0;
-    background: #eaf2ff;
-    background-image: url("https://i.pinimg.com/736x/54/3f/56/543f56bf323f1b14f9bf948473e660da.jpg");
-
-}
-
-.scholar-icon-bm {
-    margin: 0;
-    background-image: url("https://i.pinimg.com/1200x/5b/22/70/5b22709c4e6b30f09a613ac6828611e3.jpg");
-
-}
-
-.scholar-icon-acc {
-    margin: 0;
-    background-image: url("https://i.pinimg.com/1200x/f6/7c/2d/f67c2dfd1173e50a8f0b313b9d18f8d4.jpg");
-
-}
-
-.scholar-icon-eng {
-    margin: 0;
-    background: #eaf2ff;
-    background-image: url("https://i.pinimg.com/1200x/4e/57/21/4e5721eef810d4cec0f50d838392d336.jpg");
-
-}
-
-.scholar-icon-hos {
-    margin: 0;
-    background: #eaf2ff;
-    background-image: url("https://i.pinimg.com/1200x/5e/79/da/5e79da43791e7e078c627f16d7b0f9ca.jpg");
-
-}
-
-.scholar-icon-edu {
-    margin: 0;
-    background: #eaf2ff;
-    background-image: url("https://i.pinimg.com/736x/d9/a3/76/d9a376d0ea1a4c9f25b10bf787dc0d23.jpg");
-
-}
-
-.scholar-icon-tour {
-    margin: 0;
-    background: #eaf2ff;
-    background-image: url("https://i.pinimg.com/736x/c0/f3/3e/c0f33e2aea360ce005edaefe6768fd72.jpg");
-
-}
-
-.scholar-icon-plant {
-    margin: 0;
-    background: #eaf2ff;
-    background-image: url("https://i.pinimg.com/736x/cb/36/e2/cb36e2950a48f370f61368181ef0ac57.jpg");
-
-}
-
-.scholar-icon-arch {
-    margin: 0;
-    background: #eaf2ff;
-    background-image: url("https://i.pinimg.com/1200x/50/b6/2d/50b62d5aa3bc6acea0cbc46d8685f2da.jpg");
-
-}
-
-.scholar-icon-law {
-    margin: 0;
-    background: #eaf2ff;
-    background-image: url("https://i.pinimg.com/736x/27/72/2b/27722bd9bacffd2fe7f2fec6bb339e71.jpg");
-
-}
 
 
 .open-pill {
@@ -727,6 +946,13 @@ a {
     background-size: cover;
     background-position: center;
 }
+.korean {
+    width: 70px;
+    height: 50px;
+    background-image: url("https://i.pinimg.com/736x/09/5f/2d/095f2dcdebfd636cc6ba8705dfdc0f1e.jpg");
+    background-size: cover;
+    background-position: center;
+}
 
 a {
     text-decoration: none;
@@ -735,11 +961,11 @@ a {
 
 .scholar-flag {
     display: block;
-    width: 48px;
+    width: 100%;
     height: 34px;
     border-radius: 6px;
     border: 2px solid #fff;
-    box-shadow: 0 2px 8px rgba(0, 0, 0, .25);
+   
     background-size: cover;
     background-position: center;
 }
@@ -1076,8 +1302,8 @@ a {
 
 /* Colored banner */
 .scholar-banner {
-    height: 80px;
-    padding: 0 16px;
+    height: 200px;
+    /* padding:  16px; */
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -1257,6 +1483,129 @@ a {
     background-image: url("https://i.pinimg.com/736x/2e/c1/00/2ec1006be7e357f15e746f5f8cbb3203.jpg");
     background-size: cover;
     background-position: center;
+}
+
+
+/* --->uni in khmer */
+.num{
+    width: 100%;
+    height: 100%;
+    background-image: url("https://media.licdn.com/dms/image/v2/C511BAQGdPC0_T39gPQ/company-background_10000/company-background_10000/0/1584069131667?e=2147483647&v=beta&t=2uRn071D1kMbRrnJtZrX9wT4xINs7RIQOxKG0YIOmoQ");
+    background-size: cover;
+    background-position: center;
+}
+.itc{
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-image: url("https://itc.edu.kh/wp-content/uploads/2022/02/photo_2022-02-04_08-54-18.jpg");
+}
+.cadt{
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-image: url("https://cdn.cambonomist.com/media/images/CADT_Innovation_Center_2.2e16d0ba.fill-960x540.jpg");
+}
+.rufa{
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-image: url("https://izitour.com/media/ckeditor/cambodia-national-museum.webp");
+}
+.uhs{
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-image: url("https://thumbs.dreamstime.com/b/concrete-hall-university-health-sciences-phnom-penh-cambodia-concrete-hall-university-health-sciences-phnom-434658227.jpg?w=992");
+}
+.rule{
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-image: url("https://tse1.mm.bing.net/th/id/OIP.xAo7lWWQU93OCei6LqjN2gHaFR?r=0&rs=1&pid=ImgDetMain&o=7&rm=3");
+}
+.nie{
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-image: url("https://dev.nie.edu.kh/wp-content/uploads/2025/03/IMG_0517-min-scaled.jpg");
+}
+.tou{
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP.BqdPLuGzDBIZReh5xOyzwAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3");
+}
+.rua{
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-image: url("https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Royal_University_of_Phnom_Penh_Campus_2.JPG/1280px-Royal_University_of_Phnom_Penh_Campus_2.JPG");
+}
+.tou{
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP.BqdPLuGzDBIZReh5xOyzwAHaEK?r=0&rs=1&pid=ImgDetMain&o=7&rm=3");
+}
+
+
+.warning p
+.warn{
+    font-size: 1.1rem !important;
+    color:red !important;
+    font-weight: 600 !important;
+}
+
+
+.section-2{
+    padding: 50px 0 80px 0;
+    width: 100%;
+    background-color: rgb(254,254,254);
+}
+.section-2 img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+    align-items: center;
+    display: center;
+}
+
+
+/* ===>animation */
+.scholar-animation {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    animation: floating 3s ease-in-out infinite;
+}
+
+.scholar-animation img {
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+    object-fit: contain;
+    margin-left: 25%;
+}
+
+@keyframes floating {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
 }
 
 
