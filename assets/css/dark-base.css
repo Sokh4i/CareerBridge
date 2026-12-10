@@ -1,0 +1,88 @@
+/* ============================================================
+   dark-base.css  |  shared dark-mode layer for the *-dark.html pages
+   Load it LAST (after navbar-footer.css, the page css and theme.css).
+   Palette matches the dark colours already used in settings.css.
+   page #0e1622 | surface #172131 | border #2a3649 | text #e6edf5
+   muted #9fb0c4 | accent #5aa9f0
+   ============================================================ */
+
+:root { color-scheme: dark; }
+
+html, body {
+    background-color: #0e1622;
+    color: #e6edf5;
+}
+
+/* ---------- text helpers used across the site ---------- */
+.text-main, .text-primary-cb { color: #5aa9f0; }
+.text-muted-cb, .text-muted { color: #9fb0c4 !important; }
+.text-success-cb { color: #4cc47f; }
+h1, h2, h3, h4, h5, h6 { color: #e6edf5; }
+a { color: #5aa9f0; }
+a:hover { color: #8cc4f7; }
+
+/* ---------- navbar / drawer / user menus ---------- */
+.navbar {
+    background-color: #111b29;
+    border-color: #2a3649 !important;
+}
+.navbar .nav-link { color: #c3d0df; }
+.navbar .nav-link:hover,
+.navbar .nav-link.active { color: #5aa9f0; }
+
+.drawer {
+    background-color: #111b29;
+    color: #e6edf5;
+}
+.drawer-header { border-color: #2a3649; }
+
+.menu {
+    background-color: #172131;
+    border-color: #2a3649;
+    color: #e6edf5;
+    box-shadow: 0 12px 32px rgba(0, 0, 0, .45);
+}
+.menu-item { color: #e6edf5; }
+.menu-item:hover,
+.menu-item:focus { background-color: #1f2c40; color: #fff; }
+.menu-divider { border-color: #2a3649; opacity: 1; }
+
+/* ---------- dialogs ---------- */
+.dialog, dialog.dialog {
+    background-color: #172131;
+    color: #e6edf5;
+    border: 1px solid #2a3649 !important;
+}
+.dialog::backdrop { background: rgba(5, 10, 18, .75); }
+.dialog .fg-secondary { color: #9fb0c4 !important; }
+.dialog .btn-close { filter: invert(1) grayscale(1) brightness(1.6); }
+
+/* ---------- form controls ---------- */
+.form-control, .form-select, textarea, select,
+input[type="text"], input[type="email"], input[type="password"],
+input[type="tel"], input[type="search"], input[type="url"] {
+    background-color: #111b29;
+    border-color: #2a3649;
+    color: #e6edf5;
+}
+.form-control::placeholder, input::placeholder, textarea::placeholder { color: #7f91a8; opacity: 1; }
+.form-control:focus, .form-select:focus {
+    background-color: #111b29;
+    color: #e6edf5;
+    border-color: #5aa9f0;
+}
+.form-label { color: #e6edf5; }
+.form-select option { background: #172131; color: #e6edf5; }
+.search-input, .form-select { background-color: transparent; }
+
+/* ---------- Bootstrap-style helpers that the pages rely on ---------- */
+.bg-1 { background-color: #121d2d; }
+.border-bottom, .border-top, .border { border-color: #2a3649 !important; }
+
+/* outline / secondary buttons keep readable text */
+.btn-outline.theme-secondary,
+.btn-text.theme-secondary { color: #c3d0df; }
+.btn-outline.theme-secondary { border-color: #3a4a60; }
+.btn-outline.theme-secondary:hover { background-color: #1f2c40; color: #fff; }
+
+/* the footer and top bar were already dark - leave them as designed */

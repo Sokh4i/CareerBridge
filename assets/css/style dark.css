@@ -1,0 +1,317 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+
+:root {
+    --cb-primary: #0d6efd;
+    --cb-primary-dark: #0a58ca;
+    --cb-main:#0D5291;
+    --cb-success: #198754;
+    --cb-warning: #ffc107;
+    --cb-light: #121d2d;
+    --cb-dark: #212529;
+    --cb-gray-100: #1d2a3d;
+    --cb-gray-200: #1d2a3d;
+    --cb-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    --cb-shadow-hover: 0 15px 35px rgba(13, 110, 253, 0.12);
+    --cb-danger: #dc3545;
+
+      --stat-blue:  #0a66c2;
+      --stat-green: #0b8a3e;
+      --stat-gold:  #a67c00;
+      --stat-cyan:  #0a8fc0;
+}
+
+
+html {
+    scrollbar-gutter: auto !important;
+}
+
+body {
+    font-family: 'Kantumruy Pro', 'Inter', sans-serif;
+    color: var(--cb-dark);
+    background-color: #172131;
+}
+
+
+
+/* Hero Section  */
+
+.text-primary-cb {
+    color: var(--cb-primary)
+}
+
+.text-success-cb {
+    color: var(--cb-success)
+}
+
+.text-muted-cb {
+    color: var(--cb-muted)
+}
+
+.hero-section {
+    background: linear-gradient(135deg, #121d2d, #1f2f47);
+    padding: 90px 0 80px;
+    overflow: hidden
+}
+
+.hero-badge {
+    background: rgba(13,110,253,0.1);
+    color: var(--cb-primary-dark);
+    font-size: .88rem;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 50px;
+    display: inline-block
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    line-height: 1.25
+}
+
+.search-box {
+    background: #172131;
+    border-radius: 16px;
+    padding: 12px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, .08)
+}
+
+.search-input {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 12px;
+    font-size: 0.95rem;
+    background-color: transparent
+}
+.form-select {
+    border: none !important;
+    box-shadow: none !important;
+    font-size: 0.95rem;
+    background-color: transparent
+}
+
+
+.search-divider {
+    border-right: 1px solid var(--cb-gray-200)
+}
+
+.tag-pill {
+    background: #172131;
+    color: var(--cb-dark);
+    border: 1px solid var(--cb-gray-200);
+    padding: 8px 16px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: .8rem
+}
+.pop{
+    flex-wrap:wrap;
+    font-size:.875rem;
+}
+.pop .tag-pill:hover{
+    background: var(--cb-main);
+    color: #ffffff;
+    border-color: var(--cb-main)
+}
+
+.btn-search {
+    background: var(--cb-primary);
+    color: #ffffff;
+    border: 0;
+    padding: 16px;
+    border-radius: 12px;
+    font-weight: 700;
+    width: 100%
+}
+
+.btn-search:hover {
+    background: var(--cb-primary-dark)
+}
+
+.float-badge {
+    position: absolute;
+    background: #172131;
+    padding: 1rem;
+    border-radius: 12px;
+    box-shadow: 0 .5rem 1rem rgba(0, 0, 0, .12);
+    border: 1px solid var(--cb-gray-200);
+    display: none;
+    align-items: center;
+    gap: 1rem
+}
+
+.float-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center
+}
+
+@media(min-width:768px) {
+    .float-badge {
+        display: flex
+    }
+}
+
+@media(max-width:991.98px) {
+    .search-divider {
+        border-right: none;
+        border-bottom: 1px solid var(--cb-gray-200);
+        padding-bottom: 10px;
+        margin-bottom: 10px
+    }
+
+    .hero-section {
+        padding: 50px 0
+    }
+}
+
+
+/* Stat Card Styles */
+.stat-card {
+      border: 1px solid #2a3649;
+      border-radius: 1.25rem;
+      background: #172131;
+    }
+    .stat-number {
+      font-family: "Inter", system-ui, sans-serif;
+      font-weight: 800;
+      font-size: 1.5rem;
+      line-height: 1.2;
+    }
+    .stat-label {
+      color: #9fb0c4;
+      font-size: 0.90rem;
+    }
+
+     /* Category Card Styling */
+        .category-card {
+            border: 1px solid var(--cb-gray-200);
+            border-radius: 16px;
+            padding: 24px;
+            background: #172131;
+            cursor: pointer;
+            height: 100%;
+        }
+
+        .category-card:hover {
+            border-color: var(--cb-main);
+            transform: translateY(-5px);
+            box-shadow: var(--cb-shadow-hover);
+        }
+
+        .icon-wrapper {
+            width: 55px;
+            height: 55px;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.4rem;
+            margin-bottom: 16px;
+        }
+
+
+        /* Job & Scholarship Cards */
+        .job-card {
+            border: 1px solid var(--cb-gray-200);
+            border-radius: 16px;
+            background: #172131;
+            overflow: hidden;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .job-card:hover {
+            border-color: var(--cb-main);
+            box-shadow: var(--cb-shadow-hover);
+            transform: translateY(-4px);
+        }
+
+        .company-logo {
+            width: 52px;
+            height: 52px;
+            border-radius: 12px;
+            object-fit: cover;
+            border: 1px solid var(--cb-gray-200);
+        }
+
+        .badge-job-type {
+            font-size: 0.78rem;
+            padding: 5px 12px;
+            border-radius: 50px;
+            font-weight: 600;
+        }
+         /* Career Resource Highlight */
+        .resource-card {
+            background: linear-gradient(145deg, #172131, #121d2d);
+            border: 1px solid var(--cb-gray-200);
+            border-radius: 16px;
+            padding: 24px;
+        }
+
+        .resource-card:hover {
+            box-shadow: var(--cb-shadow-hover);
+            border-color: var(--cb-main);
+        }
+        
+        /* CTA Banner */
+        .cta-banner {
+            background: linear-gradient(135deg, #0d6efd 0%, #0a4ab2 100%);
+            border-radius: 24px;
+            color: #ffffff;
+            padding: 50px 30px;
+            position: relative;
+            overflow: hidden;
+        }
+.feedback-card {
+    border: 1px solid var(--cb-gray-200);
+    border-radius: 16px;
+    padding: 24px;
+    background: #172131;
+    height: 100%;
+}
+.feedback-card:hover {
+    border-color: var(--cb-main);
+    box-shadow: var(--cb-shadow-hover);
+    transform: translateY(-4px);
+}
+
+/* Forgot Password - OTP input */
+.fp-otp {
+    font-size: 1.5rem;
+    letter-spacing: .6rem;
+    font-weight: 700;
+}
+.forgot-pass {
+    color: var(--cb-main);
+}
+.forgot-pass:hover {
+    color: var(--cb-primary-dark);
+    text-decoration: underline;
+}
+
+/* ================= DARK MODE (auto-converted copy) ================= */
+:root {
+    --cb-light: #f8f9fa;
+    --cb-dark: #e6edf5;
+    --cb-muted: #9fb0c4;
+    --cb-gray-100: #1d2a3d;
+    --cb-gray-200: #2a3649;
+    --cb-main: #3d8fd9;
+    --cb-shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+    --cb-shadow-hover: 0 15px 35px rgba(61, 143, 217, 0.20);
+    color-scheme: dark;
+}
+
+:root {
+    --stat-blue: #5aa9f0;
+    --stat-green: #4cc47f;
+    --stat-gold: #e0b84a;
+    --stat-cyan: #4fc3ee;
+}
