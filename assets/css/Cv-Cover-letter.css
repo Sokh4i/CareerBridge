@@ -605,6 +605,107 @@ button.cv-news-link {
     position: relative;
 }
 
+/* ---------- Common CV mistakes ---------- */
+.cv-section .cv-mistakes {
+    background: var(--cv-paper);
+}
+
+.cv-mistakes .cv-section-head {
+    max-width: 760px;
+    margin: 0 auto 1.75rem;
+    text-align: center;
+}
+
+.cv-mistakes .cv-section-head {
+    max-width: 760px;
+    margin: 0 auto 1.75rem;
+    text-align: center;
+}
+
+.cv-mistakes .cv-section-head h2 {
+    margin: 0;
+}
+
+.cv-mistakes-list {
+    display: grid;
+    gap: 0.85rem;
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+.cv-mistake-item {
+    overflow: hidden;
+    background: var(--cv-paper);
+    border: 1px solid var(--cv-line);
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(20, 33, 61, 0.045);
+    transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.cv-mistake-item:hover,
+.cv-mistake-item[open] {
+    border-color: #b7c9e6;
+    box-shadow: 0 10px 24px rgba(20, 33, 61, 0.08);
+}
+
+.cv-mistake-item>summary {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    min-height: 76px;
+    padding: 1rem 1.25rem;
+    color: var(--cv-ink);
+    cursor: pointer;
+    list-style: none;
+}
+
+.cv-mistake-item>summary::-webkit-details-marker {
+    display: none;
+}
+
+.cv-mistake-number {
+    display: grid;
+    flex: 0 0 42px;
+    width: 42px;
+    height: 42px;
+    place-items: center;
+    border-radius: 12px;
+    background: var(--cv-blue-soft);
+    color: var(--cv-blue);
+    font-family: "Inter", sans-serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+}
+
+.cv-mistake-title {
+    flex: 1;
+    font-weight: 700;
+    line-height: 1.55;
+}
+
+.cv-mistake-item .accordion-icon {
+    flex: 0 0 18px;
+    width: 18px;
+    height: 18px;
+    color: var(--cv-muted);
+    transition: transform 180ms ease;
+}
+
+.cv-mistake-item[open] .accordion-icon {
+    transform: rotate(180deg);
+}
+
+.cv-mistake-body {
+    padding: 0.15rem 1.25rem 1.35rem 4.9rem;
+}
+
+.cv-mistake-body p {
+    margin: 0;
+    color: var(--cv-text);
+    font-size: 0.94rem;
+    line-height: 1.8;
+}
+
 /* ---------- CTA ---------- */
 .cv-cta {
     margin-top: 2rem;
@@ -654,6 +755,23 @@ button.cv-news-link {
 
     .cv-checklist ul {
         grid-template-columns: 1fr;
+    }
+
+    .cv-mistake-item>summary {
+        gap: 0.75rem;
+        padding: 0.9rem;
+    }
+
+    .cv-mistake-body {
+        padding: 0 0.9rem 1.1rem 4.4rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .cv-mistake-item,
+    .cv-mistake-item .accordion-icon {
+        transition: none;
     }
 }
 

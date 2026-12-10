@@ -21,6 +21,7 @@
     <link rel="stylesheet" href="assets/css/CV-Templates.css">
     <!-- hover  -->
     <link rel="stylesheet" href="assets/css/hover.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css">
 </head>
 
 <body>
@@ -65,14 +66,14 @@
                     <ul class="navbar-nav m-auto lg:mb-0 mb-3 lg:align-items-center ">
 
                         <li class="nav-item">
-                            <a class="nav-link  hvr-underline-from-center" aria-current="page"
+                            <a class="nav-link hvr-underline-from-center" aria-current="page"
                                 href="Home-Page.html">ទំព័រដើម</a>
                         </li>
 
                         <!-- Jobs Menu -->
                         <li class="nav-item">
-                            <button class="nav-link hvr-underline-from-center  hvr-underline-from-center" type="button"
-                                data-bs-toggle="menu" aria-expanded="false">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu"
+                                aria-expanded="false">
                                 ការងារ (Jobs) <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
@@ -90,8 +91,8 @@
 
                         <!-- Scholarships Menu -->
                         <li class="nav-item">
-                            <button class="nav-link hvr-underline-from-center  hvr-underline-from-center" type="button"
-                                data-bs-toggle="menu" aria-expanded="false">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu"
+                                aria-expanded="false">
                                 អាហារូបករណ៍ <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
@@ -123,8 +124,11 @@
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link hvr-underline-from-center  hvr-underline-from-center"
-                                href="contact.html">ទំនាក់ទំនង</a>
+                            <a class="nav-link hvr-underline-from-center" href="contact.html">ទំនាក់ទំនង</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link hvr-underline-from-center" href="about.html">អំពីយើង</a>
                         </li>
                     </ul>
 
@@ -234,7 +238,7 @@
                                 <a class="menu-item" href="#" data-theme-toggle><i
                                         class="fa-solid fa-moon me-3 fg-secondary"></i><span>ងងឹត (Dark mode)</span></a>
                                 <hr class="menu-divider">
-                                <a class="menu-item" href="index.html">
+                                <a class="menu-item" href="#" data-bs-toggle="dialog" data-bs-target="#logoutDialog">
                                     <i class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
                             </div>
                         </div>
@@ -306,7 +310,7 @@
 
                     <!-- Sidebar Blue -->
                     <div class="col-12 md:col-6 lg:col-3 tp-item" data-cat="job">
-                        <article class="tp-card">
+                        <article class="tp-card" data-aos="fade-up">
                             <a href="#cvEdit1" class="tp-preview" data-bs-toggle="static" data-bs-target="#cvEdit1"
                                 id="staticBackdropDialog" aria-label="កែសម្រួលគំរូ Sidebar Blue">
                                 <span class="tp-thumb-stage">
@@ -423,7 +427,7 @@
 
                     <!-- Header Band -->
                     <div class="col-12 md:col-6 lg:col-3 tp-item" data-cat="job intern">
-                        <article class="tp-card">
+                        <article class="tp-card" data-aos="fade-up" data-aos-delay="100">
                             <a href="#cvEdit2" class="tp-preview" data-bs-toggle="static" data-bs-target="#cvEdit2"
                                 id="staticBackdropDialog" aria-label="កែសម្រួលគំរូ Header Band">
                                 <span class="tp-thumb-stage">
@@ -536,7 +540,7 @@
 
                     <!-- Grey Sidebar -->
                     <div class="col-12 md:col-6 lg:col-3 tp-item" data-cat="job intern">
-                        <article class="tp-card">
+                        <article class="tp-card" data-aos="fade-up" data-aos-delay="200">
                             <a href="#cvEdit3" class="tp-preview" data-bs-toggle="static" data-bs-target="#cvEdit3"
                                 id="staticBackdropDialog" aria-label="កែសម្រួលគំរូ Grey Sidebar">
                                 <span class="tp-thumb-stage">
@@ -651,7 +655,7 @@
 
                     <!-- Classic -->
                     <div class="col-12 md:col-6 lg:col-3 tp-item" data-cat="job scholarship">
-                        <article class="tp-card">
+                        <article class="tp-card" data-aos="fade-up" data-aos-delay="300">
                             <a href="#cvEdit4" class="tp-preview" data-bs-toggle="static" data-bs-target="#cvEdit4"
                                 id="staticBackdropDialog" aria-label="កែសម្រួលគំរូ Classic">
                                 <span class="tp-thumb-stage">
@@ -1608,12 +1612,42 @@ Photography</textarea></label>
             </div>
         </div>
     </footer>
+    <!-- Logout confirmation -->
+    <dialog class="dialog rounded-6 border-0" id="logoutDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4" style="font-size:2.6rem;color:#dc3545"><i class="fa-solid fa-right-from-bracket"></i>
+            </div>
+            <h4 class="fw-bold mb-3">តើអ្នកប្រាកដថាចង់ចាកចេញមែនទេ?</h4>
+            <p class="fg-secondary small mb-7">អ្នកនឹងត្រូវចូលប្រើប្រាស់ម្តងទៀត ដើម្បីបន្តប្រើគណនីរបស់អ្នក។</p>
+            <div class="d-flex gap-3 justify-content-center">
+                <button type="button" class="btn-outline theme-secondary rounded-5 py-3 px-6 fw-bold"
+                    data-bs-dismiss="dialog">បោះបង់</button>
+                <button type="button" class="btn-solid theme-danger rounded-5 py-3 px-6 fw-bold" data-bs-toggle="dialog"
+                    data-bs-target="#logoutSuccessDialog" data-bs-dismiss="dialog">ចាកចេញ</button>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Logout success -->
+    <dialog class="dialog rounded-6 border-0" id="logoutSuccessDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4 text-success" style="font-size:3rem"><i class="fa-solid fa-circle-check"></i></div>
+            <h4 class="fw-bold mb-3">ចាកចេញបានជោគជ័យ!</h4>
+            <p class="fg-secondary small mb-7">អ្នកបានចាកចេញពីគណនីរបស់អ្នករួចរាល់។ ជួបគ្នាម្តងទៀត!</p>
+            <a href="index.html" class="btn-solid theme-primary rounded-5 py-3 px-6 fw-bold"
+                style="text-decoration:none">ទៅទំព័រដើម</a>
+        </div>
+    </dialog>
 
     <script type="module">
         import * as bootstrap from './assets/vendor/bootstrap/js/bootstrap.bundle.js';
         window.bootstrap = bootstrap;
     </script>
 
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init();
+    </script>
 
 </body>
 
