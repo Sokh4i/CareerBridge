@@ -23,9 +23,9 @@ html {
     scroll-behavior: smooth;
 }
 
-/* section[id] {
+section[id] {
     scroll-margin-top: 90px;
-} */
+}
 
 /* ---------- shared section pieces ---------- */
 .ab-section {
@@ -92,7 +92,14 @@ html {
 
 /* ---------- hero ---------- */
 .about-hero {
-    background: linear-gradient(135deg, #f0f6ff, #e6f0ff);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.471)), url(../img/Sokhai/bg/About-Us-Page.webp);
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+    background-attachment: fixed; 
+    /* padding: 65px 0; */
+    /* border-bottom: 1px solid #edf0f5; */
+    /* background: linear-gradient(135deg, #f0f6ff, #e6f0ff); */
     padding: 80px 0 110px;
     text-align: center;
     position: relative;
@@ -132,8 +139,8 @@ html {
 
 .about-hero-label {
     display: inline-block;
-    background: rgba(13, 110, 253, .1);
-    color: var(--cb-primary-dark);
+    background: rgba(255, 255, 255, 0.464);
+    color: var(--cb-main);
     font-size: .88rem;
     font-weight: 600;
     padding: 6px 16px;
@@ -224,11 +231,17 @@ html {
     grid-template-columns: 1.1fr 1fr;
     gap: 56px;
     align-items: center;
+    /* text-align: center; */
+    /* justify-content: center; */
+    /* margin: auto; */
 }
-
+.who-text{
+    text-align: center;
+}
 .who-text p {
     color: var(--cb-muted);
     line-height: 1.9;
+    /* text-align: center; */
 }
 
 .who-list {
@@ -654,6 +667,7 @@ html {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 24px;
+    /* align-items: center; */
 }
 
 .project-item small {
@@ -719,6 +733,18 @@ html {
     position: relative;
     z-index: 1;
 }
+.btn-outline {
+    border: 2px solid;
+    background: transparent;
+    color: var(--cb-light);
+    border-color: var(--cb-light);
+}
+.btn-outline:hover {
+    background: var(--cb-main);
+    color: #fff !important;
+    border-color: var(--cb-main);
+    /* transform: translateY(-2px); */
+}
 
 .cta-btn {
     display: inline-block;
@@ -739,6 +765,9 @@ html {
     color: #fff;
 }
 
+.cta-btn:hover {
+    transform: translateY(-2px);
+}
 .cta-btn:hover {
     transform: translateY(-2px);
 }

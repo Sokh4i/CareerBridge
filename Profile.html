@@ -120,7 +120,7 @@
                                 <a class="menu-item" href="Cv-Cover-letter.html"><i
                                         class="fa-solid fa-download me-3 fg-success"></i>ទាញយក CV Templates
                                     ឥតគិតថ្លៃ</a>
-                                <a class="menu-item" href="Home-Page.html#resources-section"><i
+                                    <a class="menu-item" href="Home-Page.html#resources-section"><i
                                         class="fa-solid fa-comments me-3 fg-warning"></i>គន្លឹះសម្ភាសន៍ការងារ</a>
 
                             </div>
@@ -269,8 +269,7 @@
                                 <h3 class="fw-bold mb-1 mt-3">ហេង សុខហៃ</h3>
                                 <p class="fg-2 mb-1">និស្សិតជំនាញប្រព័ន្ធគ្រប់គ្រងព័ត៌មាន | Management Information
                                     System</p>
-                                <small class="fg-2"><i class="fa-solid fa-location-dot me-1 fg-danger"></i>
-                                    ភ្នំពេញ, កម្ពុជា</small>
+                                <small class="fg-2"><i class="fa-solid fa-location-dot me-1 fg-danger"></i> <span>ភ្នំពេញ, កម្ពុជា</span></small>
                             </div>
                         </div>
                         <div class="mt-5 md:mt-0 d-flex gap-3">
@@ -325,7 +324,7 @@
                     <div class="profile-card p-7 mb-7">
                         <div class="card-head">
                             <h6 class="card-title"><i class="fa-regular fa-address-card"></i>ព័ត៌មានទំនាក់ទំនង</h6>
-                            <button class="icon-btn" type="button" aria-label="កែប្រែ"><i
+                            <button class="icon-btn" type="button" id="editContactBtn" data-bs-toggle="dialog" data-bs-target="#dlgContact" aria-label="កែប្រែ"><i
                                     class="fa-solid fa-pen"></i></button>
                         </div>
 
@@ -376,7 +375,7 @@
                     <div class="profile-card p-7 mb-7">
                         <div class="card-head">
                             <h5 class="card-title">អំពីខ្ញុំ (About Me)</h5>
-                            <button class="icon-btn" type="button" aria-label="កែប្រែ"><i
+                            <button class="icon-btn" type="button" id="editAboutBtn" data-bs-toggle="dialog" data-bs-target="#dlgAbout" aria-label="កែប្រែ"><i
                                     class="fa-solid fa-pen"></i></button>
                         </div>
                         <p class="card-sub fs-md mb-0" style="font-size:14px">
@@ -391,7 +390,7 @@
                     <div class="profile-card p-7 mb-7">
                         <div class="card-head">
                             <h5 class="card-title"><i class="fa-solid fa-graduation-cap"></i>ការអប់រំ (Education)</h5>
-                            <button class="add-btn" type="button">+ បន្ថែម</button>
+                            <button class="add-btn" type="button" id="addEduBtn" data-bs-toggle="dialog" data-bs-target="#dlgEdu">+ បន្ថែម</button>
                         </div>
                         <div class="tl">
                             <div class="tl-item">
@@ -425,7 +424,7 @@
                         <div class="card-head">
                             <h5 class="card-title"><i class="fa-solid fa-briefcase"></i>បទពិសោធន៍ និងគម្រោង (Experience
                                 &amp; Projects)</h5>
-                            <button class="add-btn" type="button">+ បន្ថែម</button>
+                            <button class="add-btn" type="button" id="addExpBtn" data-bs-toggle="dialog" data-bs-target="#dlgExp">+ បន្ថែម</button>
                         </div>
                         <div class="tl">
                             <div class="tl-item">
@@ -615,7 +614,8 @@
 
     <!-- Edit Profile Dialog (opened by the button with data-bs-target="#editProfileDialog") -->
     <dialog class="dialog edit-dialog" id="editProfileDialog" aria-labelledby="editProfileTitle" data-bs-theme="light">
-        <form class="edit-form">
+        <form class="edit-form" method="post" action="#">
+            <input type="hidden" name="section" value="profile">
 
             <div class="edit-head">
                 <h5 class="edit-title" id="editProfileTitle">
@@ -643,7 +643,7 @@
                 <div class="edit-grid">
                     <div class="edit-field">
                         <label for="efName">ឈ្មោះ និងនាមត្រកូល (FullName)</label>
-                        <input type="text" id="efName" value="ហេង សុខហៃ">
+                        <input type="text" id="efName" name="name" value="ហេង សុខហៃ">
                     </div>
                     <div class="edit-field">
                         <label for="efLatin">ឈ្មោះជាអក្សរឡាតាំង (Latin Name)</label>
@@ -652,27 +652,27 @@
 
                     <div class="edit-field span-2">
                         <label for="efHeadline">ចំណងជើងអាជីព (Professional Headline)</label>
-                        <input type="text" id="efHeadline"
+                        <input type="text" id="efHeadline" name="headline"
                             value="និស្សិតជំនាញប្រព័ន្ធគ្រប់គ្រងព័ត៌មាន | Management Information System">
                     </div>
 
                     <div class="edit-field">
                         <label for="efEmail">អ៊ីមែល (Email)</label>
-                        <input type="email" id="efEmail" value="student@example.com">
+                        <input type="email" id="efEmail" name="email" value="student@example.com">
                     </div>
                     <div class="edit-field">
                         <label for="efPhone">លេខទូរស័ព្ទ (Phone Number)</label>
-                        <input type="tel" id="efPhone" value="+855 12 345 678">
+                        <input type="tel" id="efPhone" name="phone" value="+855 12 345 678">
                     </div>
 
                     <div class="edit-field span-2">
                         <label for="efLocation">ទីតាំងបច្ចុប្បន្ន (Location)</label>
-                        <input type="text" id="efLocation" value="ភ្នំពេញ, កម្ពុជា">
+                        <input type="text" id="efLocation" name="location" value="ភ្នំពេញ, កម្ពុជា">
                     </div>
 
                     <div class="edit-field span-2">
                         <label for="efBio">អំពីខ្ញុំ (About / Bio)</label>
-                        <textarea id="efBio"
+                        <textarea id="efBio" name="bio"
                             rows="4">ខ្ញុំជានិស្សិតឆ្នាំចុងក្រោយជំនាញបច្ចេកវិទ្យាព័ត៌មាន មានចំណាប់អារម្មណ៍លើការអភិវឌ្ឍន៍គេហទំព័រ និងការរចនា UI/UX។ ខ្ញុំកំពុងស្វែងរកឱកាស Internship ឬការងារដំបូង ដើម្បីអនុវត្តចំណេះដឹង និងរៀនសូត្របន្ថែមជាមួយក្រុមការងារអាជីព។</textarea>
                     </div>
                 </div>
@@ -680,9 +680,163 @@
 
             <div class="edit-foot">
                 <button type="button" class="edit-btn cancel" data-bs-dismiss="dialog">បោះបង់ (Cancel)</button>
-                <!-- For real saving: make this type="submit" and set the form method/action -->
-                <button type="button" class="edit-btn save" data-bs-dismiss="dialog">រក្សាទុកការផ្លាស់ប្តូរ (Save
+                                <button type="button" class="edit-btn save" data-bs-dismiss="dialog">រក្សាទុកការផ្លាស់ប្តូរ (Save
                     Changes)</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- Edit Contact Info dialog (static page: saved in this browser via localStorage) -->
+    <dialog class="dialog edit-dialog" id="dlgContact" aria-labelledby="dlgContactTitle" data-bs-theme="light">
+        <form class="edit-form" method="post" action="#">
+            <input type="hidden" name="section" value="contact">
+            <div class="edit-head">
+                <h5 class="edit-title" id="dlgContactTitle"><i class="fa-regular fa-address-card"></i>កែប្រែព័ត៌មានទំនាក់ទំនង</h5>
+                <button type="button" class="edit-close" data-bs-dismiss="dialog" aria-label="បិទ"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="edit-body">
+                <div class="edit-grid">
+                    <div class="edit-field span-2">
+                        <label for="cfEmail">អ៊ីមែល (Email)</label>
+                        <input type="email" id="cfEmail" name="email" value="student@example.com">
+                    </div>
+                    <div class="edit-field span-2">
+                        <label for="cfPhone">លេខទូរស័ព្ទ (Phone)</label>
+                        <input type="tel" id="cfPhone" name="phone" value="+855 12 345 678">
+                    </div>
+                    <div class="edit-field">
+                        <label for="cfDob">ថ្ងៃខែឆ្នាំកំណើត (Date of birth)</label>
+                        <input type="text" id="cfDob" name="dob" placeholder="24 កុម្ភៈ 2004" value="24 កុម្ភៈ 2004">
+                    </div>
+                    <div class="edit-field">
+                        <label for="cfGender">ភេទ (Gender)</label>
+                        <select id="cfGender" name="gender">
+                            <option value="ប្រុស (Male)">ប្រុស (Male)</option>
+                            <option value="ស្រី (Female)">ស្រី (Female)</option>
+                        </select>
+                    </div>
+                    <div class="edit-field span-2">
+                        <label for="cfFacebook">តំណ Facebook (Link)</label>
+                        <input type="url" id="cfFacebook" name="facebook" placeholder="https://facebook.com/...">
+                    </div>
+                    <div class="edit-field span-2">
+                        <label for="cfTelegram">តំណ Telegram (Link)</label>
+                        <input type="url" id="cfTelegram" name="telegram" placeholder="https://t.me/...">
+                    </div>
+                    <div class="edit-field span-2">
+                        <label for="cfLinkedin">តំណ LinkedIn (Link)</label>
+                        <input type="url" id="cfLinkedin" name="linkedin" placeholder="https://linkedin.com/in/...">
+                    </div>
+                </div>
+            </div>
+            <div class="edit-foot">
+                <button type="button" class="edit-btn cancel" data-bs-dismiss="dialog">បោះបង់ (Cancel)</button>
+                <button type="button" class="edit-btn save" data-bs-dismiss="dialog">រក្សាទុក (Save)</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- Edit About Me dialog -->
+    <dialog class="dialog edit-dialog" id="dlgAbout" aria-labelledby="dlgAboutTitle" data-bs-theme="light">
+        <form class="edit-form" method="post" action="#">
+            <input type="hidden" name="section" value="about">
+            <div class="edit-head">
+                <h5 class="edit-title" id="dlgAboutTitle"><i class="fa-solid fa-user-pen"></i>កែប្រែអំពីខ្ញុំ (About Me)</h5>
+                <button type="button" class="edit-close" data-bs-dismiss="dialog" aria-label="បិទ"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="edit-body">
+                <div class="edit-field">
+                    <label for="afBio">អំពីខ្ញុំ (About / Bio)</label>
+                    <textarea id="afBio" rows="6" name="bio" required>ខ្ញុំជានិស្សិតឆ្នាំចុងក្រោយជំនាញបច្ចេកវិទ្យាព័ត៌មាន មានចំណាប់អារម្មណ៍លើការអភិវឌ្ឍន៍គេហទំព័រ និងការរចនា UI/UX។ ខ្ញុំកំពុងស្វែងរកឱកាស Internship ឬការងារដំបូង ដើម្បីអនុវត្តចំណេះដឹង និងរៀនសូត្របន្ថែមជាមួយក្រុមការងារអាជីព។</textarea>
+                </div>
+            </div>
+            <div class="edit-foot">
+                <button type="button" class="edit-btn cancel" data-bs-dismiss="dialog">បោះបង់ (Cancel)</button>
+                <button type="button" class="edit-btn save" data-bs-dismiss="dialog">រក្សាទុក (Save)</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- Add edu dialog -->
+    <dialog class="dialog edit-dialog" id="dlgEdu" aria-labelledby="dlgEduTitle" data-bs-theme="light">
+        <form class="edit-form" method="post" action="#" autocomplete="off">
+            <input type="hidden" name="section" value="education">
+            <div class="edit-head">
+                <h5 class="edit-title" id="dlgEduTitle"><i class="fa-solid fa-graduation-cap"></i>បន្ថែមការអប់រំ (Add Education)</h5>
+                <button type="button" class="edit-close" data-bs-dismiss="dialog" aria-label="បិទ"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="edit-body">
+                <div class="edit-grid">
+                    <div class="edit-field span-2">
+                        <label>កម្រិត / ជំនាញ (Degree / Program) *</label>
+                        <input name="title" required placeholder="Bachelor of Information Technology">
+                    </div>
+                    <div class="edit-field span-2">
+                        <label>សាលា / សាកលវិទ្យាល័យ (School)</label>
+                        <input name="org" placeholder="សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ">
+                    </div>
+                    <div class="edit-field">
+                        <label>ចាប់ផ្តើម (Start) *</label>
+                        <input name="start" required placeholder="2022">
+                    </div>
+                    <div class="edit-field">
+                        <label>បញ្ចប់ (End)</label>
+                        <input name="end" placeholder="2026">
+                    </div>
+                    <div class="edit-field span-2">
+                        <label class="edit-check"><input type="checkbox" name="current"> កំពុងសិក្សានៅឡើយ</label>
+                    </div>
+                    <div class="edit-field span-2">
+                        <label>ពិន្ទុ ឬព័ត៌មានបន្ថែម (GPA / Details)</label>
+                        <textarea name="desc" rows="3"></textarea>
+                    </div>
+                </div>
+            </div>
+            <div class="edit-foot">
+                <button type="button" class="edit-btn cancel" data-bs-dismiss="dialog">បោះបង់ (Cancel)</button>
+                <button type="button" class="edit-btn save" data-bs-dismiss="dialog">បន្ថែម (Add)</button>
+            </div>
+        </form>
+    </dialog>
+
+    <!-- Add exp dialog -->
+    <dialog class="dialog edit-dialog" id="dlgExp" aria-labelledby="dlgExpTitle" data-bs-theme="light">
+        <form class="edit-form" method="post" action="#" autocomplete="off">
+            <input type="hidden" name="section" value="experience">
+            <div class="edit-head">
+                <h5 class="edit-title" id="dlgExpTitle"><i class="fa-solid fa-briefcase"></i>បន្ថែមបទពិសោធន៍ / គម្រោង (Add Experience / Project)</h5>
+                <button type="button" class="edit-close" data-bs-dismiss="dialog" aria-label="បិទ"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="edit-body">
+                <div class="edit-grid">
+                    <div class="edit-field span-2">
+                        <label>តួនាទី / ឈ្មោះគម្រោង (Role / Project) *</label>
+                        <input name="title" required placeholder="Freelance Web Designer">
+                    </div>
+                    <div class="edit-field span-2">
+                        <label>ក្រុមហ៊ុន ឬការពិពណ៌នាខ្លី (Company / Short info)</label>
+                        <input name="org" placeholder="ក្រុមហ៊ុន ABC">
+                    </div>
+                    <div class="edit-field">
+                        <label>ចាប់ផ្តើម (Start) *</label>
+                        <input name="start" required placeholder="2022">
+                    </div>
+                    <div class="edit-field">
+                        <label>បញ្ចប់ (End)</label>
+                        <input name="end" placeholder="2026">
+                    </div>
+                    <div class="edit-field span-2">
+                        <label class="edit-check"><input type="checkbox" name="current"> កំពុងធ្វើបច្ចុប្បន្ន</label>
+                    </div>
+                    <div class="edit-field span-2">
+                        <label>ការពិពណ៌នាលម្អិត (Description)</label>
+                        <textarea name="desc" rows="3"></textarea>
+                    </div>
+                </div>
+            </div>
+            <div class="edit-foot">
+                <button type="button" class="edit-btn cancel" data-bs-dismiss="dialog">បោះបង់ (Cancel)</button>
+                <button type="button" class="edit-btn save" data-bs-dismiss="dialog">បន្ថែម (Add)</button>
             </div>
         </form>
     </dialog>
