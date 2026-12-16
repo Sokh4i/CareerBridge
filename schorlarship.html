@@ -259,10 +259,10 @@
             </p>
 
             <div class="d-flex flex-wrap justify-content-center gap-5">
-                <a href="#choose" class="btn-ch rounded-pill px-6">
+                <a href="#choose" class="btn-solid rounded-pill px-6">
                     <i class="fa-solid fa-magnifying-glass me-3"></i>ស្វែងរកអាហារូបករណ៍
                 </a>
-                <a href="apply.html" class="btn-ch rounded-pill px-6">
+                <a href="apply.html" class="btn-solid rounded-pill px-6">
                     <i class="fa-solid fa-paper-plane me-3"></i>ដាក់ពាក្យឥឡូវនេះ
                 </a>
             </div>
@@ -335,7 +335,8 @@
                         <span class="cb-badge-pill">OPPORTUNITIES</span>
                         <div class="tittle mb-0  fw-bold">អាហារូបករណ៍លេចធ្លោប្រចាំខែ</div>
                     </div>
-                    <button type="button" class="btn-outline rounded theme-primary" data-bs-toggle="dialog" data-bs-target="#viewall">
+                    <button type="button" class="btn-outline rounded theme-primary" data-bs-toggle="dialog"
+                        data-bs-target="#viewall">
                         មើលទាំងអស់ <i class="fa-solid fa-arrow-right ms-1"></i>
                     </button>
                 </div>
@@ -361,8 +362,15 @@
                                 </div>
 
                             </div>
-                            <a href="apply.html"
-                                class="btn btn-primary rounded-pill px-4 py-2 fw-semibold">ដាក់ពាក្យឥឡូវ</a>
+                           <div class="btn-row">
+                                            <button type="button" class="btn-solid flex-fill fw-bolder"
+                                                data-bs-toggle="dialog" data-bs-target="#exampleDialog">
+                                                មើលលក្ខខណ្ឌ
+                                            </button>
+                                            <a href="apply.html" class="btn-line w-100 rounded-5 fw-bolder">
+                                                ដាក់ពាក្យ <i class="fa-solid fa-arrow-right ms-1"></i>
+                                            </a>
+                                        </div>
                         </div>
                     </div>
 
@@ -387,8 +395,15 @@
                                 </div>
 
                             </div>
-                            <a href="apply.html"
-                                class="btn btn-primary rounded-pill px-4 py-2 fw-semibold">ដាក់ពាក្យឥឡូវ</a>
+                            <div class="btn-row">
+                                            <button type="button" class="btn-solid flex-fill fw-bolder"
+                                                data-bs-toggle="dialog" data-bs-target="#exampleDialog">
+                                                មើលលក្ខខណ្ឌ
+                                            </button>
+                                            <a href="apply.html" class="btn-line w-100 rounded-5 fw-bolder">
+                                                ដាក់ពាក្យ <i class="fa-solid fa-arrow-right ms-1"></i>
+                                            </a>
+                                        </div>
                         </div>
                     </div>
 
@@ -411,8 +426,15 @@
                                 </div>
 
                             </div>
-                            <a href="apply.html"
-                                class="btn btn-primary rounded-pill px-4 py-2 fw-semibold">ដាក់ពាក្យឥឡូវ</a>
+                            <div class="btn-row">
+                                            <button type="button" class="btn-solid flex-fill fw-bolder"
+                                                data-bs-toggle="dialog" data-bs-target="#exampleDialog">
+                                                មើលលក្ខខណ្ឌ
+                                            </button>
+                                            <a href="apply.html" class="btn-line w-100 rounded-5 fw-bolder">
+                                                ដាក់ពាក្យ <i class="fa-solid fa-arrow-right ms-1"></i>
+                                            </a>
+                                        </div>
                         </div>
                     </div>
                 </div>
@@ -543,336 +565,437 @@
         </footer>
 
 
-           <!-- ======>> Bootstrap 6 Dialog <<====== -->
-    <dialog class="dialog dialog-scrollable" id="viewall">
+        <!-- ======>> Bootstrap 6 Dialog <<====== -->
+        <dialog class="dialog dialog-scrollable" aria-labelledby="scrollableBodyDialogLabel" id="viewall">
 
-        <!-- Header -->
-        <div class="dialog-header" style="background:#102b50;color:#fff;">
-            <div>
-                <h1 class="dialog-title" id="modalTitle">
-                    អាហារូបករណ៍លេចធ្លោ
-                </h1>
-                <p id="modalSubtitle" class="text-xs text-slate-300 mt-0.5 mb-0">
-                   ឱកាសអាហារូបករណ៍ក្នុងស្រុក និងអន្តរជាតិ ដែលកំពុងបើកទទួលពាក្យនៅខែនេះ
-                </p>
-            </div>
-            <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"
-                style="filter: invert(1) redscale(100%) brightness(200%);"></button>
-
-        </div>
-
-        <!-- Body (scrollable) -->
-        <div class="dialog-body">
-            <!-- Category Filter Bar -->
-    <div class="bg-light border-bottom px-4 py-2 d-flex flex-wrap align-items-center justify-content-between gap-2">
-      
-      <div class="small text-muted">
-        <i class="fa-regular fa-circle-check text-success me-1"></i>
-        ធ្វើបច្ចុប្បន្នភាពប្រចាំខែ
-      </div>
-    </div>
-            
-      <!-- Opportunities Grid -->
-      <div class="row g-3" id="scholarshipGrid">
-
-        <!-- Local Card 1: Samdech Techo -->
-        <div class="col-4 scholarship-item" data-category="local">
-          <div class="card h-100 border rounded-3 shadow-sm">
-            <div class="card-body d-flex flex-column justify-content-between gap-3">
-              <div>
-                <div class="d-flex align-items-start gap-3">
-                  <div class="bg-light border rounded-3 d-flex align-items-cente Kh justify-content-center flex-shrink-0" style="width:48px;height:48px;" title="Cambodia">
-                  </div>
-                  <div>
-                    <span class="badge rounded-pill text-bg-warning mb-1">100% ពេញថ្លៃ • ក្នុងស្រុក</span>
-                    <h5 class="h6 fw-bold text-dark mb-0">អាហារូបករណ៍សម្តេចតេជោ</h5>
-                  </div>
-                </div>
-                <p class="text-muted small mt-2 mb-0">
-                  អាហារូបករណ៍ថ្នាក់ជាតិ • ថ្នាក់បរិញ្ញាបត្រ • សាកលវិទ្យាល័យជាតិ និងឯកជនក្នុងប្រទេសកម្ពុជា
-                </p>
-              </div>
-              <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
+            <!-- Header -->
+            <div class="dialog-header" style="background:#102b50;color:#fff;">
                 <div>
-                  <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
-                  <strong class="small text-primary">បើកទទួលពាក្យ</strong>
+                    <h1 class="dialog-title" id="modalTitle">
+                        អាហារូបករណ៍លេចធ្លោ
+                    </h1>
+                    <p id="modalSubtitle" class="text-xs text-slate-300 mt-0.5 mb-0">
+                        ឱកាសអាហារូបករណ៍ក្នុងស្រុក និងអន្តរជាតិ ដែលកំពុងបើកទទួលពាក្យនៅខែនេះ
+                    </p>
                 </div>
-                <a href="apply.html" class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
-              </div>
+                <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"
+                    style="filter: invert(1) redscale(100%) brightness(200%);"></button>
+
             </div>
-          </div>
-        </div>
 
-        <!-- Local Card 2: MoEYS -->
-        <div class="col-4 scholarship-item" data-category="local">
-          <div class="card h-100 border rounded-3 shadow-sm">
-            <div class="card-body d-flex flex-column justify-content-between gap-3">
-              <div>
-                <div class="d-flex align-items-start gap-3">
-                  <div class="bg-light border Kh rounded-3 d-flex align-items-center justify-content-center flex-shrink-0" style="width:48px;height:48px;" title="MoEYS Cambodia">
-                    
-                  </div>
-                  <div>
-                    <span class="badge rounded-pill text-bg-warning mb-1">100% ពេញថ្លៃ • ក្នុងស្រុក</span>
-                    <h5 class="h6 fw-bold text-dark mb-0">អាហារូបករណ៍ ក្រសួងអប់រំ (MoEYS)</h5>
-                  </div>
+            <!-- Body (scrollable) -->
+            <div class="dialog-body">
+                <!-- Category Filter Bar -->
+                <div
+                    class="bg-light border-bottom px-4 py-2 d-flex flex-wrap align-items-center justify-content-between gap-2">
+
+                    <div class="small text-muted">
+                        <i class="fa-regular fa-circle-check text-success me-1"></i>
+                        ធ្វើបច្ចុប្បន្នភាពប្រចាំខែ
+                    </div>
                 </div>
-                <p class="text-muted small mt-2 mb-0">
-                  ក្រសួងអប់រំ យុវជន និងកីឡា • ថ្នាក់បរិញ្ញាបត្រ • សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ (RUPP), ITC, RULE
-                </p>
-              </div>
-              <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
-                <div>
-                  <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
-                  <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
+
+                <!-- Opportunities Grid -->
+                <div class="row g-3" id="scholarshipGrid">
+
+                    <!-- Local Card 1: Samdech Techo -->
+                    <div class="col-4 scholarship-item" data-category="local">
+                        <div class="card h-100 border rounded-3 shadow-sm">
+                            <div class="card-body d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <div class="d-flex align-items-start gap-3">
+                                        <div class="bg-light border rounded-3 d-flex align-items-cente Kh justify-content-center flex-shrink-0"
+                                            style="width:48px;height:48px;" title="Cambodia">
+                                        </div>
+                                        <div>
+                                            <span class="badge rounded-pill text-bg-warning mb-1">100% ពេញថ្លៃ •
+                                                ក្នុងស្រុក</span>
+                                            <h5 class="h6 fw-bold text-dark mb-0">អាហារូបករណ៍សម្តេចតេជោ</h5>
+                                        </div>
+                                    </div>
+                                    <p class="text-muted small mt-2 mb-0">
+                                        អាហារូបករណ៍ថ្នាក់ជាតិ • ថ្នាក់បរិញ្ញាបត្រ • សាកលវិទ្យាល័យជាតិ
+                                        និងឯកជនក្នុងប្រទេសកម្ពុជា
+                                    </p>
+                                </div>
+                                <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
+                                    <div>
+                                        <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
+                                        <strong class="small text-primary">បើកទទួលពាក្យ</strong>
+                                    </div>
+                                    <a href="apply.html"
+                                        class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Local Card 2: MoEYS -->
+                    <div class="col-4 scholarship-item" data-category="local">
+                        <div class="card h-100 border rounded-3 shadow-sm">
+                            <div class="card-body d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <div class="d-flex align-items-start gap-3">
+                                        <div class="bg-light border Kh rounded-3 d-flex align-items-center justify-content-center flex-shrink-0"
+                                            style="width:48px;height:48px;" title="MoEYS Cambodia">
+
+                                        </div>
+                                        <div>
+                                            <span class="badge rounded-pill text-bg-warning mb-1">100% ពេញថ្លៃ •
+                                                ក្នុងស្រុក</span>
+                                            <h5 class="h6 fw-bold text-dark mb-0">អាហារូបករណ៍ ក្រសួងអប់រំ (MoEYS)</h5>
+                                        </div>
+                                    </div>
+                                    <p class="text-muted small mt-2 mb-0">
+                                        ក្រសួងអប់រំ យុវជន និងកីឡា • ថ្នាក់បរិញ្ញាបត្រ • សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ
+                                        (RUPP), ITC, RULE
+                                    </p>
+                                </div>
+                                <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
+                                    <div>
+                                        <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
+                                        <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
+                                    </div>
+                                    <a href="apply.html"
+                                        class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Local Card 3: CADT -->
+                    <div class="col-4 scholarship-item" data-category="local">
+                        <div class="card h-100 border rounded-3 shadow-sm">
+                            <div class="card-body d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <div class="d-flex align-items-start gap-3">
+                                        <div class="bg-light border rounded-3 d-flex align-items-center Kh justify-content-center flex-shrink-0"
+                                            style="width:48px;height:48px;" title="CADT">
+
+                                        </div>
+                                        <div>
+                                            <span class="badge rounded-pill text-bg-warning mb-1">100% + កុំព្យូទ័រ •
+                                                ក្នុងស្រុក</span>
+                                            <h5 class="h6 fw-bold text-dark mb-0">CADT Digital Talent Scholarship</h5>
+                                        </div>
+                                    </div>
+                                    <p class="text-muted small mt-2 mb-0">
+                                        បណ្ឌិត្យសភាបច្ចេកវិទ្យាឌីជីថលកម្ពុជា • វិទ្យាសាស្ត្រកុំព្យូទ័រ និងទូរគមនាគមន៍ •
+                                        រាជធានីភ្នំពេញ
+                                    </p>
+                                </div>
+                                <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
+                                    <div>
+                                        <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
+                                        <strong class="small text-primary">កំពុងបើកទទួល</strong>
+                                    </div>
+                                    <a href="apply.html"
+                                        class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- International Card 1: MEXT Japan -->
+                    <div class="col-4 scholarship-item" data-category="international">
+                        <div class="card h-100 border rounded-3 shadow-sm">
+                            <div class="card-body d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <div class="d-flex align-items-start gap-3">
+                                        <div class="bg-light border rounded-3 d-flex japan align-items-center justify-content-center flex-shrink-0"
+                                            style="width:48px;height:48px;" title="Japan">
+
+                                        </div>
+                                        <div>
+                                            <span class="badge rounded-pill text-bg-success mb-1">100% ពេញថ្លៃ •
+                                                អន្តរជាតិ</span>
+                                            <h5 class="h6 fw-bold text-dark mb-0">MEXT Japan Scholarship</h5>
+                                        </div>
+                                    </div>
+                                    <p class="text-muted small mt-2 mb-0">
+                                        រដ្ឋាភិបាលជប៉ុន • ថ្នាក់បរិញ្ញាបត្រ និងក្រោយបរិញ្ញាបត្រ • ប្រទេសជប៉ុន
+                                    </p>
+                                </div>
+                                <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
+                                    <div>
+                                        <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
+                                        <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
+                                    </div>
+                                    <a href="apply.html"
+                                        class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- International Card 2: GKS Korea -->
+                    <div class="col-4 scholarship-item" data-category="international">
+                        <div class="card h-100 border rounded-3 shadow-sm">
+                            <div class="card-body d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <div class="d-flex align-items-start gap-3">
+                                        <div class="bg-light border rounded-3 d-flex korean align-items-center justify-content-center flex-shrink-0"
+                                            style="width:48px;height:48px;" title="South Korea">
+                                        </div>
+                                        <div>
+                                            <span class="badge rounded-pill text-bg-info mb-1">100% ពេញថ្លៃ •
+                                                អន្តរជាតិ</span>
+                                            <h5 class="h6 fw-bold text-dark mb-0">Korean Government Scholarship (GKS)
+                                            </h5>
+                                        </div>
+                                    </div>
+                                    <p class="text-muted small mt-2 mb-0">
+                                        រដ្ឋាភិបាលកូរ៉េខាងត្បូង • បរិញ្ញាបត្រ និងអនុបណ្ឌិត និងមុខជំនាញផ្សេងៗ •
+                                        ប្រទេសកូរ៉េ
+                                    </p>
+                                </div>
+                                <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
+                                    <div>
+                                        <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
+                                        <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
+                                    </div>
+                                    <a href="apply.html"
+                                        class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- International Card 3: Fulbright US -->
+                    <div class="col-4 scholarship-item" data-category="international">
+                        <div class="card h-100 border rounded-3 shadow-sm">
+                            <div class="card-body d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <div class="d-flex align-items-start gap-3">
+                                        <div class="bg-light Us border rounded-3 d-flex align-items-center justify-content-center flex-shrink-0"
+                                            style="width:48px;height:48px;" title="United States">
+
+                                        </div>
+                                        <div>
+                                            <span class="badge rounded-pill text-bg-success mb-1">100% + ប្រាក់ឧបត្ថម្ភ
+                                                • អន្តរជាតិ</span>
+                                            <h5 class="h6 fw-bold text-dark mb-0">Fulbright Foreign Student Program</h5>
+                                        </div>
+                                    </div>
+                                    <p class="text-muted small mt-2 mb-0">
+                                        រដ្ឋាភិបាលសហរដ្ឋអាមេរិក • ថ្នាក់អនុបណ្ឌិត និងមុខជំនាញផ្សេងៗ • សហរដ្ឋអាមេរិក
+                                    </p>
+                                </div>
+                                <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
+                                    <div>
+                                        <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
+                                        <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
+                                    </div>
+                                    <a href="apply.html"
+                                        class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-4 scholarship-item" data-category="international">
+                        <div class="card h-100 border rounded-3 shadow-sm">
+                            <div class="card-body d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <div class="d-flex align-items-start gap-3">
+                                        <div class="bg-light japan border rounded-3 d-flex align-items-center justify-content-center flex-shrink-0"
+                                            style="width:48px;height:48px;" title="Japan">
+                                        </div>
+                                        <div>
+                                            <span class="badge rounded-pill text-bg-success mb-1">100% + ប្រាក់ឧបត្ថម្ភ
+                                                • អន្តរជាតិ</span>
+                                            <h5 class="h6 fw-bold text-dark mb-0">MEXT Japanese Government Scholarship
+                                            </h5>
+                                        </div>
+                                    </div>
+                                    <p class="text-muted small mt-2 mb-0">
+                                        រដ្ឋាភិបាលប្រទេសជប៉ុន • ថ្នាក់បរិញ្ញាបត្រ អនុបណ្ឌិត និងបណ្ឌិត • ប្រទេសជប៉ុន
+                                    </p>
+                                </div>
+                                <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
+                                    <div>
+                                        <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
+                                        <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
+                                    </div>
+                                    <a href="apply.html"
+                                        class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-4 scholarship-item" data-category="international">
+                        <div class="card h-100 border rounded-3 shadow-sm">
+                            <div class="card-body d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <div class="d-flex align-items-start gap-3">
+                                        <div class="bg-light au border rounded-3 d-flex align-items-center justify-content-center flex-shrink-0"
+                                            style="width:48px;height:48px;" title="Australia">
+                                        </div>
+                                        <div>
+                                            <span class="badge rounded-pill text-bg-success mb-1">អាហារូបករណ៍ពេញលេញ +
+                                                ប្រាក់ឧបត្ថម្ភ • អន្តរជាតិ</span>
+                                            <h5 class="h6 fw-bold text-dark mb-0">Australia Awards Scholarships</h5>
+                                        </div>
+                                    </div>
+                                    <p class="text-muted small mt-2 mb-0">
+                                        រដ្ឋាភិបាលអូស្ត្រាលី • ថ្នាក់អនុបណ្ឌិត និងសិក្សាជំនាញមួយចំនួន • ប្រទេសអូស្ត្រាលី
+                                    </p>
+                                </div>
+                                <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
+                                    <div>
+                                        <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
+                                        <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
+                                    </div>
+                                    <a href="apply.html"
+                                        class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-4 scholarship-item" data-category="international">
+                        <div class="card h-100 border rounded-3 shadow-sm">
+                            <div class="card-body d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <div class="d-flex align-items-start gap-3">
+                                        <div class="bg-light ger border rounded-3 d-flex align-items-center justify-content-center flex-shrink-0"
+                                            style="width:48px;height:48px;" title="Germany">
+                                        </div>
+                                        <div>
+                                            <span class="badge rounded-pill text-bg-success mb-1">អាហារូបករណ៍ +
+                                                ប្រាក់ឧបត្ថម្ភ • អន្តរជាតិ</span>
+                                            <h5 class="h6 fw-bold text-dark mb-0">DAAD Scholarship</h5>
+                                        </div>
+                                    </div>
+                                    <p class="text-muted small mt-2 mb-0">
+                                        សេវាប្តូរប្រាក់សិក្សាអាល្លឺម៉ង់ • ថ្នាក់អនុបណ្ឌិត និងបណ្ឌិត • ប្រទេសអាល្លឺម៉ង់
+                                    </p>
+                                </div>
+                                <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
+                                    <div>
+                                        <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
+                                        <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
+                                    </div>
+                                    <a href="apply.html"
+                                        class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="col-4 scholarship-item" data-category="international">
+                        <div class="card h-100 border rounded-3 shadow-sm">
+                            <div class="card-body d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <div class="d-flex align-items-start gap-3">
+                                        <div class="bg-light turkey border rounded-3 d-flex align-items-center justify-content-center flex-shrink-0"
+                                            style="width:48px;height:48px;" title="Turkey">
+                                        </div>
+                                        <div>
+                                            <span class="badge rounded-pill text-bg-success mb-1">អាហារូបករណ៍ពេញលេញ +
+                                                ប្រាក់ឧបត្ថម្ភ • អន្តរជាតិ</span>
+                                            <h5 class="h6 fw-bold text-dark mb-0">Türkiye Scholarships</h5>
+                                        </div>
+                                    </div>
+                                    <p class="text-muted small mt-2 mb-0">
+                                        រដ្ឋាភិបាលប្រទេសតួកគី • ថ្នាក់បរិញ្ញាបត្រ អនុបណ្ឌិត និងបណ្ឌិត • ប្រទេសតួកគី
+                                    </p>
+                                </div>
+                                <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
+                                    <div>
+                                        <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
+                                        <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
+                                    </div>
+                                    <a href="apply.html"
+                                        class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <!-- Local Card 11: NUM -->
+                    <div class="col-4 scholarship-item" data-category="local">
+                        <div class="card h-100 border rounded-3 shadow-sm">
+                            <div class="card-body d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <div class="d-flex align-items-start gap-3">
+                                        <div class="bg-light border rounded-3 d-flex align-items-center Kh justify-content-center flex-shrink-0"
+                                            style="width:48px;height:48px;" title="NUM">
+                                        </div>
+                                        <div>
+                                            <span
+                                                class="badge rounded-pill text-bg-warning mb-1">អាហារូបករណ៍ក្នុងស្រុក</span>
+                                            <h5 class="h6 fw-bold text-dark mb-0">NUM Scholarship Opportunities</h5>
+                                        </div>
+                                    </div>
+                                    <p class="text-muted small mt-2 mb-0">
+                                        សាកលវិទ្យាល័យជាតិគ្រប់គ្រង • ឱកាសជំនួយការសិក្សាលើជំនាញគ្រប់គ្រង ពាណិជ្ជកម្ម
+                                        និងសេដ្ឋកិច្ច។
+                                    </p>
+                                </div>
+                                <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
+                                    <div>
+                                        <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
+                                        <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
+                                    </div>
+                                    <a href="apply.html"
+                                        class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Local Card 12: RUPP -->
+                    <div class="col-4 scholarship-item" data-category="local">
+                        <div class="card h-100 border rounded-3 shadow-sm">
+                            <div class="card-body d-flex flex-column justify-content-between gap-3">
+                                <div>
+                                    <div class="d-flex align-items-start gap-3">
+                                        <div class="bg-light border rounded-3 d-flex align-items-center Kh justify-content-center flex-shrink-0"
+                                            style="width:48px;height:48px;" title="RUPP">
+                                        </div>
+                                        <div>
+                                            <span
+                                                class="badge rounded-pill text-bg-warning mb-1">អាហារូបករណ៍ក្នុងស្រុក</span>
+                                            <h5 class="h6 fw-bold text-dark mb-0">RUPP Scholarship Opportunities</h5>
+                                        </div>
+                                    </div>
+                                    <p class="text-muted small mt-2 mb-0">
+                                        សាកលវិទ្យាល័យភូមិន្ទភ្នំពេញ • ឱកាសអាហារូបករណ៍សម្រាប់និស្សិតថ្នាក់បរិញ្ញាបត្រ
+                                        និងកម្មវិធីសិក្សាផ្សេងៗ។
+                                    </p>
+                                </div>
+                                <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
+                                    <div>
+                                        <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
+                                        <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
+                                    </div>
+                                    <a href="apply.html"
+                                        class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-                <a href="apply.html" class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
-              </div>
-            </div>
-          </div>
-        </div>
 
-        <!-- Local Card 3: CADT -->
-        <div class="col-4 scholarship-item" data-category="local">
-          <div class="card h-100 border rounded-3 shadow-sm">
-            <div class="card-body d-flex flex-column justify-content-between gap-3">
-              <div>
-                <div class="d-flex align-items-start gap-3">
-                  <div class="bg-light border rounded-3 d-flex align-items-center Kh justify-content-center flex-shrink-0" style="width:48px;height:48px;" title="CADT">
-                    
-                  </div>
-                  <div>
-                    <span class="badge rounded-pill text-bg-warning mb-1">100% + កុំព្យូទ័រ • ក្នុងស្រុក</span>
-                    <h5 class="h6 fw-bold text-dark mb-0">CADT Digital Talent Scholarship</h5>
-                  </div>
+
+
+                <!-- Footer -->
+                <div class="bg-white border-top px-4 py-3 d-flex justify-content-end align-items-center gap-2">
+                    <button type="button" class="btn-secondary  fw-semibold px-4" data-bs-dismiss="dialog">
+                        ចាកចេញ
+                    </button>
                 </div>
-                <p class="text-muted small mt-2 mb-0">
-                  បណ្ឌិត្យសភាបច្ចេកវិទ្យាឌីជីថលកម្ពុជា • វិទ្យាសាស្ត្រកុំព្យូទ័រ និងទូរគមនាគមន៍ • រាជធានីភ្នំពេញ
-                </p>
-              </div>
-              <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
-                <div>
-                  <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
-                  <strong class="small text-primary">កំពុងបើកទទួល</strong>
-                </div>
-                <a href="apply.html" class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
-              </div>
-            </div>
-          </div>
+
+        </dialog>
+
         </div>
 
-        <!-- International Card 1: MEXT Japan -->
-        <div class="col-4 scholarship-item" data-category="international">
-          <div class="card h-100 border rounded-3 shadow-sm">
-            <div class="card-body d-flex flex-column justify-content-between gap-3">
-              <div>
-                <div class="d-flex align-items-start gap-3">
-                  <div class="bg-light border rounded-3 d-flex japan align-items-center justify-content-center flex-shrink-0" style="width:48px;height:48px;" title="Japan">
-            
-                  </div>
-                  <div>
-                    <span class="badge rounded-pill text-bg-success mb-1">100% ពេញថ្លៃ • អន្តរជាតិ</span>
-                    <h5 class="h6 fw-bold text-dark mb-0">MEXT Japan Scholarship</h5>
-                  </div>
-                </div>
-                <p class="text-muted small mt-2 mb-0">
-                  រដ្ឋាភិបាលជប៉ុន • ថ្នាក់បរិញ្ញាបត្រ និងក្រោយបរិញ្ញាបត្រ • ប្រទេសជប៉ុន
-                </p>
-              </div>
-              <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
-                <div>
-                  <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
-                  <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
-                </div>
-                <a href="apply.html" class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
-              </div>
-            </div>
-          </div>
-        </div>
 
-        <!-- International Card 2: GKS Korea -->
-        <div class="col-4 scholarship-item" data-category="international">
-          <div class="card h-100 border rounded-3 shadow-sm">
-            <div class="card-body d-flex flex-column justify-content-between gap-3">
-              <div>
-                <div class="d-flex align-items-start gap-3">
-                  <div class="bg-light border rounded-3 d-flex kore align-items-center justify-content-center flex-shrink-0" style="width:48px;height:48px;" title="South Korea">
-                  </div>
-                  <div>
-                    <span class="badge rounded-pill text-bg-info mb-1">100% ពេញថ្លៃ • អន្តរជាតិ</span>
-                    <h5 class="h6 fw-bold text-dark mb-0">Korean Government Scholarship (GKS)</h5>
-                  </div>
-                </div>
-                <p class="text-muted small mt-2 mb-0">
-                  រដ្ឋាភិបាលកូរ៉េខាងត្បូង • បរិញ្ញាបត្រ និងអនុបណ្ឌិត និងមុខជំនាញផ្សេងៗ • ប្រទេសកូរ៉េ
-                </p>
-              </div>
-              <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
-                <div>
-                  <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
-                  <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
-                </div>
-                <a href="apply.html" class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- International Card 3: Fulbright US -->
-        <div class="col-4 scholarship-item" data-category="international">
-          <div class="card h-100 border rounded-3 shadow-sm">
-            <div class="card-body d-flex flex-column justify-content-between gap-3">
-              <div>
-                <div class="d-flex align-items-start gap-3">
-                  <div class="bg-light Us border rounded-3 d-flex align-items-center justify-content-center flex-shrink-0" style="width:48px;height:48px;" title="United States">
-                   
-                  </div>
-                  <div>
-                    <span class="badge rounded-pill text-bg-success mb-1">100% + ប្រាក់ឧបត្ថម្ភ • អន្តរជាតិ</span>
-                    <h5 class="h6 fw-bold text-dark mb-0">Fulbright Foreign Student Program</h5>
-                  </div>
-                </div>
-                <p class="text-muted small mt-2 mb-0">
-                  រដ្ឋាភិបាលសហរដ្ឋអាមេរិក • ថ្នាក់អនុបណ្ឌិត និងមុខជំនាញផ្សេងៗ • សហរដ្ឋអាមេរិក
-                </p>
-              </div>
-              <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
-                <div>
-                  <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
-                  <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
-                </div>
-                <a href="apply.html" class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-4 scholarship-item" data-category="international">
-  <div class="card h-100 border rounded-3 shadow-sm">
-    <div class="card-body d-flex flex-column justify-content-between gap-3">
-      <div>
-        <div class="d-flex align-items-start gap-3">
-          <div class="bg-light japan border rounded-3 d-flex align-items-center justify-content-center flex-shrink-0" style="width:48px;height:48px;" title="Japan">
-          </div>
-          <div>
-            <span class="badge rounded-pill text-bg-success mb-1">100% + ប្រាក់ឧបត្ថម្ភ • អន្តរជាតិ</span>
-            <h5 class="h6 fw-bold text-dark mb-0">MEXT Japanese Government Scholarship</h5>
-          </div>
-        </div>
-        <p class="text-muted small mt-2 mb-0">
-          រដ្ឋាភិបាលប្រទេសជប៉ុន • ថ្នាក់បរិញ្ញាបត្រ អនុបណ្ឌិត និងបណ្ឌិត • ប្រទេសជប៉ុន
-        </p>
-      </div>
-      <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
-        <div>
-          <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
-          <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
-        </div>
-        <a href="apply.html" class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-<div class="col-4 scholarship-item" data-category="international">
-  <div class="card h-100 border rounded-3 shadow-sm">
-    <div class="card-body d-flex flex-column justify-content-between gap-3">
-      <div>
-        <div class="d-flex align-items-start gap-3">
-          <div class="bg-light au border rounded-3 d-flex align-items-center justify-content-center flex-shrink-0" style="width:48px;height:48px;" title="Australia">
-          </div>
-          <div>
-            <span class="badge rounded-pill text-bg-success mb-1">អាហារូបករណ៍ពេញលេញ + ប្រាក់ឧបត្ថម្ភ • អន្តរជាតិ</span>
-            <h5 class="h6 fw-bold text-dark mb-0">Australia Awards Scholarships</h5>
-          </div>
-        </div>
-        <p class="text-muted small mt-2 mb-0">
-          រដ្ឋាភិបាលអូស្ត្រាលី • ថ្នាក់អនុបណ្ឌិត និងសិក្សាជំនាញមួយចំនួន • ប្រទេសអូស្ត្រាលី
-        </p>
-      </div>
-      <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
-        <div>
-          <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
-          <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
-        </div>
-        <a href="apply.html" class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-
-<div class="col-4 scholarship-item" data-category="international">
-  <div class="card h-100 border rounded-3 shadow-sm">
-    <div class="card-body d-flex flex-column justify-content-between gap-3">
-      <div>
-        <div class="d-flex align-items-start gap-3">
-          <div class="bg-light ger border rounded-3 d-flex align-items-center justify-content-center flex-shrink-0" style="width:48px;height:48px;" title="Germany">
-          </div>
-          <div>
-            <span class="badge rounded-pill text-bg-success mb-1">អាហារូបករណ៍ + ប្រាក់ឧបត្ថម្ភ • អន្តរជាតិ</span>
-            <h5 class="h6 fw-bold text-dark mb-0">DAAD Scholarship</h5>
-          </div>
-        </div>
-        <p class="text-muted small mt-2 mb-0">
-          សេវាប្តូរប្រាក់សិក្សាអាល្លឺម៉ង់ • ថ្នាក់អនុបណ្ឌិត និងបណ្ឌិត • ប្រទេសអាល្លឺម៉ង់
-        </p>
-      </div>
-      <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
-        <div>
-          <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
-          <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
-        </div>
-        <a href="apply.html" class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-
-<div class="col-4 scholarship-item" data-category="international">
-  <div class="card h-100 border rounded-3 shadow-sm">
-    <div class="card-body d-flex flex-column justify-content-between gap-3">
-      <div>
-        <div class="d-flex align-items-start gap-3">
-          <div class="bg-light turkey border rounded-3 d-flex align-items-center justify-content-center flex-shrink-0" style="width:48px;height:48px;" title="Turkey">
-          </div>
-          <div>
-            <span class="badge rounded-pill text-bg-success mb-1">អាហារូបករណ៍ពេញលេញ + ប្រាក់ឧបត្ថម្ភ • អន្តរជាតិ</span>
-            <h5 class="h6 fw-bold text-dark mb-0">Türkiye Scholarships</h5>
-          </div>
-        </div>
-        <p class="text-muted small mt-2 mb-0">
-          រដ្ឋាភិបាលប្រទេសតួកគី • ថ្នាក់បរិញ្ញាបត្រ អនុបណ្ឌិត និងបណ្ឌិត • ប្រទេសតួកគី
-        </p>
-      </div>
-      <div class="pt-2 border-top d-flex align-items-center justify-content-between gap-2">
-        <div>
-          <small class="text-muted d-block">ផុតកំណត់ទទួលពាក្យ</small>
-          <strong class="small text-danger">សូមពិនិត្យប្រកាស</strong>
-        </div>
-        <a href="apply.html" class="btn-outline theme-warning btn-sm rounded-pill px-3 fw-semibold text-nowrap">ដាក់ពាក្យឥឡូវ</a>
-      </div>
-    </div>
-  </div>
-</div>
-
-      </div>
-   
-
-
-      <!-- Footer -->
-    <div class="bg-white border-top px-4 py-3 d-flex justify-content-end align-items-center gap-2">
-      <button type="button" class=" fw-semibold px-4" data-bs-dismiss="dialog">
-        ចាកចេញ
-      </button>
-    </div>
-
-  </dialog>
-
-  </div>
-
- 
 
 
         <script type="module">
