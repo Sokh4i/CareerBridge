@@ -9,6 +9,9 @@
   <link rel="stylesheet" href="assets/vendor/Bootstrap/css/bootstrap.min.css">
   <link rel="stylesheet" href="assets/css/phallyka.css">
   <link rel="stylesheet" href="assets/css/navbar-footer.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+
   <style>
     :root {
       --cb-surface: oklab(85.53399999999999% -0.04704 -0.06138 / 0.167);
@@ -28,6 +31,18 @@
 <body>
 
 
+  <!-- Top Announcement Bar -->
+  <div class="top-bar py-3">
+    <div class="container d-flex justify-content-between align-items-center">
+      <div>
+        <span class="badge theme-warning me-3">NEW</span>
+        <small>វេទិកាការងារ & អាហារូបករណ៍លេខ១ សម្រាប់និស្សិតកម្ពុជា 🎓</small>
+      </div>
+      <div class="d-none md:d-block">
+        <small><i class="fa-solid fa-graduation-cap me-1"></i> CareerBridge</small>
+      </div>
+    </div>
+  </div>
   <!-- Main Navigation Bar -->
     <nav class="navbar lg:navbar-expand sticky-top border-bottom">
         <div class="container">
@@ -78,19 +93,18 @@
 
                         <!-- Scholarships Menu -->
                         <li class="nav-item">
-                            <button class="nav-link " type="button" data-bs-toggle="menu" aria-expanded="false">
+                            <button class="nav-link active" type="button" data-bs-toggle="menu" aria-expanded="false">
                                 អាហារូបករណ៍ <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
                                 <a class="menu-item" href="schorlarship.html">
-                                    <i class="fa-solid fa-graduation-cap me-3 fg-warning"></i>អាហារូបករណ៍ទូទៅ <span
-                                        class="fg-warning">(All Scholarships)</span></a>
+                                    <i class="fa-solid fa-graduation-cap me-3 fg-warning"></i>អាហារូបករណ៍ទូទៅ (All Scholarships)</a>
                                 <a class="menu-item" href="local.html"><i
-                                        class="fa-solid fa-flag me-3 fg-danger"></i>អាហារូបករណ៍ក្នុងប្រទេស<span
-                                        class="fg-danger">(Local)</span></a>
+                                        class="fa-solid fa-flag me-3 fg-danger"></i>អាហារូបករណ៍ក្នុងប្រទេស
+                                        (Local)</a>
                                 <a class="menu-item" href="international.html"><i
                                         class="fa-solid fa-globe me-3 fg-primary"></i>អាហារូបករណ៍ក្រៅប្រទេស
-                                    <span class="fg-primary">(International)</span></a>
+                                    (International)</a>
 
                             </div>
                         </li>
@@ -242,19 +256,26 @@
             </dialog>
         </div>
     </nav>
+
   <!-- Page Header -->
 
 
-   <header class="sch-hero-appli">
-      <div class="blur"></div>
-        <div class="container" style="max-width: 900px;">
-      <span class="cb-eyebrow mb-3">
-        <i class="fa-solid fa-graduation-cap"></i> APPLICATION FORM
-      </span>
-      <h1 class="fw-bold display-6 mb-2">ទម្រង់ដាក់ពាក្យអាហារូបករណ៍</h1>
+  <header class="sch-hero-appli">
+    <div class="blur"></div>
+    <div class="container" style="max-width: 900px;">
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-3">
+        <span class="cb-eyebrow ">
+          <i class="fa-solid fa-graduation-cap"></i> APPLICATION FORM
+        </span>
+        <a href="schorlarship.html#choose" class="btn-solid  rounded-pill mb-1">
+          <i class="fa-solid fa-arrow-left me-2"></i>ត្រឡប់ទៅជ្រើសរើស
+        </a>
+      </div>
+      <h1 class="fw-bold display-6 ">ទម្រង់ដាក់ពាក្យអាហារូបករណ៍</h1>
       <p class="mb-4" style="color: var(--cb-surface-low);">
         សូមបំពេញព័ត៌មានរបស់អ្នកឱ្យបានត្រឹមត្រូវ និងពិនិត្យម្តងទៀតមុនពេលដាក់ស្នើ។
       </p>
+
 
       <!-- 3-Step Section Strip -->
       <div class="row g-3">
@@ -286,8 +307,10 @@
           </a>
         </div>
       </div>
-    </div>
-    </header>
+
+
+
+  </header>
 
 
 
@@ -424,10 +447,10 @@
             </div>
 
             <div class="col-12 d-flex flex-wrap gap-3 pt-2">
-              <button type="submit" class="btn btn-cb-primary rounded-pill">
+              <button type="submit" class="btn-solid btn-cb-primary rounded-pill">
                 ដាក់ពាក្យ <i class="fa-solid fa-paper-plane ms-2"></i>
               </button>
-              <a href="schorlarship.html" class="btn btn-cb-secondary rounded-pill">
+              <a href="schorlarship.html" class="btn-line rounded-pill">
                 ត្រឡប់ទៅទំព័រដើម
               </a>
             </div>
@@ -438,54 +461,54 @@
     </div>
   </main>
 
-<!-- Success Dialog -->
-<dialog class="dialog text-center" id="successDialog" aria-labelledby="successDialogTitle">
-  <div class="dialog-header border-0 pb-0 justify-content-end">
-    <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
-  </div>
+  <!-- Success Dialog -->
+  <dialog class="dialog text-center" id="successDialog" aria-labelledby="successDialogTitle">
+    <div class="dialog-header border-0 pb-0 justify-content-end">
+      <button type="button" class="btn-close" data-bs-dismiss="dialog" aria-label="Close"></button>
+    </div>
 
-  <div class="dialog-body pt-0 px-3 pb-3">
-    <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3"
-      style="width: 6.25rem; height: 6.25rem; background-color: #DCFCE7; color: #14532D; font-size: 2rem;">
-      <i class="fa-solid fa-circle-check"></i>
-    </div>
-    <div class="mb-3">
-      <span class="d-inline-flex align-items-center px-3 py-1 rounded-pill small fw-semibold"
-        style="background-color: #DCFCE7; color: #14532D;">
-        APPLICATION SUBMITTED • បានដាក់ស្នើដោយជោគជ័យ
-      </span>
-    </div>
-    <h3 id="successDialogTitle" class="dialog-title fs-4 fw-bold mb-2">អរគុណសម្រាប់ការដាក់ពាក្យ!</h3>
-    <p class="small mb-4" style="color: var(--cb-muted);">
-      ពាក្យស្នើសុំអាហារូបករណ៍របស់អ្នកត្រូវបានបញ្ជូនដោយជោគជ័យ។ យើងនឹងពិនិត្យឯកសារ និងជូនដំណឹងតាមអ៊ីមែលឆាប់ៗនេះ។
-    </p>
-    <div class="rounded-3 px-3 py-2 mb-4 d-flex flex-wrap align-items-center justify-content-center gap-2"
-      style="background-color: var(--cb-surface-low);">
-      <span class="small" style="color: var(--cb-muted);">លេខសម្គាល់ពាក្យស្នើសុំ៖</span>
-      <strong id="modalRefCode" style="color: var(--cb-primary);">CB-2026-08492</strong>
-      <button id="copyBtn" type="button" class="btn btn-sm btn-light border rounded-pill px-3 py-1">
-        <i class="fa-regular fa-copy me-1"></i><span id="copyText">ចម្លង</span>
-      </button>
-    </div>
-    <div class="rounded-3 p-3 text-start small" style="background-color: var(--cb-surface-low);">
-      <div class="d-flex justify-content-between gap-2 mb-1">
-        <span style="color: var(--cb-muted);">អាហារូបករណ៍</span>
-        <strong id="summaryScholarship" class="text-end">អាហារូបករណ៍ប្រទេសជប៉ុន</strong>
+    <div class="dialog-body pt-0 px-3 pb-3">
+      <div class="d-inline-flex align-items-center justify-content-center rounded-circle mb-3"
+        style="width: 6.25rem; height: 6.25rem; background-color: #DCFCE7; color: #14532D; font-size: 2rem;">
+        <i class="fa-solid fa-circle-check"></i>
       </div>
-      <div class="d-flex justify-content-between gap-2">
-        <span style="color: var(--cb-muted);">ស្ថានភាព</span>
-        <strong style="color: #14532D;">កំពុងរង់ចាំការពិនិត្យ</strong>
+      <div class="mb-3">
+        <span class="d-inline-flex align-items-center px-3 py-1 rounded-pill small fw-semibold"
+          style="background-color: #DCFCE7; color: #14532D;">
+          APPLICATION SUBMITTED • បានដាក់ស្នើដោយជោគជ័យ
+        </span>
+      </div>
+      <h3 id="successDialogTitle" class="dialog-title fs-4 fw-bold mb-2">អរគុណសម្រាប់ការដាក់ពាក្យ!</h3>
+      <p class="small mb-4" style="color: var(--cb-muted);">
+        ពាក្យស្នើសុំអាហារូបករណ៍របស់អ្នកត្រូវបានបញ្ជូនដោយជោគជ័យ។ យើងនឹងពិនិត្យឯកសារ និងជូនដំណឹងតាមអ៊ីមែលឆាប់ៗនេះ។
+      </p>
+      <div class="rounded-3 px-3 py-2 mb-4 d-flex flex-wrap align-items-center justify-content-center gap-2"
+        style="background-color: var(--cb-surface-low);">
+        <span class="small" style="color: var(--cb-muted);">លេខសម្គាល់ពាក្យស្នើសុំ៖</span>
+        <strong id="modalRefCode" style="color: var(--cb-primary);">CB-2026-08492</strong>
+        <button id="copyBtn" type="button" class="btn btn-sm btn-light border rounded-pill px-3 py-1">
+          <i class="fa-regular fa-copy me-1"></i><span id="copyText">ចម្លង</span>
+        </button>
+      </div>
+      <div class="rounded-3 p-3 text-start small" style="background-color: var(--cb-surface-low);">
+        <div class="d-flex justify-content-between gap-2 mb-1">
+          <span style="color: var(--cb-muted);">អាហារូបករណ៍</span>
+          <strong id="summaryScholarship" class="text-end">អាហារូបករណ៍ប្រទេសជប៉ុន</strong>
+        </div>
+        <div class="d-flex justify-content-between gap-2">
+          <span style="color: var(--cb-muted);">ស្ថានភាព</span>
+          <strong style="color: #14532D;">កំពុងរង់ចាំការពិនិត្យ</strong>
+        </div>
       </div>
     </div>
-  </div>
 
-  <div class="dialog-footer border-0 justify-content-center gap-2">
-    <a href="Profile.html" href="application" class="btn btn-cb-primary rounded-pill">
-      <i class="fa-solid fa-list-check me-2"></i>មើលប្រវត្តិដាក់ពាក្យ
-    </a>
-    <button type="button" class="btn btn-cb-secondary rounded-pill" data-bs-dismiss="dialog">បិទ</button>
-  </div>
-</dialog>
+    <div class="dialog-footer border-0 justify-content-center gap-2">
+      <a href="Profile.html" href="application" class="btn-line  rounded-pill">
+        <i class="fa-solid fa-list-check me-2"></i>មើលប្រវត្តិដាក់ពាក្យ
+      </a>
+      <button type="button" class="btn-secondary  rounded-pill" data-bs-dismiss="dialog">បិទ</button>
+    </div>
+  </dialog>
 
 
   <!-- Footer -->
@@ -557,25 +580,25 @@
 
 
 
-
+  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script>
     const successDialog = document.getElementById('successDialog');
 
-document.getElementById('applyForm').addEventListener('submit', (e) => {
-  e.preventDefault();
-  const selected = document.querySelector('#academic-info select').value;
-  if (selected) document.getElementById('summaryScholarship').textContent = selected;
-  successDialog.showModal();
-});
+    document.getElementById('applyForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const selected = document.querySelector('#academic-info select').value;
+      if (selected) document.getElementById('summaryScholarship').textContent = selected;
+      successDialog.showModal();
+    });
 
-// Close buttons + click outside to close (works even without Bootstrap's dialog JS)
-successDialog.querySelectorAll('[data-bs-dismiss="dialog"]').forEach(btn =>
-  btn.addEventListener('click', () => successDialog.close())
-);
-successDialog.addEventListener('click', (e) => {
-  if (e.target === successDialog) successDialog.close();
-});
+    // Close buttons + click outside to close (works even without Bootstrap's dialog JS)
+    successDialog.querySelectorAll('[data-bs-dismiss="dialog"]').forEach(btn =>
+      btn.addEventListener('click', () => successDialog.close())
+    );
+    successDialog.addEventListener('click', (e) => {
+      if (e.target === successDialog) successDialog.close();
+    });
   </script>
 
 
