@@ -32,6 +32,9 @@ html {
     --btn-primary-shadow: rgba(20, 83, 45, 0.34);
     --btn-primary-shadow-hover: rgba(15, 63, 34, 0.42);
 }
+.text-danger{
+    color: var(--red)!important;
+}
 .card-text{
     color: var(--muted);
 }
