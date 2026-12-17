@@ -1,281 +1,1065 @@
-/* ---------- Colors & font (change these to rebrand) ---------- */
+/* =========================================================
+   CareerBridge – Internship listings
+   File: assets/css/jobs.css
+   Load AFTER bootstrap + navbar-footer.css.
+   Header / footer styling stays in navbar-footer.css.
+   ========================================================= */
+
 :root {
-  --navy: #0f2a47;
-  --navy-light: #173a5e;
-  --lime: #c6f36b;
-  --blue: #2563eb;
-  --blue-soft: #e8efff;
-  --muted: #5b6b80;
-  --page-bg: #f6f8fb;
-  --hero-muted: #b8c7da;
-  --line: #e1e7ef;
+    --cv-ink: #14213d;
+    --cv-text: #344054;
+    --cv-muted: #667085;
+    --cv-blue: #1f5fbf;
+    --cv-blue-soft: #e8f0fc;
+    --cv-amber: #f2a900;
+    --cv-amber-soft: #fff6dc;
+    --cv-good: #1a7f4b;
+    --cv-good-soft: #e6f5ec;
+    --cv-bad: #b42318;
+    --cv-bad-soft: #fdecea;
+    --cv-paper: #ffffff;
+    --cv-bg: #f6f8fb;
+    --cv-line: #dbe2ec;
+    --cv-radius: 14px;
+
+    /* derived from the tokens above */
+    --cv-blue-dark: color-mix(in srgb, var(--cv-blue) 80%, #000);
 }
 
-body {
-  font-family: 'Plus Jakarta Sans', 'Noto Sans Khmer', 'Segoe UI', Arial, sans-serif;
-  background: var(--page-bg);
-  color: #10233a;
+html {
+    scrollbar-gutter: auto !important;
 }
-a { text-decoration: none; }
-.muted { color: var(--muted); }
 
-/* ---------- Hero ---------- */
-.hero {
-  background: var(--navy);
-  color: #fff;
-  border-radius: 0 0 40px 40px;
-  padding-bottom: 4rem;
+/* ---------- Page ---------- */
+.jobs-page {
+    font-family: "Kantumruy Pro", "Inter", system-ui, sans-serif;
+    background: var(--cv-bg);
+    color: var(--cv-text);
+    line-height: 1.7;
 }
-.hero a { color: #fff; }
 
-.brand-mark {
-  background: var(--lime);
-  color: var(--navy);
-  width: 34px;
-  height: 34px;
-  border-radius: 9px;
-  display: inline-grid;
-  place-items: center;
-  font-weight: 800;
-  font-size: .9rem;
+.jobs-page .tp-hero a,
+.jobs-page .jobs-main a {
+    text-decoration: none;
+}
+
+.jobs-page .visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.muted {
+    color: var(--cv-muted);
+}
+
+/* =========================================================
+   HERO BANNER (same structure as the CV Templates hero)
+   ========================================================= */
+.tp-hero {
+    position: relative;
+    background-image: url("/assets/img/Virak/banner/banner-internship.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    padding: 3rem 0 3.5rem;
+    overflow: hidden;
+}
+
+.tp-hero .blur {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    background: rgba(0, 0, 0, 0.255);
+    backdrop-filter: blur(1px);
+}
+
+.tp-hero>.container {
+    position: relative;
+    z-index: 1;
+}
+
+.tp-breadcrumb {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.6rem;
+    margin-bottom: 2rem;
+    color: var(--cv-paper);
+}
+
+.tp-breadcrumb a {
+    color: var(--cv-paper);
+}
+
+.tp-breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.jobs-page .tp-title {
+    margin-bottom: 1.1rem;
+    font-family: "Inter", "Kantumruy Pro", sans-serif;
+    font-size: clamp(2rem, 4.6vw, 3.2rem);
+    font-weight: 800;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    color: var(--cv-paper);
+}
+
+.tp-lead {
+    max-width: 65ch;
+    margin: 0 0 2rem;
+    font-size: 1.1rem;
+    color: var(--cv-paper);
+}
+
+/* location picker + search button */
+.tp-search {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.75rem;
+    width: 100%;
+    max-width: 36rem;
+}
+
+.tp-search .form-control {
+    flex: 1 1 14rem;
+    min-height: 3rem;
+    padding-inline: 1.25rem;
+    border: 0;
+    border-radius: 99px;
+    background-color: var(--cv-paper);
+    color: var(--cv-ink);
+    box-shadow: none;
+}
+
+.tp-perks {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.4rem 1.6rem;
+    margin: 2rem 0 0;
+    padding: 0;
+    list-style: none;
+    font-weight: 500;
+    color: var(--cv-paper);
+}
+
+.tp-perks i {
+    margin-right: 0.4rem;
+    color: var(--cv-amber);
+}
+
+/* ---------- Listing header ---------- */
+.jobs-main {
+    padding: 3.5rem 0 4.5rem;
+    scroll-margin-top: 5rem;
 }
 
 .eyebrow {
-  color: var(--lime);
-  font-weight: 800;
-  font-size: .75rem;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-}
-.eyebrow-dark { color: var(--muted); }
-
-.hero-title {
-  font-size: clamp(2.2rem, 5vw, 3.4rem);
-  font-weight: 800;
-  line-height: 1.1;
-  letter-spacing: -.02em;
-  color: #fff;
-}
-.hero-lead { color: var(--hero-muted); font-size: 1.1rem; }
-.hero-lead.small { font-size: .95rem; }
-.panel-title { font-size: 1.5rem; font-weight: 800; color: #fff; }
-.section-title { font-size: 2rem; font-weight: 800; letter-spacing: -.01em; }
-
-.search-box {
-  background: #fff;
-  border-radius: 1rem;
-  padding: .5rem;
-}
-.search-box .form-control {
-  background: transparent;
-  color: #10233a;
-  box-shadow: none;
+    margin: 0;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--cv-amber);
 }
 
-.btn-navy {
-  background: var(--navy);
-  border-color: var(--navy);
-  color: #fff;
-  font-weight: 700;
-}
-.btn-navy:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
-
-.btn-ghost {
-  background: transparent;
-  border: 1.5px solid #fff;
-  color: #fff;
-  font-weight: 600;
-}
-.btn-ghost:hover { background: #fff; color: var(--navy); }
-
-.hero-panel {
-  background: var(--navy-light);
-  border-radius: 1.25rem;
-  padding: 2.5rem 1.75rem;
-  height: 250px;
-}
-.banner-size{
-  height: 400px;
+.eyebrow-dark {
+    color: var(--cv-blue);
 }
 
-/* ---------- Category buttons (Bootstrap 6 btn-check, recolored) ---------- */
+.list-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.section-title {
+    font-family: "Inter", "Kantumruy Pro", sans-serif;
+    font-size: clamp(1.6rem, 3vw, 2.1rem);
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    color: var(--cv-ink);
+}
+
+/* ---------- Category chips (Bootstrap 6 btn-check, recoloured) ---------- */
+.filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
 .filter,
 .filter:hover {
-  background: transparent;
-  border: 1.5px solid var(--muted);
-  color: var(--muted);
-  font-weight: 600;
+    background: var(--cv-paper);
+    border: 1px solid var(--cv-line);
+    border-radius: 99px;
+    color: var(--cv-text);
+    font-weight: 600;
+    cursor: pointer;
 }
+
+.filter:hover {
+    border-color: var(--cv-blue);
+    color: var(--cv-blue);
+}
+
 .filter.btn-check:has(input:checked) {
-  background: var(--navy);
-  border-color: var(--navy);
-  color: #fff;
+    background: var(--cv-ink);
+    border-color: var(--cv-ink);
+    color: var(--cv-paper);
 }
 
-/* ---------- Job cards (LuckyJob style) ---------- */
-.job-card {
-  background: #fff;
-  color: #10233a;
-  border: 1.5px solid var(--line);
-  border-radius: 1.5rem;
-  padding: .5rem;
+.filter:has(input:focus-visible) {
+    outline: 3px solid var(--cv-amber);
+    outline-offset: 3px;
 }
 
-/* Colored panel on top of each card */
-.job-panel {
-  display: flex;
-  flex-direction: column;
-  flex-grow: 1;
-  min-height: 250px;
-  padding: 1rem;
-  border-radius: 1.1rem;
-  background: #eef1f6;
-}
-.tone-it        .job-panel { background: #d9ecff; }
-.tone-marketing .job-panel { background: #fcdcec; }
-.tone-design    .job-panel { background: #e3ddfb; }
-.tone-business  .job-panel { background: #fde1cf; }
-
-.date-pill {
-  background: #fff;
-  border-radius: 99px;
-  padding: .35rem .85rem;
-  font-size: .8rem;
-  font-weight: 600;
+/* ---------- Tones (one per category) ----------
+   --job-img: optional cover photo per category. If the file is missing,
+   the tinted block with its icon shows instead.                         */
+.tone-it {
+    --tone-bg: var(--cv-blue-soft);
+    --tone-ink: var(--cv-blue);
+    --job-img: url("../img/Virak/Web-intern.jpg");
 }
 
-/* Save (bookmark) button: pure CSS toggle */
-.bookmark {
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  background: #fff;
-  display: grid;
-  place-items: center;
-  cursor: pointer;
-  font-size: .85rem;
+.tone-marketing {
+    --tone-bg: var(--cv-amber-soft);
+    --tone-ink: color-mix(in srgb, var(--cv-amber) 62%, #000);
+    --job-img: url("../img/Virak/Marketing-Intern.avif");
 }
-.bookmark input { position: absolute; opacity: 0; pointer-events: none; }
-.bookmark .on { display: none; }
-.bookmark:has(input:checked) .on { display: inline; }
-.bookmark:has(input:checked) .off { display: none; }
-.bookmark:has(input:focus-visible) { outline: 2px solid var(--blue); outline-offset: 2px; }
 
-.job-card .company { font-size: .85rem; color: #10233a; margin-bottom: .15rem; }
-.job-card .job-title { font-size: 1.45rem; font-weight: 600; line-height: 1.2; margin: 0; }
+.tone-design {
+    --tone-bg: var(--cv-good-soft);
+    --tone-ink: var(--cv-good);
+    --job-img: url("../img/Virak/Graphic-Design-Intern.jpg");
+}
 
-/* Company logo circle */
+.tone-business {
+    --tone-bg: color-mix(in srgb, var(--cv-ink) 8%, #fff);
+    --tone-ink: var(--cv-ink);
+    --job-img: url("../img/Virak/Business-Development-Intern.jpeg");
+}
+
+/* ---------- Shared bits (used by the card AND the apply dialog) ---------- */
 .company-logo {
-  width: 46px;
-  height: 46px;
-  border-radius: 50%;
-  display: grid;
-  place-items: center;
-  font-weight: 800;
-  font-size: .9rem;
-  flex: none;
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 3rem;
+    height: 3rem;
+    border-radius: 12px;
+    background: var(--cv-paper);
+    background-image: url("../img/Virak/Mini Logo.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;
+    color: transparent;
+    font-family: "Inter", sans-serif;
+    font-size: 0.9rem;
+    font-weight: 800;
 }
-.job-card .company-logo { background: #fff; }
-.logo-blue   { color: #2563eb; }
-.logo-pink   { color: #c0267a; }
-.logo-green  { color: #168a4a; }
-.logo-orange { color: #b86e00; }
-.logo-purple { color: #5b3fd0; }
-.logo-teal   { color: #0a7d96; }
 
-/* Tag pills */
-.tags { display: flex; flex-wrap: wrap; gap: .4rem; }
+.company-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: inherit;
+}
+
+.company {
+    font-size: 0.85rem;
+    color: var(--cv-muted);
+}
+
+.job-title {
+    margin: 0;
+    font-family: "Inter", "Kantumruy Pro", sans-serif;
+    font-size: 1.2rem;
+    font-weight: 700;
+    line-height: 1.3;
+    color: var(--cv-ink);
+}
+
+.tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+}
+
 .tag {
-  border: 1px solid rgba(16, 35, 58, .35);
-  border-radius: 99px;
-  padding: .2rem .7rem;
-  font-size: .75rem;
-  background: transparent;
+    padding: 0.15rem 0.7rem;
+    background: color-mix(in srgb, var(--cv-paper) 70%, transparent);
+    border: 1px solid color-mix(in srgb, var(--cv-ink) 14%, transparent);
+    border-radius: 99px;
+    font-size: 0.76rem;
+    color: var(--cv-ink);
 }
 
-.category-badge { background: var(--blue-soft); color: var(--blue); font-weight: 600; border-radius: 99px; }
+/* =========================================================
+   JOB CARD  (photo + badges, overlapping logo, price, meta grid)
+   ========================================================= */
+.job-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: var(--cv-paper);
+    border: 1px solid var(--cv-line);
+    border-radius: calc(var(--cv-radius) + 8px);
+    box-shadow: 0 14px 34px -24px rgba(20, 33, 61, 0.55);
+    color: var(--cv-text);
+    transition: box-shadow 0.2s, transform 0.2s;
+}
 
-.job-footer { padding: .85rem 1rem .6rem; }
-.job-footer .pay { font-size: 1rem; }
-.job-footer .muted { font-size: .8rem; }
+.job-card:hover {
+    box-shadow: 0 22px 40px -22px rgba(20, 33, 61, 0.6);
+    transform: translateY(-4px);
+}
+
+/* image area */
+.job-media {
+    position: relative;
+    display: grid;
+    place-items: center;
+    aspect-ratio: 16 / 9;
+    background: var(--tone-bg);
+    color: color-mix(in srgb, var(--tone-ink) 35%, transparent);
+    font-size: 3.5rem;
+}
+
+.job-media::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--job-img, none) center / cover no-repeat;
+}
+
+.job-media>.job-badge,
+.job-media>.job-pill,
+.job-media>.company-logo {
+    z-index: 1;
+}
+
+/* top-right badge: work mode */
+.job-badge {
+    position: absolute;
+    top: 0.85rem;
+    right: 0.85rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    padding: 0.3rem 0.8rem;
+    border-radius: 99px;
+    background: var(--cv-amber);
+    box-shadow: 0 8px 16px -8px rgba(20, 33, 61, 0.7);
+    font-size: 0.8rem;
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--cv-ink);
+}
+
+/* bottom-right pill: category */
+.job-pill {
+    position: absolute;
+    right: 0.85rem;
+    bottom: 0.85rem;
+    padding: 0.15rem 0.85rem;
+    border: 1px solid color-mix(in srgb, var(--cv-paper) 55%, transparent);
+    border-radius: 99px;
+    background: color-mix(in srgb, var(--cv-ink) 62%, transparent);
+    backdrop-filter: blur(4px);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--cv-paper);
+}
+
+/* logo overlapping the photo edge */
+.job-media>.company-logo {
+    position: absolute;
+    left: 1.1rem;
+    bottom: -2rem;
+    width: 4rem;
+    height: 4rem;
+    border-radius: 16px;
+    box-shadow: 0 10px 22px -10px rgba(20, 33, 61, 0.65);
+    font-size: 1.15rem;
+}
+
+.job-body {
+    flex: 1;
+    padding: 2.9rem 1.4rem 1.1rem;
+}
+
+.job-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.75rem;
+}
+
+.job-heading {
+    min-width: 0;
+}
+
+.job-card .job-title {
+    font-size: 1.3rem;
+    color: var(--cv-blue);
+}
+
+/* save (heart) – pure CSS toggle */
+.save {
+    position: relative;
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 2.9rem;
+    height: 2.9rem;
+    border: 1px solid var(--cv-line);
+    border-radius: 50%;
+    background: var(--cv-paper);
+    color: var(--cv-bad);
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background 0.15s;
+}
+
+.save:hover {
+    background: var(--cv-bad-soft);
+}
+
+.save input {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.save .on {
+    display: none;
+}
+
+.save:has(input:checked) {
+    background: var(--cv-bad-soft);
+    border-color: color-mix(in srgb, var(--cv-bad) 30%, var(--cv-line));
+}
+
+.save:has(input:checked) .on {
+    display: inline;
+}
+
+.save:has(input:checked) .off {
+    display: none;
+}
+
+.save:has(input:focus-visible) {
+    outline: 3px solid var(--cv-amber);
+    outline-offset: 3px;
+}
+
+.job-price {
+    margin: 1.1rem 0;
+}
+
+.job-price .pay {
+    font-family: "Inter", sans-serif;
+    font-size: 1.65rem;
+    font-weight: 800;
+    letter-spacing: -0.01em;
+    color: var(--cv-ink);
+}
+
+.job-price .per {
+    font-size: 0.95rem;
+    color: var(--cv-muted);
+}
+
+.job-meta {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem 1rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    font-size: 0.92rem;
+}
+
+.job-meta li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.6rem;
+    min-width: 0;
+}
+
+.job-meta i {
+    flex: none;
+    width: 1.1rem;
+    margin-top: 0.3rem;
+    text-align: center;
+    color: var(--cv-muted);
+}
+
+.job-footer {
+    padding: 1rem 1.4rem 1.4rem;
+    border-top: 1px solid var(--cv-line);
+}
 
 .btn-apply {
-  background: #111;
-  border-color: #111;
-  color: #fff;
-  font-weight: 600;
-  border-radius: 99px;
-  padding: .5rem 1.4rem;
-  font-size: .9rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.6rem;
+    width: 100%;
+    padding: 0.7rem 1.4rem;
+    background: var(--cv-blue);
+    border: 1px solid var(--cv-blue);
+    border-radius: var(--cv-radius);
+    color: var(--cv-paper);
+    font-size: 1rem;
+    font-weight: 700;
 }
-.btn-apply:hover { background: var(--blue); border-color: var(--blue); color: #fff; }
 
-/* ---------- Filters ---------- */
+.btn-apply:hover {
+    background: var(--cv-blue-dark);
+    border-color: var(--cv-blue-dark);
+    color: var(--cv-paper);
+}
+
+.btn-apply i {
+    font-size: 0.85rem;
+    transition: transform 0.15s;
+}
+
+.btn-apply:hover i {
+    transform: translateX(3px);
+}
+
+/* the dialog's Submit button sits inline, not full width */
+.apply-foot .btn-apply {
+    width: auto;
+    padding: 0.5rem 1.4rem;
+    border-radius: 99px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.btn-cancel {
+    padding: 0.5rem 1.2rem;
+    background: transparent;
+    border: 1px solid var(--cv-line);
+    border-radius: 99px;
+    color: var(--cv-text);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.btn-cancel:hover {
+    border-color: var(--cv-ink);
+    color: var(--cv-ink);
+}
+
+/* ---------- Filters (pure CSS) ---------- */
 /* Category */
-body:has(#cat-it:checked)        .job:not([data-cat="it"]),
+body:has(#cat-it:checked) .job:not([data-cat="it"]),
 body:has(#cat-marketing:checked) .job:not([data-cat="marketing"]),
-body:has(#cat-design:checked)    .job:not([data-cat="design"]),
-body:has(#cat-business:checked)  .job:not([data-cat="business"]) {
-  display: none;
+body:has(#cat-design:checked) .job:not([data-cat="design"]),
+body:has(#cat-business:checked) .job:not([data-cat="business"]) {
+    display: none;
 }
 
-/* Location */
-body:has(#location option[value="pp"]:checked)     .job:not([data-loc="pp"]),
-body:has(#location option[value="sr"]:checked)     .job:not([data-loc="sr"]),
-body:has(#location option[value="bb"]:checked)     .job:not([data-loc="bb"]),
-body:has(#location option[value="remote"]:checked) .job:not([data-loc="remote"]) {
-  display: none;
-}
-
-/* ---------- Apply modal ---------- */
+/* ---------- Apply dialog ---------- */
 .apply-dialog {
-  border: 0;
-  border-radius: 1.5rem;
-  padding: 0;
-  width: min(540px, calc(100% - 2rem));
-  max-height: 90vh;
-  overflow: hidden;
-  color: #10233a;
-  background: #fff;
-  box-shadow: 0 20px 60px rgba(15, 42, 71, .35);
+    width: min(540px, calc(100% - 2rem));
+    max-height: 90vh;
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+    border-radius: var(--cv-radius);
+    background: var(--cv-paper);
+    color: var(--cv-text);
+    font-family: "Kantumruy Pro", "Inter", system-ui, sans-serif;
+    box-shadow: 0 30px 70px -30px rgba(20, 33, 61, 0.7);
 }
-.apply-dialog[open] { display: flex; flex-direction: column; }
-.apply-dialog form { display: flex; flex-direction: column; min-height: 0; max-height: 90vh; }
-.apply-dialog::backdrop { background: rgba(15, 42, 71, .6); }
+
+.apply-dialog[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+.apply-dialog::backdrop {
+    background: color-mix(in srgb, var(--cv-ink) 62%, transparent);
+}
+
+.apply-dialog form {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    max-height: 90vh;
+}
 
 .apply-head {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  padding: 1.25rem 1.5rem;
-  background: #eef1f6;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.25rem 1.5rem;
+    background: var(--tone-bg);
 }
-.apply-dialog.tone-it        .apply-head { background: #d9ecff; }
-.apply-dialog.tone-marketing .apply-head { background: #fcdcec; }
-.apply-dialog.tone-design    .apply-head { background: #e3ddfb; }
-.apply-dialog.tone-business  .apply-head { background: #fde1cf; }
-.apply-head .company { font-size: .85rem; }
-.apply-head .job-title { font-size: 1.3rem; font-weight: 600; line-height: 1.2; margin: 0; }
-.apply-head .company-logo { background: #fff; }
+
+.apply-head-text {
+    flex: 1;
+    min-width: 0;
+}
+
+.apply-head .job-title {
+    font-size: 1.25rem;
+}
 
 .apply-close {
-  border: 0;
-  background: #fff;
-  width: 36px;
-  height: 36px;
-  border-radius: 50%;
-  font-size: 1.3rem;
-  line-height: 1;
-  cursor: pointer;
-  flex: none;
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 2.25rem;
+    height: 2.25rem;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: var(--cv-paper);
+    color: var(--cv-ink);
+    font-size: 1.3rem;
+    line-height: 1;
+    cursor: pointer;
 }
-.apply-close:hover { background: #111; color: #fff; }
 
-.apply-body { padding: 1.25rem 1.5rem; overflow-y: auto; }
+.apply-close:hover {
+    background: var(--cv-ink);
+    color: var(--cv-paper);
+}
+
+.apply-body {
+    padding: 1.25rem 1.5rem;
+    overflow-y: auto;
+}
+
+.apply-body .tag {
+    background: var(--cv-bg);
+    border-color: var(--cv-line);
+}
+
+.apply-body .form-label {
+    margin-bottom: 0.25rem;
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--cv-ink);
+}
+
+.apply-body .form-control {
+    background: var(--cv-paper);
+    border: 1px solid var(--cv-line);
+    border-radius: 10px;
+    color: var(--cv-text);
+}
+
+.apply-body .form-control:focus {
+    border-color: var(--cv-blue);
+    box-shadow: 0 0 0 3px var(--cv-blue-soft);
+    outline: none;
+}
+
 .apply-foot {
-  display: flex;
-  justify-content: flex-end;
-  gap: .75rem;
-  padding: 1rem 1.5rem;
-  border-top: 1px solid var(--line);
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    padding: 1rem 1.5rem;
+    border-top: 1px solid var(--cv-line);
+}
+
+.apply-foot .btn-apply {
+    width: auto;
+    padding: 0.5rem 1.4rem;
+    border-radius: 99px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.btn-cancel {
+    padding: 0.5rem 1.2rem;
+    background: transparent;
+    border: 1px solid var(--cv-line);
+    border-radius: 99px;
+    color: var(--cv-text);
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.btn-cancel:hover {
+    border-color: var(--cv-ink);
+    color: var(--cv-ink);
+}
+
+/* ---------- Filters (pure CSS) ---------- */
+/* Category */
+body:has(#cat-it:checked) .job:not([data-cat="it"]),
+body:has(#cat-marketing:checked) .job:not([data-cat="marketing"]),
+body:has(#cat-design:checked) .job:not([data-cat="design"]),
+body:has(#cat-business:checked) .job:not([data-cat="business"]) {
+    display: none;
+}
+
+/* =========================================================
+   APPLY DIALOG  (summary on top, application form below)
+   ========================================================= */
+.apply-dialog {
+    width: min(960px, calc(100% - 2rem));
+    max-height: 92vh;
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+    border-radius: calc(var(--cv-radius) + 8px);
+    background: var(--cv-bg);
+    color: var(--cv-text);
+    font-family: "Kantumruy Pro", "Inter", system-ui, sans-serif;
+    box-shadow: 0 30px 70px -30px rgba(20, 33, 61, 0.7);
+}
+
+.apply-dialog[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+.apply-dialog::backdrop {
+    background: color-mix(in srgb, var(--cv-ink) 62%, transparent);
+}
+
+.apply-dialog form {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-height: 0;
+    max-height: 92vh;
+}
+
+.apply-scroll {
+    flex: 1;
+    min-height: 0;
+    overflow-y: auto;
+    scroll-behavior: smooth;
+}
+
+.apply-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    z-index: 3;
+    display: grid;
+    place-items: center;
+    width: 2.4rem;
+    height: 2.4rem;
+    padding: 0;
+    border: 1px solid var(--cv-line);
+    border-radius: 50%;
+    background: var(--cv-paper);
+    color: var(--cv-ink);
+    font-size: 1.4rem;
+    line-height: 1;
+    cursor: pointer;
+}
+
+.apply-close:hover {
+    background: var(--cv-ink);
+    border-color: var(--cv-ink);
+    color: var(--cv-paper);
+}
+
+/* ---- top summary card ---- */
+.apply-top {
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 19rem) minmax(0, 1fr);
+    gap: 1.75rem;
+    padding: 2rem 2rem 1.75rem;
+    background: var(--cv-paper);
+    border-bottom: 1px solid var(--cv-line);
+}
+
+
+.apply-cover {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 14rem;
+    overflow: hidden;
+    border-radius: var(--cv-radius);
+    background: var(--tone-bg);
+    color: color-mix(in srgb, var(--tone-ink) 35%, transparent);
+    font-size: 3.5rem;
+}
+
+.apply-cover::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: var(--job-img, none) center / cover no-repeat;
+}
+
+.apply-cover>.company-logo,
+.apply-cover>.cover-pill {
+    position: absolute;
+    z-index: 1;
+}
+
+.apply-cover>.company-logo {
+    top: 0.8rem;
+    left: 0.8rem;
+    box-shadow: 0 10px 20px -10px rgba(20, 33, 61, 0.65);
+}
+
+.cover-pill {
+    left: 0.8rem;
+    bottom: 0.8rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.3rem 0.9rem;
+    border-radius: 99px;
+    background: color-mix(in srgb, var(--cv-ink) 62%, transparent);
+    backdrop-filter: blur(4px);
+    font-family: "Inter", sans-serif;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--cv-paper);
+}
+
+.apply-info {
+    min-width: 0;
+    padding-right: 2.6rem;
+}
+
+.apply-info .job-title {
+    font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+    line-height: 1.25;
+    color: var(--cv-blue);
+}
+
+.apply-company {
+    margin: 0.35rem 0 1.1rem;
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--cv-muted);
+}
+
+.apply-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin: 0 0 1.1rem;
+    padding: 0;
+    list-style: none;
+}
+
+.apply-chips li {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.45rem 0.95rem;
+    background: var(--cv-paper);
+    border: 1px solid var(--cv-line);
+    border-radius: 12px;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--cv-ink);
+}
+
+.apply-chips li i {
+    color: var(--cv-muted);
+}
+
+.apply-chips li.is-pay {
+    background: var(--cv-good-soft);
+    border-color: color-mix(in srgb, var(--cv-good) 22%, var(--cv-line));
+    color: var(--cv-good);
+}
+
+.apply-chips li.is-pay i {
+    color: var(--cv-good);
+}
+
+.apply-dates {
+    margin: 0 0 1.35rem;
+    font-size: 0.92rem;
+    color: var(--cv-muted);
+}
+
+.apply-dates strong {
+    margin-left: 0.3rem;
+    color: var(--cv-ink);
+}
+
+.apply-now {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.7rem;
+    padding: 0.8rem 1.7rem;
+    border-radius: 99px;
+    background: var(--cv-blue);
+    box-shadow: 0 12px 22px -12px color-mix(in srgb, var(--cv-blue) 85%, transparent);
+    font-weight: 700;
+    color: var(--cv-paper);
+    text-decoration: none;
+}
+
+.apply-now:hover {
+    background: var(--cv-blue-dark);
+    color: var(--cv-paper);
+}
+
+/* ---- application form ---- */
+.apply-form {
+    padding: 1.75rem 2rem 2rem;
+}
+
+.apply-form-title {
+    margin: 0 0 0.2rem;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--cv-ink);
+}
+
+.apply-form-note {
+    margin: 0 0 1.25rem;
+    font-size: 0.88rem;
+    color: var(--cv-muted);
+}
+
+.req-mark,
+.form-label.req::after {
+    color: var(--cv-bad);
+}
+
+.form-label.req::after {
+    content: " *";
+}
+
+.apply-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1rem 1.25rem;
+}
+
+.apply-fields .wide {
+    grid-column: 1 / -1;
+}
+
+.apply-form .form-label {
+    display: block;
+    margin-bottom: 0.3rem;
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--cv-ink);
+}
+
+.apply-form .form-control {
+    width: 100%;
+    background: var(--cv-paper);
+    border: 1px solid var(--cv-line);
+    border-radius: 10px;
+    color: var(--cv-text);
+}
+
+.apply-form .form-control:focus {
+    border-color: var(--cv-blue);
+    box-shadow: 0 0 0 3px var(--cv-blue-soft);
+    outline: none;
+}
+
+/* CV upload: native file input, restyled button */
+.apply-form .cv-file {
+    padding: 0.4rem;
+    cursor: pointer;
+}
+
+.apply-form .cv-file::file-selector-button {
+    margin-right: 0.9rem;
+    padding: 0.5rem 1.1rem;
+    border: 0;
+    border-radius: 8px;
+    background: var(--cv-blue-soft);
+    color: var(--cv-blue);
+    font-family: inherit;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.apply-form .cv-file:hover::file-selector-button {
+    background: color-mix(in srgb, var(--cv-blue) 18%, var(--cv-paper));
+}
+
+.field-hint {
+    display: block;
+    margin-top: 0.3rem;
+    font-size: 0.8rem;
+    color: var(--cv-muted);
+}
+
+.apply-foot {
+    display: flex;
+    justify-content: flex-end;
+    gap: 0.75rem;
+    padding: 1rem 2rem;
+    background: var(--cv-paper);
+    border-top: 1px solid var(--cv-line);
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 767.98px) {
+    .tp-hero {
+        background-attachment: scroll;
+        padding: 2rem 0 2.5rem;
+    }
+
+    .tp-breadcrumb {
+        margin-bottom: 1.5rem;
+    }
+
+    .tp-perks {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+@media (max-width: 575.98px) {
+
+    .apply-head,
+    .apply-body,
+    .apply-foot {
+        padding-inline: 1.1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .job-card,
+    .btn-apply i {
+        transition: none;
+    }
+
+    .job-card:hover {
+        transform: none;
+    }
+
+    .btn-apply:hover i {
+        transform: none;
+    }
 }
