@@ -26,6 +26,9 @@
     <!-- Dark / light mode -->
     <link rel="stylesheet" href="assets/css/theme.css">
     <script src="assets/JS/theme.js"></script>
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 
 <body>
@@ -236,7 +239,7 @@
                                         class="fa-regular fa-user me-3 fg-primary"></i>ព័ត៌មានផ្ទាល់ខ្លួន</a>
                                 <a class="menu-item" href="settings.html"><i
                                         class="fa-solid fa-gear me-3 fg-secondary"></i>ការកំណត់</a>
-                                <a class="menu-item" href="#" data-theme-toggle><i class="fa-solid fa-moon me-3 fg-secondary"></i><span>ងងឹត (Dark mode)</span></a>
+                                <a class="menu-item" href="Home-Page-dark.html" data-theme-toggle><i class="fa-solid fa-moon me-3 fg-secondary"></i><span>ងងឹត (Dark mode)</span></a>
                                 <hr class="menu-divider">
                                 <a class="menu-item" href="#" data-bs-toggle="dialog" data-bs-target="#logoutDialog">
                                 <i  class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
@@ -253,7 +256,7 @@
         <section class="hero-section">
         <div class="container">
             <div class="row gy-5 align-items-center">
-                <div class="lg:col-7 col-12">
+                <div class="lg:col-7 col-12" data-aos="fade-right">
                     <!-- <span class="hero-badge mb-3">ស្ពានចម្លងទៅកាន់ពិភពការងារដំបូងរបស់អ្នក</span> -->
                     <h1 class="hero-title mb-3">ភ្ជាប់និស្សិតកម្ពុជា ទៅកាន់ <span
                             class="text-primary-cb" style="color: var(--cb-main);">ឱកាសការងារ</span> &amp; <span
@@ -313,7 +316,7 @@
                 </div>
 
 
-               <div class="lg:col-5 col-12 text-center">
+               <div class="lg:col-5 col-12 text-center" data-aos="fade-left" data-aos-delay="150">
                     <div style="position:relative">
                         <img src="assets/img/Sokhai/index/Banner Index.jpg"
                             alt="Students Working" class="img-fluid rounded-4 border border-4 border-white"
@@ -340,28 +343,28 @@
     <section class="container py-5">
         <div class="row g-3 text-center">
 
-            <div class="col-6 lg:col-3">
+            <div class="col-6 lg:col-3" data-aos="fade-up" data-aos-delay="0">
                 <div class="stat-card h-100 py-4 px-3">
                     <div class="stat-number" style="color: var(--stat-blue)">500+</div>
                     <div class="stat-label">ឱកាសការងារសកម្ម</div>
                 </div>
             </div>
 
-            <div class="col-6 lg:col-3">
+            <div class="col-6 lg:col-3" data-aos="fade-up" data-aos-delay="100">
                 <div class="stat-card h-100 py-4 px-3">
                     <div class="stat-number" style="color: var(--stat-green)">120+</div>
                     <div class="stat-label">អាហារូបករណ៍កំពុងបើក</div>
                 </div>
             </div>
 
-            <div class="col-6 lg:col-3">
+            <div class="col-6 lg:col-3" data-aos="fade-up" data-aos-delay="200">
                 <div class="stat-card h-100 py-4 px-3">
                     <div class="stat-number" style="color: var(--stat-gold)">350+</div>
                     <div class="stat-label">ស្ថាប័ន &amp; ក្រុមហ៊ុនដៃគូ</div>
                 </div>
             </div>
 
-            <div class="col-6 lg:col-3">
+            <div class="col-6 lg:col-3" data-aos="fade-up" data-aos-delay="300">
                 <div class="stat-card h-100 py-4 px-3">
                     <div class="stat-number" style="color: var(--stat-cyan)">98%</div>
                     <div class="stat-label">អត្រាពេញចិត្តពីនិស្សិត</div>
@@ -374,15 +377,15 @@
       <!-- Categories Grid Section -->
     <section class="py-12 bg-1" data-bs-theme="light" id="categories-section">
         <div class="container py-7">
-            <div class="text-center max-width-md mx-auto mb-12">
+            <div class="text-center max-width-md mx-auto mb-12" data-aos="fade-up">
                 <span class="fg-primary fw-bold text-uppercase small" style="color: var(--cb-main);">Categories</span>
                 <h2 class="fw-bold mt-1">ស្វែងរកតាមប្រភេទទូទៅ</h2>
                 <p class="fg-2">ជ្រើសរើសផ្នែកដែលសមស្របទៅនឹងគោលដៅសិក្សា និងអាជីពរបស់អ្នក</p>
             </div>
 
             <div class="row g-7">
-                <div class="md:col-6 lg:col-3">
-                    <div class="category-card" onclick="filterCategory('internship')" >
+                <div class="md:col-6 lg:col-3" data-aos="zoom-in-up" data-aos-delay="0">
+                    <div class="category-card" onclick="filterCategory('Internship.html')">
                         <div class="icon-wrapper bg-primary bg-10 fg-primary">
                             <i class="fa-solid fa-user-graduate"></i>
                         </div>
@@ -395,8 +398,8 @@
                     </div>
                 </div>
 
-                <div class="md:col-6 lg:col-3">
-                    <div class="category-card" onclick="filterCategory('parttime')" >
+                <div class="md:col-6 lg:col-3" data-aos="zoom-in-up" data-aos-delay="100">
+                    <div class="category-card" onclick="filterCategory('part-time.html')" >
                         <div class="icon-wrapper bg-info bg-10 fg-info">
                             <i class="fa-solid fa-clock"></i>
                         </div>
@@ -409,8 +412,8 @@
                     </div>
                 </div>
 
-                <div class="md:col-6 lg:col-3">
-                    <div class="category-card" onclick="filterCategory('fulltime')" >
+                <div class="md:col-6 lg:col-3" data-aos="zoom-in-up" data-aos-delay="200">
+                    <div class="category-card" onclick="filterCategory('full-time.html')" >
                         <div class="icon-wrapper bg-success bg-10 fg-success">
                             <i class="fa-solid fa-briefcase"></i>
                         </div>
@@ -423,8 +426,8 @@
                     </div>
                 </div>
 
-                <div class="md:col-6 lg:col-3">
-                    <div class="category-card" onclick="filterCategory('scholarship')" >
+                <div class="md:col-6 lg:col-3" data-aos="zoom-in-up" data-aos-delay="300">
+                    <div class="category-card" onclick="filterCategory('schorlarship.html')" >
                         <div class="icon-wrapper bg-warning bg-10 fg-warning">
                             <i class="fa-solid fa-graduation-cap"></i>
                         </div>
@@ -443,7 +446,7 @@
     <!-- Featured Opportunities (Jobs & Scholarships) -->
      <section class="py-12" id="featured-section" data-bs-theme="light">
         <div class="container py-5">
-            <div class="d-flex flex-column md:flex-row justify-content-between md:align-items-center mb-7">
+            <div class="d-flex flex-column md:flex-row justify-content-between md:align-items-center mb-7" data-aos="fade-up">
                 <div>
                     <span class="fg-primary fw-bold text-uppercase small" style="color: var(--cb-main);">Hot Opportunities</span>
                     <h2 class="fw-bold mt-1">ឱកាសការងារ និងអាហារូបករណ៍លេចធ្លោ</h2>
@@ -464,7 +467,7 @@
             <div class="row g-7" id="opportunitiesGrid">
 
                 <!-- Opportunity 1 -->
-                <div class="md:col-6 lg:col-4 opportunity-item" data-type="job">
+                <div class="md:col-6 lg:col-4 opportunity-item" data-type="job" data-aos="fade-up" data-aos-delay="0">
                     <div class="job-card p-7">
                         <div>
                             <div class="d-flex justify-content-between align-items-start mb-5">
@@ -499,7 +502,7 @@
                 </div>
 
                 <!-- Opportunity 2 -->
-                <div class="md:col-6 lg:col-4 opportunity-item" data-type="scholarship">
+                <div class="md:col-6 lg:col-4 opportunity-item" data-type="scholarship" data-aos="fade-up" data-aos-delay="100">
                     <div class="job-card p-7">
                         <div>
                             <div class="d-flex justify-content-between align-items-start mb-5">
@@ -533,7 +536,7 @@
                 </div>
 
                 <!-- Opportunity 3 -->
-                <div class="md:col-6 lg:col-4 opportunity-item" data-type="job">
+                <div class="md:col-6 lg:col-4 opportunity-item" data-type="job" data-aos="fade-up" data-aos-delay="200">
                     <div class="job-card p-7">
                         <div>
                             <div class="d-flex justify-content-between align-items-start mb-5">
@@ -571,7 +574,7 @@
     <!-- Career Resources Section Preview -->
     <section class="py-12 bg-1" id="resources-section"  data-bs-theme="light">
         <div class="container py-5">
-            <div class="row align-items-center mb-7">
+            <div class="row align-items-center mb-7" data-aos="fade-up">
                 <div class="md:col-8">
                     <span class="fg-primary fw-bold text-uppercase small">Career Resources Hub</span>
                     <h2 class="fw-bold mt-1">ធនធាន និងគន្លឹះពង្រឹងសមត្ថភាពអាជីព</h2>
@@ -583,7 +586,7 @@
             </div>
 
             <div class="row g-7">
-                <div class="md:col-4">
+                <div class="md:col-4" data-aos="fade-up" data-aos-delay="0">
                     <div class="resource-card h-100" >
                         <div class="bg-primary bg-10 fg-primary rounded-5 p-5 d-inline-block mb-5">
                             <i class="fa-solid fa-file-invoice fs-xl"></i>
@@ -591,12 +594,12 @@
                         <h5 class="fw-bold">របៀបសរសេរ CV គ្មានបទពិសោធន៍</h5>
                         <p class="fg-2 small">ណែនាំពីរបៀបទាញយកចំណុចខ្លាំង គម្រោងសិក្សា (Student Projects)
                             និងសកម្មភាពស្ម័គ្រចិត្តមកដាក់ក្នុង CV។</p>
-                        <a href="#" class="fw-bold fg-primary text-decoration-none small btn" >អានបន្ថែម <i
+                        <a href="Cv-Cover-letter.html" class="fw-bold fg-primary text-decoration-none small btn" >អានបន្ថែម <i
                                 class="fa-solid fa-chevron-right ms-1"></i></a>
                     </div>
                 </div>
 
-                <div class="md:col-4">
+                <div class="md:col-4" data-aos="fade-up" data-aos-delay="100">
                     <div class="resource-card h-100" >
                         <div class="bg-success bg-10 fg-success rounded-5 p-5 d-inline-block mb-5">
                             <i class="fa-solid fa-file-word fs-xl"></i>
@@ -604,20 +607,20 @@
                         <h5 class="fw-bold">ទាញយក CV Template (Word / PDF)</h5>
                         <p class="fg-2 small">ប្រមូលផ្តុំទម្រង់ CV ស្អាតៗតាមស្តង់ដារក្រុមហ៊ុន និងអាហារូបករណ៍
                             អាចទាញយកទៅកែសម្រួលបានដោយឥតគិតថ្លៃ។</p>
-                        <a href="#" class="fw-bold fg-success text-decoration-none small btn" >ទាញយកឥឡូវនេះ <i
+                        <a href="Cv-Templates.html" class="fw-bold fg-success text-decoration-none small btn" >ទាញយកឥឡូវនេះ <i
                                 class="fa-solid fa-download ms-1"></i></a>
                     </div>
                 </div>
 
-                <div class="md:col-4">
+                <div class="md:col-4" data-aos="fade-up" data-aos-delay="200">
                     <div class="resource-card h-100" >
                         <div class="bg-warning bg-10 fg-warning rounded-5 p-5 d-inline-block mb-5">
                             <i class="fa-solid fa-user-check fs-xl"></i>
-                        </div>
+                        </div>  
                         <h5 class="fw-bold">គន្លឹះឆ្លើយសំណួរ សម្ភាសន៍ការងារ</h5>
                         <p class="fg-2 small">បច្ចេកទេសបង្កើតទំនុកចិត្ត របៀបស្លៀកពាក់
                             និងគំរូចម្លើយស្ដង់ដារសម្រាប់សំណួរសម្ភាសន៍ទូទៅ។</p>
-                        <a href="#" class="fw-bold fg-warning text-decoration-none small btn" >អានបន្ថែម <i
+                        <a href="Interview-Tips.html" class="fw-bold fg-warning text-decoration-none small btn" >អានបន្ថែម <i
                                 class="fa-solid fa-chevron-right ms-1"></i></a>
                     </div>
                 </div>
@@ -628,7 +631,7 @@
     <!-- Testimonials / Success Stories -->
     <section class="py-12" data-bs-theme="light">
         <div class="container py-5">
-            <div class="text-center max-width-md mx-auto mb-12">
+            <div class="text-center max-width-md mx-auto mb-12" data-aos="fade-up">
                 <span class="fg-primary fw-bold text-uppercase small" style="color: var(--cb-main);">Success Stories</span>
                 <h2 class="fw-bold mt-1">បទពិសោធន៍ជោគជ័យពីសិស្ស-និស្សិត</h2>
                 <p class="fg-2">ស្តាប់ការរៀបរាប់ពីរ៉ាម៉ាំងរៀមច្បងដែលទទួលបានការងារ និងអាហារូបករណ៍តាមរយៈ
@@ -636,7 +639,7 @@
             </div>
 
             <div class="row g-7">
-                <div class="md:col-4">
+                <div class="md:col-4" data-aos="fade-up" data-aos-delay="0">
                     <div class="feedback-card card border-0 shadow-sm p-7 rounded-9 h-100">
                         <div class="d-flex align-items-center gap-5 mb-5">
                             <img src="assets/img/Sokhai/index/pfp p3.jpg"
@@ -657,7 +660,7 @@
                     </div>
                 </div>
 
-                <div class="md:col-4">
+                <div class="md:col-4" data-aos="fade-up" data-aos-delay="100">
                     <div class="feedback-card card border-0 shadow-sm p-7 rounded-9 h-100">
                         <div class="d-flex align-items-center gap-5 mb-5">
                             <img src="assets/img/Sokhai/index/pfp p1.jpg"
@@ -677,7 +680,7 @@
                     </div>
                 </div>
 
-                <div class="md:col-4">
+                <div class="md:col-4" data-aos="fade-up" data-aos-delay="200">
                     <div class="feedback-card card border-0 shadow-sm p-7 rounded-9 h-100">
                         <div class="d-flex align-items-center gap-5 mb-5">
                             <img src="assets/img/Sokhai/index/pfp p2.jpg"
@@ -803,8 +806,28 @@
         import * as bootstrap from './assets/vendor/bootstrap/js/bootstrap.bundle.js';
         window.bootstrap = bootstrap;
     </script>
+    <script>
+        function filterCategory(page) {
+            // if it's already a .html file, go there directly
+            if (page.endsWith('.html')) {
+                window.location.href = page;
+            } else {
+                window.location.href = page + '.html';
+            }
+        }
+    </script>
 
 
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 80,
+            easing: 'ease-out-cubic'
+        });
+    </script>
 
 </body>
 

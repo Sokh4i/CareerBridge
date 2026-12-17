@@ -28,6 +28,9 @@
     <!-- Dark / light mode -->
     <link rel="stylesheet" href="assets/css/theme.css">
     <script src="assets/JS/theme.js"></script>
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 
 <body>
@@ -253,13 +256,13 @@
 
     <main class="py-9" data-bs-theme="light">
       <div class="container">
-        <div class="settings-hero mb-7">
+        <div class="settings-hero mb-7" data-aos="fade-down">
           <h2><i class="fa-solid fa-gear me-3"></i>ការកំណត់ (Settings)</h2>
           <p class="mb-0 mt-2" style="opacity:.85">គ្រប់គ្រងរូបរាង ការជូនដំណឹង គណនី និងឯកជនភាពរបស់អ្នក</p>
         </div>
 
         <div class="settings-layout">
-          <aside class="settings-side d-none md:d-block" aria-label="Settings sections">
+          <aside class="settings-side d-none md:d-block" aria-label="Settings sections" data-aos="fade-right">
             <a href="#appearance" class="on"><i class="fa-solid fa-palette"></i>រូបរាង</a>
             <a href="#notifications"><i class="fa-regular fa-bell"></i>ការជូនដំណឹង</a>
             <a href="#account"><i class="fa-regular fa-user"></i>គណនី</a>
@@ -269,7 +272,7 @@
 
           <div>
             <!-- Appearance -->
-            <section class="settings-card" id="appearance">
+            <section class="settings-card" id="appearance" data-aos="fade-up" data-aos-delay="0">
               <h4><i class="fa-solid fa-palette"></i>រូបរាង (Appearance)</h4>
               <p class="sub">ជ្រើសរើសរបៀបបង្ហាញគេហទំព័រ។ ការកំណត់នេះត្រូវបានចងចាំលើឧបករណ៍របស់អ្នក។</p>
               <div class="theme-options" role="radiogroup" aria-label="Theme">
@@ -286,7 +289,7 @@
             </section>
 
             <!-- Notifications -->
-            <section class="settings-card" id="notifications">
+            <section class="settings-card" id="notifications" data-aos="fade-up" data-aos-delay="100">
               <h4><i class="fa-regular fa-bell"></i>ការជូនដំណឹង</h4>
               <p class="sub">ជ្រើសរើសព័ត៌មានដែលអ្នកចង់ទទួល។</p>
               <div class="set-row"><div><div class="t">ការងារថ្មីៗ</div><div class="d">ជូនដំណឹងពេលមានការងារត្រូវនឹងជំនាញរបស់អ្នក</div></div>
@@ -298,7 +301,7 @@
             </section>
 
             <!-- Account -->
-            <section class="settings-card" id="account">
+            <section class="settings-card" id="account" data-aos="fade-up">
               <h4><i class="fa-regular fa-user"></i>គណនី</h4>
               <p class="sub">ព័ត៌មានមូលដ្ឋានរបស់អ្នក។ កែលម្អលម្អិតបន្ថែមនៅ <a href="Profile.html">ទំព័រព័ត៌មានផ្ទាល់ខ្លួន</a>។</p>
               <div class="grid2">
@@ -312,7 +315,7 @@
             </section>
 
             <!-- Privacy -->
-            <section class="settings-card" id="privacy">
+            <section class="settings-card" id="privacy" data-aos="fade-up">
               <h4><i class="fa-solid fa-shield-halved"></i>ឯកជនភាព</h4>
               <p class="sub">គ្រប់គ្រងអ្នកដែលអាចឃើញព័ត៌មានរបស់អ្នក។</p>
               <div class="set-row"><div><div class="t">បង្ហាញប្រវត្តិរូបដល់និយោជក</div><div class="d">និយោជកអាចរកឃើញ និងមើល CV របស់អ្នក</div></div>
@@ -322,7 +325,7 @@
             </section>
 
             <!-- Danger -->
-            <section class="settings-card danger-card" id="danger">
+            <section class="settings-card danger-card" id="danger" data-aos="fade-up">
               <h4 style="color:#dc3545"><i class="fa-solid fa-triangle-exclamation"></i>តំបន់គ្រោះថ្នាក់</h4>
               <p class="sub">សកម្មភាពទាំងនេះមិនអាចត្រឡប់វិញបានទេ។</p>
               <div class="d-flex flex-wrap gap-3">
@@ -493,6 +496,16 @@
       document.querySelectorAll('.settings-card').forEach(function (s) { io.observe(s); });
     })();
     </script> -->
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 80,
+            easing: 'ease-out-cubic'
+        });
+    </script>
 </body>
 
 </html>

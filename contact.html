@@ -27,7 +27,8 @@
     <!-- hover -->
     <link rel="stylesheet" href="assets/css/hover.css">
 
-
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
 </head>
 
@@ -261,7 +262,7 @@
 
     <!-- HERO -->
     <section class="contact-hero">
-        <div class="container text-center">
+        <div class="container text-center" data-aos="fade-up">
 
             <div class="breadcrumb-text mb-4">
                 <a href="index.html" style="color: var(--cb-main);">ទំព័រដើម</a>
@@ -292,7 +293,7 @@
     <section class="contact-section">
         <div class="container">
 
-            <div class="mb-5">
+            <div class="mb-5" data-aos="fade-up">
                 <span class=" fw-bold small" style="color: var(--cb-main);">CONTACT INFORMATION</span>
 
                 <h2 class="section-title mt-2">
@@ -307,7 +308,7 @@
             <div class="row g-4">
 
                 <!-- EMAIL -->
-                <div class="col-12 md:col-6 lg:col-3">
+                <div class="col-12 md:col-6 lg:col-3" data-aos="fade-up" data-aos-delay="0">
                     <div class="contact-card">
 
                         <div class="contact-icon icon-blue">
@@ -329,7 +330,7 @@
                 </div>
 
                 <!-- PHONE -->
-                <div class="col-12 md:col-6 lg:col-3">
+                <div class="col-12 md:col-6 lg:col-3" data-aos="fade-up" data-aos-delay="100">
                     <div class="contact-card">
 
                         <div class="contact-icon icon-green">
@@ -351,7 +352,7 @@
                 </div>
 
                 <!-- LOCATION -->
-                <div class="col-12 md:col-6 lg:col-3">
+                <div class="col-12 md:col-6 lg:col-3" data-aos="fade-up" data-aos-delay="200">
                     <div class="contact-card">
 
                         <div class="contact-icon icon-orange">
@@ -374,7 +375,7 @@
                 </div>
 
                 <!-- WORKING HOURS -->
-                <div class="col-12 md:col-6 lg:col-3">
+                <div class="col-12 md:col-6 lg:col-3" data-aos="fade-up" data-aos-delay="300">
                     <div class="contact-card">
 
                         <div class="contact-icon icon-purple">
@@ -410,7 +411,7 @@
             <div class="row g-5">
 
                 <!-- FORM -->
-                <div class="col-12 lg:col-8">
+                <div class="col-12 lg:col-8" data-aos="fade-right">
 
                     <div class="form-card">
 
@@ -469,41 +470,63 @@
                                 <!-- CATEGORY -->
                                 <div class="col-12 md:col-6">
 
-                                    <label for="category" class="form-label">
+                                    <label for="category" class="form-label d-block">
                                         ប្រភេទសំណួរ <span class="required">*</span>
                                     </label>
 
-                                    <select class="form-select" id="category" required>
+                                    <div class="cb-select" id="categorySelectWrapper">
+                                        <select class="form-select visually-hidden" id="category" required tabindex="-1" aria-hidden="true">
+                                            <option value="" selected disabled>ជ្រើសរើសប្រភេទសំណួរ</option>
+                                            <option value="Jobs">ការងារ និង Internship</option>
+                                            <option value="Scholarship">អាហារូបករណ៍</option>
+                                            <option value="Partnership">ភាពជាដៃគូ</option>
+                                            <option value="Technical">ជំនួយបច្ចេកទេស</option>
+                                            <option value="Account">គណនីអ្នកប្រើប្រាស់</option>
+                                            <option value="Other">ផ្សេងៗ</option>
+                                        </select>
 
-                                        <option value="" selected disabled>
-                                            ជ្រើសរើសប្រភេទសំណួរ
-                                        </option>
+                                        <button type="button" class="cb-select-trigger is-placeholder" id="categoryTrigger"
+                                            aria-haspopup="listbox" aria-expanded="false" aria-labelledby="categoryTrigger">
+                                            <span class="cb-select-value">
+                                                <span class="cb-select-icon is-empty"><i class="fa-solid fa-layer-group"></i></span>
+                                                <span class="cb-select-text">ជ្រើសរើសប្រភេទសំណួរ</span>
+                                            </span>
+                                            <i class="fa-solid fa-chevron-down cb-select-arrow" aria-hidden="true"></i>
+                                        </button>
 
-                                        <option value="Jobs">
-                                            ការងារ និង Internship
-                                        </option>
-
-                                        <option value="Scholarship">
-                                            អាហារូបករណ៍
-                                        </option>
-
-                                        <option value="Partnership">
-                                            ភាពជាដៃគូ
-                                        </option>
-
-                                        <option value="Technical">
-                                            ជំនួយបច្ចេកទេស
-                                        </option>
-
-                                        <option value="Account">
-                                            គណនីអ្នកប្រើប្រាស់
-                                        </option>
-
-                                        <option value="Other">
-                                            ផ្សេងៗ
-                                        </option>
-
-                                    </select>
+                                        <ul class="cb-select-menu" role="listbox" aria-label="ប្រភេទសំណួរ">
+                                            <li class="cb-select-option" role="option" data-value="Jobs" data-icon="fa-solid fa-briefcase" data-tone="blue" aria-selected="false">
+                                                <span class="cb-opt-badge tone-blue"><i class="fa-solid fa-briefcase"></i></span>
+                                                <span class="cb-opt-label">ការងារ និង Internship</span>
+                                                <i class="fa-solid fa-check cb-opt-check" aria-hidden="true"></i>
+                                            </li>
+                                            <li class="cb-select-option" role="option" data-value="Scholarship" data-icon="fa-solid fa-graduation-cap" data-tone="green" aria-selected="false">
+                                                <span class="cb-opt-badge tone-green"><i class="fa-solid fa-graduation-cap"></i></span>
+                                                <span class="cb-opt-label">អាហារូបករណ៍</span>
+                                                <i class="fa-solid fa-check cb-opt-check" aria-hidden="true"></i>
+                                            </li>
+                                            <li class="cb-select-option" role="option" data-value="Partnership" data-icon="fa-solid fa-handshake" data-tone="orange" aria-selected="false">
+                                                <span class="cb-opt-badge tone-orange"><i class="fa-solid fa-handshake"></i></span>
+                                                <span class="cb-opt-label">ភាពជាដៃគូ</span>
+                                                <i class="fa-solid fa-check cb-opt-check" aria-hidden="true"></i>
+                                            </li>
+                                            <li class="cb-select-option" role="option" data-value="Technical" data-icon="fa-solid fa-screwdriver-wrench" data-tone="purple" aria-selected="false">
+                                                <span class="cb-opt-badge tone-purple"><i class="fa-solid fa-screwdriver-wrench"></i></span>
+                                                <span class="cb-opt-label">ជំនួយបច្ចេកទេស</span>
+                                                <i class="fa-solid fa-check cb-opt-check" aria-hidden="true"></i>
+                                            </li>
+                                            <li class="cb-select-option" role="option" data-value="Account" data-icon="fa-solid fa-user-gear" data-tone="teal" aria-selected="false">
+                                                <span class="cb-opt-badge tone-teal"><i class="fa-solid fa-user-gear"></i></span>
+                                                <span class="cb-opt-label">គណនីអ្នកប្រើប្រាស់</span>
+                                                <i class="fa-solid fa-check cb-opt-check" aria-hidden="true"></i>
+                                            </li>
+                                            <li class="cb-select-option" role="option" data-value="Other" data-icon="fa-solid fa-circle-dot" data-tone="slate" aria-selected="false">
+                                                <span class="cb-opt-badge tone-slate"><i class="fa-solid fa-circle-dot"></i></span>
+                                                <span class="cb-opt-label">ផ្សេងៗ</span>
+                                                <i class="fa-solid fa-check cb-opt-check" aria-hidden="true"></i>
+                                            </li>
+                                        </ul>
+                                    </div>
 
                                 </div>
 
@@ -576,7 +599,7 @@
 
 
                 <!-- RIGHT SIDE INFORMATION -->
-                <div class="col-12 lg:col-4">
+                <div class="col-12 lg:col-4" data-aos="fade-left" data-aos-delay="150">
 
                     <!-- SUPPORT -->
                     <div class="side-card">
@@ -698,7 +721,7 @@
     <section class="faq-section" id="faq">
     <div class="container">
 
-        <div class="faq-head">
+        <div class="faq-head" data-aos="fade-up">
             <span class="faq-badge">
                 មជ្ឈមណ្ឌលជំនួយ CareerBridge
             </span>
@@ -706,14 +729,14 @@
             <p>ស្វែងរកចម្លើយចំពោះសំណួរទូទៅ និងស្វែងយល់បន្ថែមអំពីសេវាកម្មរបស់ <strong>CareerBridge</strong></p>
         </div>
 
-        <div class="faq-tabs" role="tablist">
+        <div class="faq-tabs" role="tablist" data-aos="fade-up" data-aos-delay="100">
             <button class="faq-tab active" type="button" data-filter="all">ទាំងអស់ (All)</button>
             <button class="faq-tab" type="button" data-filter="about">អំពី CareerBridge</button>
             <button class="faq-tab" type="button" data-filter="career">ការងារ &amp; CV</button>
             <button class="faq-tab" type="button" data-filter="scholarship">អាហារូបករណ៍</button>
         </div>
 
-        <div class="faq-list">
+        <div class="faq-list" data-aos="fade-up" data-aos-delay="150">
 
             <details class="faq-item" name="faqGroup" data-cat="about" open>
                 <summary class="faq-q">
@@ -765,7 +788,7 @@
 
         </div>
 
-        <div class="faq-cta">
+        <div class="faq-cta" data-aos="zoom-in">
             <div>
                 <h3>នៅតែមានចម្ងល់បន្ថែមទៀតទេ?</h3>
                 <p>ក្រុមការងារ CareerBridge រីករាយនឹងជួយឆ្លើយតបរាល់សំណួររបស់អ្នកជានិច្ច។</p>
@@ -788,7 +811,7 @@
     <section class="map-section" id="office-location">
         <div class="container">
 
-            <div class="mb-4">
+            <div class="mb-4" data-aos="fade-up">
 
                 <span class="fw-bold small" style="color: var(--cb-main);">
                     OUR LOCATION
@@ -805,7 +828,7 @@
 
             </div>
 
-            <div class="map-wrapper">
+            <div class="map-wrapper" data-aos="fade-up" data-aos-delay="100">
 
                 <iframe
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3588.076772899044!2d104.89075227459863!3d11.572390144008828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3109519e706d9cdf%3A0xb0bf13884e6cd05f!2sANT%20Technology%20Training%20Center!5e1!3m2!1sen!2skh!4v1794291575453!5m2!1sen!2skh"
@@ -928,8 +951,107 @@
     </script>
     <script src="assets/JS/contact.js"></script>
 
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 80,
+            easing: 'ease-out-cubic'
+        });
+    </script>
 
+    <!-- Custom Category Select -->
+    <script>
+        (function () {
+            const wrapper = document.getElementById('categorySelectWrapper');
+            if (!wrapper) return;
 
+            const nativeSelect = document.getElementById('category');
+            const trigger = document.getElementById('categoryTrigger');
+            const triggerIcon = trigger.querySelector('.cb-select-icon');
+            const triggerText = trigger.querySelector('.cb-select-text');
+            const options = Array.from(wrapper.querySelectorAll('.cb-select-option'));
+            let focusedIndex = -1;
+
+            function setOpen(open) {
+                wrapper.classList.toggle('is-open', open);
+                trigger.setAttribute('aria-expanded', String(open));
+                if (!open) {
+                    focusedIndex = -1;
+                    options.forEach(o => o.classList.remove('is-focused'));
+                }
+            }
+
+            function selectOption(opt) {
+                const value = opt.dataset.value;
+                const icon = opt.dataset.icon;
+                const tone = opt.dataset.tone;
+                const label = opt.querySelector('.cb-opt-label').textContent.trim();
+
+                nativeSelect.value = value;
+                nativeSelect.dispatchEvent(new Event('change', { bubbles: true }));
+
+                trigger.classList.remove('is-placeholder');
+                triggerIcon.className = 'cb-select-icon tone-' + tone;
+                triggerIcon.innerHTML = '<i class="' + icon + '"></i>';
+                triggerText.textContent = label;
+
+                options.forEach(o => {
+                    const selected = o === opt;
+                    o.classList.toggle('is-selected', selected);
+                    o.setAttribute('aria-selected', String(selected));
+                });
+
+                setOpen(false);
+                trigger.focus();
+            }
+
+            trigger.addEventListener('click', () => {
+                setOpen(!wrapper.classList.contains('is-open'));
+            });
+
+            options.forEach(opt => {
+                opt.addEventListener('click', () => selectOption(opt));
+            });
+
+            trigger.addEventListener('keydown', (e) => {
+                const isOpen = wrapper.classList.contains('is-open');
+                if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+                    e.preventDefault();
+                    if (!isOpen) setOpen(true);
+                    focusedIndex = e.key === 'ArrowDown'
+                        ? (focusedIndex + 1) % options.length
+                        : (focusedIndex - 1 + options.length) % options.length;
+                    options.forEach((o, i) => o.classList.toggle('is-focused', i === focusedIndex));
+                } else if (e.key === 'Enter' && isOpen && focusedIndex >= 0) {
+                    e.preventDefault();
+                    selectOption(options[focusedIndex]);
+                } else if (e.key === 'Escape' && isOpen) {
+                    setOpen(false);
+                }
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!wrapper.contains(e.target)) setOpen(false);
+            });
+
+            const form = wrapper.closest('form');
+            if (form) {
+                form.addEventListener('reset', () => {
+                    trigger.classList.add('is-placeholder');
+                    triggerIcon.className = 'cb-select-icon is-empty';
+                    triggerIcon.innerHTML = '<i class="fa-solid fa-layer-group"></i>';
+                    triggerText.textContent = 'ជ្រើសរើសប្រភេទសំណួរ';
+                    options.forEach(o => {
+                        o.classList.remove('is-selected');
+                        o.setAttribute('aria-selected', 'false');
+                    });
+                });
+            }
+        })();
+    </script>
 
 </body>
 

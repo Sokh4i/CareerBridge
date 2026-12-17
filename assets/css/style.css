@@ -50,7 +50,7 @@ body {
 .hero-section {
     background: linear-gradient(135deg, #f0f6ff, #e6f0ff);
     padding: 90px 0 80px;
-    overflow: hidden
+    overflow-x: clip
 }
 
 .hero-badge {
@@ -295,3 +295,245 @@ body {
     color: var(--cb-primary-dark);
     text-decoration: underline;
 }
+
+/* Custom CareerBridge Select Dropdown */
+.search-box {
+    position: relative;
+    z-index: 20;
+}
+
+.cb-select {
+    position: relative;
+    width: 100%;
+}
+
+.cb-select select.cb-native-select {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+    pointer-events: none;
+}
+
+.cb-select-trigger {
+    width: 100%;
+    padding: 10px 14px;
+    border-radius: 10px;
+    border: 1px solid #dee2e6;
+    background: #ffffff;
+    font-family: inherit;
+    font-size: 0.95rem;
+    color: var(--cb-dark);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    cursor: pointer;
+    text-align: left;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.cb-select-trigger:hover {
+    border-color: #b8d3ff;
+}
+
+.cb-select-trigger:focus-visible,
+.cb-select.is-open .cb-select-trigger {
+    outline: none;
+    border-color: var(--cb-main);
+    box-shadow: 0 0 0 3px rgba(13, 82, 145, 0.12);
+}
+
+.cb-select.cb-select-inline {
+    flex: 1;
+    min-width: 0;
+}
+
+.cb-select.cb-select-inline .cb-select-trigger {
+    border: none;
+    border-radius: 10px;
+    background: transparent;
+    padding: 12px 10px 12px 8px;
+    box-shadow: none;
+}
+
+.cb-select.cb-select-inline .cb-select-trigger:hover {
+    background: rgba(13, 82, 145, 0.04);
+}
+
+.cb-select.cb-select-inline.is-open .cb-select-trigger,
+.cb-select.cb-select-inline .cb-select-trigger:focus-visible {
+    background: rgba(13, 82, 145, 0.06);
+    box-shadow: none;
+}
+
+.cb-select-value {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    min-width: 0;
+}
+
+.cb-select-text {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    font-weight: 500;
+    color: var(--cb-dark);
+}
+
+.cb-select-trigger.is-placeholder .cb-select-text {
+    color: #495057;
+    font-weight: 500;
+}
+
+.cb-select-icon,
+.cb-opt-badge {
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    flex-shrink: 0;
+}
+
+.cb-select-icon.is-empty {
+    background: #f1f5f9;
+    color: #64748b;
+}
+
+.cb-select-icon.tone-blue, .cb-opt-badge.tone-blue { background: #eaf2ff; color: #0d6efd; }
+.cb-select-icon.tone-green, .cb-opt-badge.tone-green { background: #e9f7ef; color: #198754; }
+.cb-select-icon.tone-orange, .cb-opt-badge.tone-orange { background: #fff3e8; color: #fd7e14; }
+.cb-select-icon.tone-purple, .cb-opt-badge.tone-purple { background: #f2ebff; color: #7952b3; }
+.cb-select-icon.tone-teal, .cb-opt-badge.tone-teal { background: #e6f7f9; color: #0891b2; }
+.cb-select-icon.tone-red, .cb-opt-badge.tone-red { background: #fde8e8; color: #dc3545; }
+.cb-select-icon.tone-slate, .cb-opt-badge.tone-slate { background: #f1f5f9; color: #475569; }
+
+.cb-select-arrow {
+    font-size: 11px;
+    color: #64748b;
+    transition: transform 0.25s ease, color 0.2s ease;
+    flex-shrink: 0;
+}
+
+.cb-select.is-open .cb-select-arrow {
+    transform: rotate(180deg);
+    color: var(--cb-main);
+}
+
+.cb-select-menu {
+    position: absolute;
+    top: calc(100% + 10px);
+    left: 0;
+    min-width: 100%;
+    width: max-content;
+    max-width: 280px;
+    z-index: 60;
+    margin: 0;
+    padding: 6px;
+    list-style: none;
+    background: #ffffff;
+    border: 1px solid #e3e9f2;
+    border-radius: 12px;
+    box-shadow: 0 14px 34px rgba(15, 23, 42, 0.12);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(-6px);
+    transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+}
+
+.cb-select.is-open .cb-select-menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.cb-select-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 9px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    color: var(--cb-dark);
+    cursor: pointer;
+    transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.cb-select-option:hover,
+.cb-select-option.is-focused {
+    background: #f0f5ff;
+    color: var(--cb-main);
+}
+
+.cb-select-option.is-selected {
+    background: #e8f1ff;
+    color: var(--cb-main);
+    font-weight: 600;
+}
+
+.cb-opt-label {
+    flex: 1;
+    white-space: nowrap;
+}
+
+.cb-opt-check {
+    font-size: 12px;
+    color: var(--cb-main);
+    opacity: 0;
+    transition: opacity 0.15s ease;
+}
+
+.cb-select-option.is-selected .cb-opt-check {
+    opacity: 1;
+}
+
+html[data-theme="dark"] .cb-select-trigger {
+    background: #111b29;
+    border-color: #2a3649;
+    color: #e6edf5;
+}
+
+html[data-theme="dark"] .cb-select.cb-select-inline .cb-select-trigger {
+    background: transparent;
+}
+
+html[data-theme="dark"] .cb-select-text,
+html[data-theme="dark"] .cb-select-trigger.is-placeholder .cb-select-text {
+    color: #e6edf5;
+}
+
+html[data-theme="dark"] .cb-select-menu {
+    background: #172131;
+    border-color: #2a3649;
+    box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+}
+
+html[data-theme="dark"] .cb-select-option {
+    color: #e6edf5;
+}
+
+html[data-theme="dark"] .cb-select-option:hover,
+html[data-theme="dark"] .cb-select-option.is-focused {
+    background: #1f2d42;
+    color: #5aa9f0;
+}
+
+html[data-theme="dark"] .cb-select-option.is-selected {
+    background: rgba(90, 169, 240, 0.14);
+    color: #5aa9f0;
+}
+
+html[data-theme="dark"] .cb-opt-check {
+    color: #5aa9f0;
+}
+
+
