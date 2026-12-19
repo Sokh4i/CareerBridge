@@ -2551,3 +2551,466 @@ a {
     .cb-opp-card .btn-row { flex-direction: column; }
     .cb-opp-card .btn-row > * { flex: 0 0 auto; width: 100%; }
 }
+/* =========================================================
+   CareerBridge - animations.css
+   Put in: assets/css/animations.css
+   Load AFTER phallyka.css and navbar-footer.css
+   ========================================================= */
+
+/* ---------- Keyframes ---------- */
+@keyframes cb-fade-up {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@keyframes cb-fade-down {
+    from {
+        opacity: 0;
+        transform: translateY(-100%);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@keyframes cb-pop {
+    from {
+        opacity: 0;
+        transform: scale(.94) translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@keyframes cb-float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-14px);
+    }
+}
+
+@keyframes cb-pulse {
+    0% {
+        box-shadow: 0 0 0 0 rgba(220, 53, 69, .55);
+    }
+
+    70% {
+        box-shadow: 0 0 0 10px rgba(220, 53, 69, 0);
+    }
+
+    100% {
+        box-shadow: 0 0 0 0 rgba(220, 53, 69, 0);
+    }
+}
+
+@keyframes cb-ring {
+
+    0%,
+    100% {
+        transform: rotate(0);
+    }
+
+    20% {
+        transform: rotate(14deg);
+    }
+
+    40% {
+        transform: rotate(-12deg);
+    }
+
+    60% {
+        transform: rotate(8deg);
+    }
+
+    80% {
+        transform: rotate(-6deg);
+    }
+}
+
+@keyframes cb-shine {
+    from {
+        transform: translateX(-120%) skewX(-20deg);
+    }
+
+    to {
+        transform: translateX(220%) skewX(-20deg);
+    }
+}
+
+@keyframes cb-slide-in-left {
+    from {
+        opacity: 0;
+        transform: translateX(-16px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* ---------- Page load: top bar + hero ---------- */
+.top-bar {
+    animation: cb-fade-down .6s ease-out both;
+}
+
+.sch-hero .sch-badge {
+    animation: cb-fade-up .7s ease-out .10s both;
+}
+
+.sch-hero .sch-hero-title {
+    animation: cb-fade-up .7s ease-out .25s both;
+}
+
+.sch-hero .sch-hero-lead {
+    animation: cb-fade-up .7s ease-out .40s both;
+}
+
+.sch-hero .btn-solid {
+    animation: cb-fade-up .7s ease-out .55s both;
+}
+
+.sch-hero .btn-solid+.btn-solid {
+    animation-delay: .70s;
+}
+
+.sch-hero .blur {
+    animation: cb-float 7s ease-in-out infinite;
+}
+
+/* ---------- Scroll reveal (classes are added by animations.js) ---------- */
+/* Hidden until it enters the screen. Replays on every enter (up or down). */
+@keyframes cb-in-up {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@keyframes cb-in-down {
+    from {
+        opacity: 0;
+        transform: translateY(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@keyframes cb-in-left {
+    from {
+        opacity: 0;
+        transform: translateX(-40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+@keyframes cb-in-zoom {
+    from {
+        opacity: 0;
+        transform: scale(.88);
+    }
+
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+.cb-reveal {
+    opacity: 0;
+}
+
+.cb-reveal.is-visible {
+    opacity: 1;
+    /* "backwards" = animate from the hidden state, then hand control back
+       to normal CSS so hover effects still work afterwards */
+    animation: cb-in-up .75s cubic-bezier(.2, .7, .2, 1) var(--d, 0ms) backwards;
+}
+
+.cb-reveal.is-visible.cb-dir-up {
+    animation-name: cb-in-down;
+}
+
+/* scrolling up   -> comes from above */
+.cb-reveal.is-visible.cb-from-left {
+    animation-name: cb-in-left;
+}
+
+.cb-reveal.is-visible.cb-zoom {
+    animation-name: cb-in-zoom;
+}
+
+/* ---------- Hover effects ---------- */
+.cb-path-card,
+.cb-opp-card,
+.cb-why-card {
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.cb-path-card:hover,
+.cb-opp-card:hover,
+.cb-why-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(16, 43, 80, .15);
+}
+
+/* path card: image zoom + arrow slide */
+.cb-path-img {
+    overflow: hidden;
+}
+
+.cb-path-img img {
+    transition: transform .6s ease;
+}
+
+.cb-path-card:hover .cb-path-img img {
+    transform: scale(1.08);
+}
+
+.cb-path-link i {
+    transition: transform .3s ease;
+}
+
+.cb-path-card:hover .cb-path-link i {
+    transform: translateX(6px);
+}
+
+/* why card: icon bounce */
+.cb-why-icon {
+    transition: transform .4s cubic-bezier(.3, 1.6, .5, 1);
+}
+
+.cb-why-card:hover .cb-why-icon {
+    transform: scale(1.15) rotate(-6deg);
+}
+
+/* flags / logos in opportunity cards */
+.cb-opp-card .japan,
+.cb-opp-card .Kh,
+.cb-opp-card .Us {
+    transition: transform .35s ease;
+}
+
+.cb-opp-card:hover .japan,
+.cb-opp-card:hover .Kh,
+.cb-opp-card:hover .Us {
+    transform: scale(1.1) rotate(-4deg);
+}
+
+/* buttons */
+.btn-solid,
+.btn-line,
+.btn-outline,
+.btn-secondary {
+    transition: transform .25s ease, box-shadow .25s ease,
+        background-color .25s ease, color .25s ease;
+}
+
+.btn-solid:hover,
+.btn-line:hover,
+.btn-outline:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, .15);
+}
+
+.btn-solid:active,
+.btn-line:active,
+.btn-outline:active {
+    transform: translateY(0);
+}
+
+/* shine sweep on solid buttons */
+.btn-solid {
+    position: relative;
+    overflow: hidden;
+}
+
+.btn-solid::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 40%;
+    height: 100%;
+    background: rgba(255, 255, 255, .35);
+    transform: translateX(-120%) skewX(-20deg);
+    pointer-events: none;
+}
+
+.btn-solid:hover::after {
+    animation: cb-shine .8s ease;
+}
+
+/* arrows inside buttons/links */
+.btn-line i,
+.btn-outline i {
+    transition: transform .25s ease;
+}
+
+.btn-line:hover i,
+.btn-outline:hover i {
+    transform: translateX(5px);
+}
+
+
+/* ---------- Dialogs ---------- */
+dialog[open].dialog {
+    animation: cb-pop .35s ease-out both;
+}
+
+dialog.dialog::backdrop {
+    animation: cb-fade-up .3s ease-out both;
+    transform: none;
+}
+
+/* scholarship cards inside "view all" dialog: staggered */
+#viewall[open] .scholarship-item {
+    animation: cb-fade-up .5s ease-out both;
+}
+
+#viewall[open] .scholarship-item:nth-child(1) {
+    animation-delay: .05s;
+}
+
+#viewall[open] .scholarship-item:nth-child(2) {
+    animation-delay: .10s;
+}
+
+#viewall[open] .scholarship-item:nth-child(3) {
+    animation-delay: .15s;
+}
+
+#viewall[open] .scholarship-item:nth-child(4) {
+    animation-delay: .20s;
+}
+
+#viewall[open] .scholarship-item:nth-child(5) {
+    animation-delay: .25s;
+}
+
+#viewall[open] .scholarship-item:nth-child(6) {
+    animation-delay: .30s;
+}
+
+#viewall[open] .scholarship-item:nth-child(7) {
+    animation-delay: .35s;
+}
+
+#viewall[open] .scholarship-item:nth-child(8) {
+    animation-delay: .40s;
+}
+
+#viewall[open] .scholarship-item:nth-child(n+9) {
+    animation-delay: .45s;
+}
+
+.scholarship-item .card {
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.scholarship-item .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, .12) !important;
+}
+
+/* requirement tabs */
+.tab-btn {
+    transition: color .25s ease, border-color .25s ease, background-color .25s ease;
+}
+
+.tab-btn:hover {
+    background-color: rgba(59, 130, 246, .08) !important;
+}
+
+.tab-pane-cb:not(.is-hidden) {
+    animation: cb-fade-up .4s ease-out both;
+}
+
+/* checklist rows */
+#checklistContainer label {
+    transition: background-color .25s ease, border-color .25s ease, transform .25s ease;
+    cursor: pointer;
+}
+
+#checklistContainer label:hover {
+    background-color: #f0f7ff;
+    transform: translateX(4px);
+}
+
+#checklistContainer label:has(input:checked) {
+    background-color: #ecfdf5;
+    border-color: #10b981 !important;
+}
+
+/* timeline items slide in one by one */
+#tabContentTimeline:not(.is-hidden) .tl-item {
+    animation: cb-slide-in-left .5s ease-out both;
+}
+
+#tabContentTimeline:not(.is-hidden) .tl-item:nth-child(2) {
+    animation-delay: .15s;
+}
+
+#tabContentTimeline:not(.is-hidden) .tl-item:nth-child(3) {
+    animation-delay: .30s;
+}
+/* Align the dropdown chevron with Khmer text */
+.navbar .nav-link {
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+     font-weight: 500;
+    color: #495057;
+    padding: 0.5rem 1rem;
+}
+
+
+
+
+
+
+/* ---------- Respect "reduce motion" setting ---------- */
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+    }
+
+    .cb-reveal {
+        opacity: 1;
+        transform: none;
+    }
+}

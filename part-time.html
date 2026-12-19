@@ -1,31 +1,32 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Part-time Jobs | CareerBridge</title>
-    <!-- Google Fonts (Kantumruy Pro & Inter) -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap"
-        rel="stylesheet">
-    <link rel="stylesheet" href="assets/css/jobs.css">
-    
-    <!-- Bootstrap 6 CSS (replace the files in assets/vendor/Bootstrap with the v6 dist) -->
-    <link rel="stylesheet" href="assets/vendor/Bootstrap/css/bootstrap.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Part-time Jobs | CareerBridge</title>
+  <meta name="description" content="Browse part-time jobs in Cambodia by location and category, and apply in a few steps.">
 
-    <!-- FontAwesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
-    <!-- css  -->
-    <link rel="stylesheet" href="assets/css/navbar-footer.css">
-    <!-- part-time page css -->
-    <link rel="stylesheet" href="assets/css/part-time.css">
+  <!-- Google Fonts (Kantumruy Pro & Inter) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Kantumruy+Pro:ital,wght@0,100..700;1,100..700&display=swap"
+    rel="stylesheet">
 
+  <!-- Bootstrap 6 CSS -->
+  <link rel="stylesheet" href="assets/vendor/Bootstrap/css/bootstrap.min.css">
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <!-- site header/footer, then this page (loaded last so it can override) -->
+  <link rel="stylesheet" href="assets/css/navbar-footer.css">
+  <link rel="stylesheet" href="assets/css/jobs.css">
+  <link rel="stylesheet" href="assets/css/hover.css">
 </head>
-<body>
-    
-     <!-- Top Announcement Bar -->
+
+<body class="jobs-page">
+
+    <!-- Top Announcement Bar -->
     <div class="top-bar py-3">
         <div class="container d-flex justify-content-between align-items-center">
             <div>
@@ -42,96 +43,102 @@
     <nav class="navbar lg:navbar-expand sticky-top border-bottom">
         <div class="container">
             <!-- Brand Logo -->
-            <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <a class="navbar-brand d-flex align-items-center" href="Home-Page.html">
                 <img class="logo" src="assets/img/Logo head.png" alt="CareerBridge">
             </a>
 
             <!-- Mobile Toggle (now opens a Drawer instead of Collapse) -->
-            <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer"
-                data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false"
+            <button class="btn-icon navbar-toggler border border-1" type="button" data-bs-toggle="drawer"
+                data-bs-target="#navbarMain" data-bs-theme="light" aria-controls="navbarMain" aria-expanded="false"
                 aria-label="Toggle navigation">
                 <span class="navbar-toggler-icon" aria-hidden="true"></span>
             </button>
 
             <!-- Nav Links (Drawer on mobile, inline from lg up) -->
-            <dialog class="drawer drawer-end" tabindex="-1" id="navbarMain" aria-labelledby="navbarMainLabel">
+            <dialog class="drawer drawer-end" tabindex="-1" id="navbarMain" aria-labelledby="navbarMainLabel"
+                data-bs-theme="light">
                 <div class="drawer-header">
                     <h5 class="drawer-title" id="navbarMainLabel">CareerBridge</h5>
                     <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
                 </div>
 
                 <div class="drawer-body">
-                    <ul class="navbar-nav m-auto lg:mb-0 mb-3 lg:align-items-center">
+                    <ul class="navbar-nav m-auto lg:mb-0 mb-3 lg:align-items-center ">
 
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="index.html">ទំព័រដើម</a>
+                            <a class="nav-link hvr-underline-from-center" aria-current="page" href="Home-Page.html">ទំព័រដើម</a>
                         </li>
 
                         <!-- Jobs Menu -->
                         <li class="nav-item">
-                            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+                            <button class="nav-link active" type="button" data-bs-toggle="menu" aria-expanded="false">
                                 ការងារ (Jobs) <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
-                                <a class="menu-item" href="jobs.html"><i
-                                class="fa-solid fa-user-graduate me-3 fg-info hat"></i>ការងារហាត់ការ
-                                (Internship)</a>
-                                <a class="menu-item" href="parttime.html"><i
-                                class="fa-solid fa-clock me-3 fg-warning"></i>ការងារភាគម៉ោង (Part-time)</a>
-                                <a class="menu-item" href="#featured-section"><i
-                                class="fa-solid fa-briefcase me-3 fg-success"></i>ការងារពេញម៉ោង
-                                (Full-time)</a>
+                                <a class="menu-item" href="Internship.html"><i
+                                        class="fa-solid fa-user-graduate me-3 fg-info hat"></i>ការងារហាត់ការ
+                                    (Internship)</a>
+                                <a class="menu-item" href="part-time.html"><i
+                                        class="fa-solid fa-clock me-3 fg-warning"></i>ការងារភាគម៉ោង (Part-time)</a>
+                                <a class="menu-item" href="full-time.html"><i
+                                        class="fa-solid fa-briefcase me-3 fg-success"></i>ការងារពេញម៉ោង
+                                    (Full-time)</a>
 
                             </div>
                         </li>
 
                         <!-- Scholarships Menu -->
                         <li class="nav-item">
-                            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu" aria-expanded="false">
                                 អាហារូបករណ៍ <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
-                                <a class="menu-item" href="#featured-section"><i
-                                class="fa-solid fa-flag me-3 fg-danger"></i>អាហារូបករណ៍ក្នុងប្រទេស (Local)</a>
-                                <a class="menu-item" href="#featured-section"><i
-                                class="fa-solid fa-globe me-3 fg-primary"></i>អាហារូបករណ៍ក្រៅប្រទេស
-                                (International)</a>
+                                <a class="menu-item" href="schorlarship.html">
+                                    <i class="fa-solid fa-graduation-cap me-3 fg-warning"></i>អាហារូបករណ៍ទូទៅ (All Scholarships)</a>
+                                <a class="menu-item" href="local.html"><i
+                                        class="fa-solid fa-flag me-3 fg-danger"></i>អាហារូបករណ៍ក្នុងប្រទេស
+                                    (Local)</a>
+                                <a class="menu-item" href="international.html"><i
+                                        class="fa-solid fa-globe me-3 fg-primary"></i>អាហារូបករណ៍ក្រៅប្រទេស
+                                    (International)</a>
 
                             </div>
                         </li>
 
                         <!-- Career Resources Menu -->
                         <li class="nav-item">
-                            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu" aria-expanded="false">
                                 ឯកសារផ្សេងៗ <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
-                                <a class="menu-item" href="#resources-section"><i
-                                class="fa-solid fa-file-lines me-3 fg-primary"></i>គន្លឹះសរសេរ CV & Cover
-                                Letter</a>
-                                <a class="menu-item" href="#resources-section"><i
-                                class="fa-solid fa-download me-3 fg-success"></i>ទាញយក CV Templates
-                                ឥតគិតថ្លៃ</a>
-                                <a class="menu-item" href="#resources-section"><i
-                                class="fa-solid fa-comments me-3 fg-warning"></i>គន្លឹះសម្ភាសន៍ការងារ</a>
+                                <a class="menu-item" href="Cv-Cover-letter.html"><i
+                                        class="fa-solid fa-file-lines me-3 fg-primary"></i>គន្លឹះសរសេរ CV & ពាក្យការងារ</a>
+                                <a class="menu-item" href="Cv-Cover-letter.html"><i
+                                        class="fa-solid fa-download me-3 fg-success"></i>ទាញយក CV Templates
+                                    ឥតគិតថ្លៃ</a>
+                                <a class="menu-item" href="Interview-Tips.html"><i
+                                        class="fa-solid fa-comments me-3 fg-warning"></i>គន្លឹះសម្ភាសន៍ការងារ</a>
 
                             </div>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link" href="#contact-section">ទំនាក់ទំនង</a>
+                            <a class="nav-link hvr-underline-from-center" href="contact.html">ទំនាក់ទំនង</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link hvr-underline-from-center" href="about.html">អំពីយើង</a>
                         </li>
                     </ul>
 
                     <div class="nav-actions d-flex align-items-center gap-3">
                         <!-- Notification Bell Menu -->
-                        <div class="position-relative">
+                        <div class="position-relative d-flex align-items-center gap-3">
                             <button type="button"
-                                class="btn-text theme-secondary btn-icon nav-noti-btn position-relative d-flex align-items-center justify-content-center"
+                                class="btn-text theme-secondary btn-icon nav-noti-btn position-relative"
                                 id="notificationDropdown" data-bs-toggle="menu" data-bs-placement="bottom-end"
-                                aria-expanded="false" title="ការជូនដំណឹង" aria-label="ការជូនដំណឹង">
+                                title="ការជូនដំណឹង" aria-label="ការជូនដំណឹង">
                                 <i class="fa-regular fa-bell fs-lg"></i>
-                                <!-- Unread Badge Count -->
                                 <span
                                     class="position-absolute top-0 start-100 translate-middle badge theme-danger rounded-pill shadow-sm"
                                     id="notiBadge">
@@ -140,18 +147,15 @@
                                 </span>
                             </button>
 
-                            <!-- Notification Menu -->
-                            <div class="menu noti-menu shadow-lg">
-                                <!-- Header -->
-                                <div class="noti-header d-flex justify-content-between align-items-center bg-1 p-5 border-bottom">
+                            <div class="menu noti-menu shadow-lg" aria-labelledby="notificationDropdown">
+                                <div
+                                    class="noti-header d-flex justify-content-between align-items-center bg-1 p-5 border-bottom">
                                     <h6 class="m-0 fw-bold fg-1 fs-md">
                                         <i class="fa-solid fa-bell fg-primary me-3"></i>ការជូនដំណឹង (Notifications)
                                     </h6>
                                 </div>
 
-                                <!-- Notification Items Container -->
                                 <div class="noti-list">
-
                                     <!-- Alert 1: Application Sent -->
                                     <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5"
                                         href="#">
@@ -189,8 +193,7 @@
                                             </p>
                                         </div>
                                     </a>
-
-                                    <!-- Alert 3: Deadline Alert -->
+                                     <!-- Alert 3: Deadline Alert -->
                                     <a class="menu-item p-5 unread d-flex align-items-start gap-5" href="#">
                                         <div
                                             class="noti-icon bg-subtle-warning fg-emphasis-warning rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
@@ -207,1354 +210,1676 @@
                                             </p>
                                         </div>
                                     </a>
-
                                 </div>
 
-                                <!-- Footer Link -->
                                 <div class="noti-footer text-center p-3 bg-1 border-top">
-                                    <a href="applications.html" class="fg-primary fw-semibold text-decoration-none small">
+                                    <a href="Profile.html"
+                                        class="fg-primary fw-semibold text-decoration-none small">
                                         មើលប្រវត្តិដាក់ពាក្យទាំងអស់ <i class="fa-solid fa-arrow-right ms-1"></i>
                                     </a>
                                 </div>
                             </div>
+
+                            <!-- Userrrr -->
+                            <button type="button" class="btn-text theme-secondary btn-icon nav-user-btn"
+                                id="userDropdown" data-bs-toggle="menu" data-bs-placement="bottom-end" title="គណនី"
+                                aria-label="គណនី">
+                                <span class="avatar avatar-lg">
+                                    <img class="avatar-img" src="assets/img/Sokhai/profile/_MG_2053%20copy5.jpg"
+                                        alt="Profile">
+                                </span>
+                            </button>
+                            <!-- User list Menu  -->
+                            <div class="menu user-menu shadow-lg" aria-labelledby="userDropdown">
+                                <a class="menu-item" href="Profile.html"><i
+                                        class="fa-regular fa-user me-3 fg-primary"></i>ព័ត៌មានផ្ទាល់ខ្លួន</a>
+                                <a class="menu-item" href="settings.html"><i
+                                        class="fa-solid fa-gear me-3 fg-secondary"></i>ការកំណត់</a>
+                                <a class="menu-item" href="Home-Page-dark.html" data-theme-toggle><i class="fa-solid fa-moon me-3 fg-secondary"></i><span>ងងឹត (Dark mode)</span></a>
+                                <hr class="menu-divider">
+                                <a class="menu-item" href="#" data-bs-toggle="dialog" data-bs-target="#logoutDialog">
+                                <i  class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
+                            </div>
                         </div>
 
-                        <!-- Auth Action Buttons -->
-                        <div class="d-flex align-items-center gap-3">
-                            <button type="button" class="btn-outline theme-primary rounded-pill px-5"
-                                data-bs-toggle="dialog" data-bs-target="#loginModal">ចូលប្រើ</button>
-                            <button type="button" class="btn-solid theme-primary rounded-pill px-5 shadow-sm"
-                                data-bs-toggle="dialog" data-bs-target="#registerModal">ចុះឈ្មោះ</button>
-                        </div>
                     </div>
                 </div>
             </dialog>
         </div>
     </nav>
 
- <!-- HERO -->
-  <header class="hero">
-    <div class="container">
 
-      <div class="row g-4 align-items-center py-6 banner-size">
-        <div class="lg:col-7">
-          <p class="eyebrow mb-2 mt-6">Your career starts here</p>
-          <h1 class="hero-title mb-3">Find a part-time job that fits you.</h1>
-          <p class="hero-lead mb-4">Earn money, gain experience, and keep studying at the same time.</p>
 
-          <!-- Location picker: filters the cards below (pure CSS) -->
-          <div class="search-box shadow">
-            <div class="row g-2">
-              <div class="md:col-8">
-                <select id="location" class="form-control form-control-lg border-0" aria-label="Location">
-                  <option value="all">Any location</option>
-                  <option value="pp">Phnom Penh</option>
-                  <option value="sr">Siem Reap</option>
-                  <option value="bb">Battambang</option>
-                  <option value="remote">Remote</option>
-                </select>
-              </div>
-              <div class="md:col-4 d-grid">
-                <a href="#jobs" class="btn btn-lg btn-navy">Search part-time jobs</a>
-              </div>
-            </div>
-          </div>
-        </div>
+  <!-- ============ HERO ============ -->
+  <header class="tp-hero">
+    <div class="blur"></div>
+    <div class="container d-flex flex-column align-items-center text-center">
+      <nav aria-label="breadcrumb" class="tp-breadcrumb small">
+        <a href="Home-Page.html">ទំព័រដើម</a>
+        <span aria-hidden="true">/</span>
+        <span>ការងារ</span>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">ការងារភាគម៉ោង</span>
+      </nav>
+      <h1 class="tp-title">ស្វែងរកការងារភាគម៉ោងដែលសមនឹងអ្នក</h1>
+      <p class="tp-lead">
+        រកប្រាក់ចំណូល ទទួលបានបទពិសោធន៍ និងបន្តការសិក្សាព្រមគ្នា
+      </p>
 
-        <div class="lg:col-5">
-          <div class="hero-panel text-center">
-            <h2 class="panel-title mt-3 mb-1">Work smart. Study well.</h2>
-            <p class="hero-lead small mb-0">Flexible hours made for students and fresh graduates.</p>
-          </div>
-        </div>
+      <!-- Search display only -->
+      <div class="tp-search">
+        <label class="visually-hidden" for="location">ទីតាំង</label>
+        <select id="location" class="form-control" disabled>
+          <option value="all">ទីតាំងណាមួយ</option>
+          <option value="pp">ភ្នំពេញ</option>
+          <option value="sr">សៀមរាប</option>
+          <option value="bb">បាត់ដំបង</option>
+          <option value="remote">ពីចម្ងាយ</option>
+        </select>
+        <span class="btn-solid theme-primary rounded-pill px-6" aria-disabled="true">
+          <i class="fa-solid fa-magnifying-glass me-3"></i>ស្វែងរកការងារភាគម៉ោង
+        </span>
       </div>
     </div>
   </header>
 
-  <!-- JOB LISTINGS -->
-  <main class="container py-6 mb-4" id="jobs">
-    <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
-      <div>
-        <p class="eyebrow eyebrow-dark mb-1">Explore opportunities</p>
-        <h2 class="section-title mb-1">Part-time opportunities</h2>
-        <p class="muted mb-0">Flexible jobs you can do around your classes.</p>
+  <!-- ============ PART-TIME LISTINGS ============ -->
+  <main id="jobs" class="jobs-main">
+    <div class="container">
+
+      <div class="list-head">
+        <div>
+          <p class="eyebrow eyebrow-dark mb-1">ស្វែងយល់ដឹងអំពីឱកាស</p>
+          <h2 class="section-title mb-1">ឱកាសការងារភាគម៉ោង</h2>
+          <p class="muted mb-0">ការងារបត់បែនម៉ោងដែលអ្នកអាចធ្វើបានក្រៅម៉ោងសិក្សា។</p>
+        </div>
+
+        <!-- Category filter: Bootstrap 6 btn-check (radio inside a label), no JavaScript -->
+        <div class="filters" role="group" aria-label="Filter by category">
+          <label class="btn btn-sm btn-outline btn-check filter"><input type="radio" name="cat" id="cat-all" checked>
+            All</label>
+          <label class="btn btn-sm btn-outline btn-check filter"><input type="radio" name="cat" id="cat-food"> Food &amp;
+            Service</label>
+          <label class="btn btn-sm btn-outline btn-check filter"><input type="radio" name="cat" id="cat-retail"> Retail
+            &amp; Sales</label>
+          <label class="btn btn-sm btn-outline btn-check filter"><input type="radio" name="cat" id="cat-education">
+            Education</label>
+          <label class="btn btn-sm btn-outline btn-check filter"><input type="radio" name="cat" id="cat-online"> Online
+            &amp; Admin</label>
+        </div>
       </div>
 
-      <!-- Category filter: Bootstrap 6 btn-check (radio inside a label), no JavaScript -->
-      <div class="d-flex flex-wrap gap-2" role="group" aria-label="Filter by category">
-        <label class="btn btn-sm btn-outline btn-check filter"><input type="radio" name="cat" id="cat-all" checked> All</label>
-        <label class="btn btn-sm btn-outline btn-check filter"><input type="radio" name="cat" id="cat-food"> Food &amp; Service</label>
-        <label class="btn btn-sm btn-outline btn-check filter"><input type="radio" name="cat" id="cat-retail"> Retail &amp; Sales</label>
-        <label class="btn btn-sm btn-outline btn-check filter"><input type="radio" name="cat" id="cat-education"> Education</label>
-        <label class="btn btn-sm btn-outline btn-check filter"><input type="radio" name="cat" id="cat-online"> Online &amp; Admin</label>
-      </div>
-    </div>
+      <div class="row g-4">
 
-    <div class="row g-4">
+        <!-- Part-time Job 1: Barista -->
+        <div class="md:col-6 lg:col-4 job" data-cat="food" data-loc="pp">
+          <article class="card job-card tone-food h-100" style="--job-img: url('https://images.pexels.com/photos/5192027/pexels-photo-5192027.jpeg?auto=compress&cs=tinysrgb&w=900');">
 
-      <!-- Part-time Job 1 -->
-      <div class="md:col-6 lg:col-4 job" data-cat="food" data-loc="pp">
-        <article class="card job-card pt-card tone-food h-100">
-
-          <!-- Job picture -->
-          <div class="pt-photo">
-            <i class="fa-solid fa-mug-hot pt-icon" aria-hidden="true"></i>
-            <img src="assets/img/barista.jpg" alt="">
-            <div class="pt-photo-top">
-              <span class="date-pill">Apply by 28 Nov 2026</span>
-              <label class="bookmark" aria-label="Save this job">
-                <input type="checkbox">
-                <i class="fa-regular fa-bookmark off"></i>
-                <i class="fa-solid fa-bookmark on"></i>
-              </label>
+            <div class="job-media">
+              <i class="job-media-icon fa-solid fa-mug-hot" aria-hidden="true"></i>
+              <span class="job-pill">Food &amp; Service</span>
+              <div class="company-logo" aria-hidden="true"></div>
             </div>
-          </div>
 
-          <!-- Job info -->
-          <div class="pt-body">
-            <div class="d-flex justify-content-between align-items-center gap-3 mb-3">
-              <div>
-                <div class="company">Brew &amp; Bean Café</div>
-                <h3 class="job-title">Barista</h3>
+            <div class="job-body">
+              <div class="job-head">
+                <div class="job-heading">
+                  <div class="company">Brew &amp; Bean Café</div>
+                  <h3 class="job-title">Barista</h3>
+                </div>
+                <label class="save">
+                  <input type="checkbox" aria-label="Save Barista">
+                  <i class="fa-regular fa-heart off" aria-hidden="true"></i>
+                  <i class="fa-solid fa-heart on" aria-hidden="true"></i>
+                </label>
               </div>
-              <div class="company-logo logo-blue">BB</div>
+
+              <p class="job-price"><strong class="pay">$1.25–2</strong> <span class="per">/ hour</span></p>
+
+              <ul class="job-meta">
+                <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>២៨ វិច្ឆិកា ២០២៦</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>20 hrs/week</span></li>
+                <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>ភ្នំពេញ</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Evenings</span></li>
+              </ul>
             </div>
-            <div class="tags">
-              <span class="tag">Part-time</span>
-              <span class="tag">Evenings</span>
-              <span class="tag">On-site</span>
-              <span class="tag">20 hrs/week</span>
+
+            <div class="job-footer">
+              <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-1"
+                data-bs-backdrop="static"
+                aria-haspopup="dialog" aria-controls="applyModal-1">Apply <i class="fa-solid fa-arrow-right"
+                  aria-hidden="true"></i></button>
             </div>
-          </div>
 
-          <!-- Pay, location and Apply button -->
-          <div class="job-footer d-flex justify-content-between align-items-center">
-            <div>
-              <strong class="pay">$2–3 / hour</strong>
-              <small class="muted d-block">Phnom Penh</small>
+          </article>
+        </div>
+
+        <!-- Part-time Job 2: Waiter / Waitress -->
+        <div class="md:col-6 lg:col-4 job" data-cat="food" data-loc="sr">
+          <article class="card job-card tone-food h-100" style="--job-img: url('https://images.pexels.com/photos/4921153/pexels-photo-4921153.jpeg?auto=compress&cs=tinysrgb&w=900');">
+
+            <div class="job-media">
+              <i class="job-media-icon fa-solid fa-utensils" aria-hidden="true"></i>
+              <span class="job-pill">Food &amp; Service</span>
+              <div class="company-logo" aria-hidden="true"></div>
             </div>
-            <button type="button" class="btn btn-sm btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-1">Apply</button>
-          </div>
 
-        </article>
-      </div>
-
-      <!-- Part-time Job 2 -->
-      <div class="md:col-6 lg:col-4 job" data-cat="food" data-loc="sr">
-        <article class="card job-card pt-card tone-food h-100">
-
-          <!-- Job picture -->
-          <div class="pt-photo">
-            <i class="fa-solid fa-utensils pt-icon" aria-hidden="true"></i>
-            <img class="img" src="assets/img/Waiter.jpg" alt="">
-            <div class="pt-photo-top">
-              <span class="date-pill">Apply by 5 Dec 2026</span>
-              <label class="bookmark" aria-label="Save this job">
-                <input type="checkbox">
-                <i class="fa-regular fa-bookmark off"></i>
-                <i class="fa-solid fa-bookmark on"></i>
-              </label>
-            </div>
-          </div>
-
-          <!-- Job info -->
-          <div class="pt-body">
-            <div class="d-flex justify-content-between align-items-center gap-3 mb-3">
-              <div>
-                <div class="company">Khmer Kitchen</div>
-                <h3 class="job-title">Waiter / Waitress</h3>
+            <div class="job-body">
+              <div class="job-head">
+                <div class="job-heading">
+                  <div class="company">Khmer Kitchen</div>
+                  <h3 class="job-title">Waiter / Waitress</h3>
+                </div>
+                <label class="save">
+                  <input type="checkbox" aria-label="Save Waiter / Waitress">
+                  <i class="fa-regular fa-heart off" aria-hidden="true"></i>
+                  <i class="fa-solid fa-heart on" aria-hidden="true"></i>
+                </label>
               </div>
-              <div class="company-logo logo-orange">KK</div>
+
+              <p class="job-price"><strong class="pay">$100–150</strong> <span class="per">/ month</span></p>
+
+              <ul class="job-meta">
+                <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>៥ ធ្នូ ២០២៦</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>16 hrs/week</span></li>
+                <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>សៀមរាប</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Weekends</span></li>
+              </ul>
             </div>
-            <div class="tags">
-              <span class="tag">Part-time</span>
-              <span class="tag">Weekends</span>
-              <span class="tag">On-site</span>
-              <span class="tag">16 hrs/week</span>
+
+            <div class="job-footer">
+              <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-2"
+                data-bs-backdrop="static"
+                aria-haspopup="dialog" aria-controls="applyModal-2">Apply <i class="fa-solid fa-arrow-right"
+                  aria-hidden="true"></i></button>
             </div>
-          </div>
 
-          <!-- Pay, location and Apply button -->
-          <div class="job-footer d-flex justify-content-between align-items-center">
-            <div>
-              <strong class="pay">$120–180 / month</strong>
-              <small class="muted d-block">Siem Reap</small>
+          </article>
+        </div>
+
+        <!-- Part-time Job 3: Bakery Assistant -->
+        <div class="md:col-6 lg:col-4 job" data-cat="food" data-loc="bb">
+          <article class="card job-card tone-food h-100" style="--job-img: url('https://images.pexels.com/photos/10752710/pexels-photo-10752710.jpeg?auto=compress&cs=tinysrgb&w=900');">
+
+            <div class="job-media">
+              <i class="job-media-icon fa-solid fa-bread-slice" aria-hidden="true"></i>
+              <span class="job-pill">Food &amp; Service</span>
+              <div class="company-logo" aria-hidden="true"></div>
             </div>
-            <button type="button" class="btn btn-sm btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-2">Apply</button>
-          </div>
 
-        </article>
-      </div>
-
-      <!-- Part-time Job 3 -->
-      <div class="md:col-6 lg:col-4 job" data-cat="food" data-loc="bb">
-        <article class="card job-card pt-card tone-food h-100">
-
-          <!-- Job picture -->
-          <div class="pt-photo">
-            <i class="fa-solid fa-bread-slice pt-icon" aria-hidden="true"></i>
-            <img src="assets/img/backery assistant.jpg" alt="">
-            <div class="pt-photo-top">
-              <span class="date-pill">Apply by 12 Dec 2026</span>
-              <label class="bookmark" aria-label="Save this job">
-                <input type="checkbox">
-                <i class="fa-regular fa-bookmark off"></i>
-                <i class="fa-solid fa-bookmark on"></i>
-              </label>
-            </div>
-          </div>
-
-          <!-- Job info -->
-          <div class="pt-body">
-            <div class="d-flex justify-content-between align-items-center gap-3 mb-3">
-              <div>
-                <div class="company">Sweet Angkor Bakery</div>
-                <h3 class="job-title">Bakery Assistant</h3>
+            <div class="job-body">
+              <div class="job-head">
+                <div class="job-heading">
+                  <div class="company">Sweet Angkor Bakery</div>
+                  <h3 class="job-title">Bakery Assistant</h3>
+                </div>
+                <label class="save">
+                  <input type="checkbox" aria-label="Save Bakery Assistant">
+                  <i class="fa-regular fa-heart off" aria-hidden="true"></i>
+                  <i class="fa-solid fa-heart on" aria-hidden="true"></i>
+                </label>
               </div>
-              <div class="company-logo logo-pink">SA</div>
+
+              <p class="job-price"><strong class="pay">$100–140</strong> <span class="per">/ month</span></p>
+
+              <ul class="job-meta">
+                <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>១២ ធ្នូ ២០២៦</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>18 hrs/week</span></li>
+                <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>បាត់ដំបង</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Mornings</span></li>
+              </ul>
             </div>
-            <div class="tags">
-              <span class="tag">Part-time</span>
-              <span class="tag">Mornings</span>
-              <span class="tag">On-site</span>
-              <span class="tag">18 hrs/week</span>
+
+            <div class="job-footer">
+              <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-3"
+                data-bs-backdrop="static"
+                aria-haspopup="dialog" aria-controls="applyModal-3">Apply <i class="fa-solid fa-arrow-right"
+                  aria-hidden="true"></i></button>
             </div>
-          </div>
 
-          <!-- Pay, location and Apply button -->
-          <div class="job-footer d-flex justify-content-between align-items-center">
-            <div>
-              <strong class="pay">$100–160 / month</strong>
-              <small class="muted d-block">Battambang</small>
+          </article>
+        </div>
+
+        <!-- Part-time Job 4: Sales Assistant -->
+        <div class="md:col-6 lg:col-4 job" data-cat="retail" data-loc="pp">
+          <article class="card job-card tone-retail h-100" style="--job-img: url('https://images.pexels.com/photos/4903412/pexels-photo-4903412.jpeg?auto=compress&cs=tinysrgb&w=900');">
+
+            <div class="job-media">
+              <i class="job-media-icon fa-solid fa-bag-shopping" aria-hidden="true"></i>
+              <span class="job-pill">Retail &amp; Sales</span>
+              <div class="company-logo" aria-hidden="true"></div>
             </div>
-            <button type="button" class="btn btn-sm btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-3">Apply</button>
-          </div>
 
-        </article>
-      </div>
-
-      <!-- Part-time Job 4 -->
-      <div class="md:col-6 lg:col-4 job" data-cat="retail" data-loc="pp">
-        <article class="card job-card pt-card tone-retail h-100">
-
-          <!-- Job picture -->
-          <div class="pt-photo">
-            <i class="fa-solid fa-bag-shopping pt-icon" aria-hidden="true"></i>
-            <img src="assets/img/Sales Assistant.jpg" alt="">
-            <div class="pt-photo-top">
-              <span class="date-pill">Apply by 20 Nov 2026</span>
-              <label class="bookmark" aria-label="Save this job">
-                <input type="checkbox">
-                <i class="fa-regular fa-bookmark off"></i>
-                <i class="fa-solid fa-bookmark on"></i>
-              </label>
-            </div>
-          </div>
-
-          <!-- Job info -->
-          <div class="pt-body">
-            <div class="d-flex justify-content-between align-items-center gap-3 mb-3">
-              <div>
-                <div class="company">Metro Mart</div>
-                <h3 class="job-title">Sales Assistant</h3>
+            <div class="job-body">
+              <div class="job-head">
+                <div class="job-heading">
+                  <div class="company">Metro Mart</div>
+                  <h3 class="job-title">Sales Assistant</h3>
+                </div>
+                <label class="save">
+                  <input type="checkbox" aria-label="Save Sales Assistant">
+                  <i class="fa-regular fa-heart off" aria-hidden="true"></i>
+                  <i class="fa-solid fa-heart on" aria-hidden="true"></i>
+                </label>
               </div>
-              <div class="company-logo logo-green">MM</div>
+
+              <p class="job-price"><strong class="pay">$110–170</strong> <span class="per">/ month</span></p>
+
+              <ul class="job-meta">
+                <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>២០ វិច្ឆិកា ២០២៦</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>20 hrs/week</span></li>
+                <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>ភ្នំពេញ</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Flexible</span></li>
+              </ul>
             </div>
-            <div class="tags">
-              <span class="tag">Part-time</span>
-              <span class="tag">Flexible shifts</span>
-              <span class="tag">On-site</span>
-              <span class="tag">20 hrs/week</span>
+
+            <div class="job-footer">
+              <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-4"
+                data-bs-backdrop="static"
+                aria-haspopup="dialog" aria-controls="applyModal-4">Apply <i class="fa-solid fa-arrow-right"
+                  aria-hidden="true"></i></button>
             </div>
-          </div>
 
-          <!-- Pay, location and Apply button -->
-          <div class="job-footer d-flex justify-content-between align-items-center">
-            <div>
-              <strong class="pay">$150–220 / month</strong>
-              <small class="muted d-block">Phnom Penh</small>
+          </article>
+        </div>
+
+        <!-- Part-time Job 5: Cashier -->
+        <div class="md:col-6 lg:col-4 job" data-cat="retail" data-loc="sr">
+          <article class="card job-card tone-retail h-100" style="--job-img: url('https://images.pexels.com/photos/12935048/pexels-photo-12935048.jpeg?auto=compress&cs=tinysrgb&w=900');">
+
+            <div class="job-media">
+              <i class="job-media-icon fa-solid fa-cash-register" aria-hidden="true"></i>
+              <span class="job-pill">Retail &amp; Sales</span>
+              <div class="company-logo" aria-hidden="true"></div>
             </div>
-            <button type="button" class="btn btn-sm btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-4">Apply</button>
-          </div>
 
-        </article>
-      </div>
-
-      <!-- Part-time Job 5 -->
-      <div class="md:col-6 lg:col-4 job" data-cat="retail" data-loc="sr">
-        <article class="card job-card pt-card tone-retail h-100">
-
-          <!-- Job picture -->
-          <div class="pt-photo">
-            <i class="fa-solid fa-cash-register pt-icon" aria-hidden="true"></i>
-            <img src="assets/img/Cashier.jpg" alt="">
-            <div class="pt-photo-top">
-              <span class="date-pill">Apply by 30 Nov 2026</span>
-              <label class="bookmark" aria-label="Save this job">
-                <input type="checkbox">
-                <i class="fa-regular fa-bookmark off"></i>
-                <i class="fa-solid fa-bookmark on"></i>
-              </label>
-            </div>
-          </div>
-
-          <!-- Job info -->
-          <div class="pt-body">
-            <div class="d-flex justify-content-between align-items-center gap-3 mb-3">
-              <div>
-                <div class="company">Fresh Mart</div>
-                <h3 class="job-title">Cashier</h3>
+            <div class="job-body">
+              <div class="job-head">
+                <div class="job-heading">
+                  <div class="company">Fresh Mart</div>
+                  <h3 class="job-title">Cashier</h3>
+                </div>
+                <label class="save">
+                  <input type="checkbox" aria-label="Save Cashier">
+                  <i class="fa-regular fa-heart off" aria-hidden="true"></i>
+                  <i class="fa-solid fa-heart on" aria-hidden="true"></i>
+                </label>
               </div>
-              <div class="company-logo logo-teal">FM</div>
+
+              <p class="job-price"><strong class="pay">$110–160</strong> <span class="per">/ month</span></p>
+
+              <ul class="job-meta">
+                <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>៣០ វិច្ឆិកា ២០២៦</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>20 hrs/week</span></li>
+                <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>សៀមរាប</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Evenings</span></li>
+              </ul>
             </div>
-            <div class="tags">
-              <span class="tag">Part-time</span>
-              <span class="tag">Evenings</span>
-              <span class="tag">On-site</span>
-              <span class="tag">20 hrs/week</span>
+
+            <div class="job-footer">
+              <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-5"
+                data-bs-backdrop="static"
+                aria-haspopup="dialog" aria-controls="applyModal-5">Apply <i class="fa-solid fa-arrow-right"
+                  aria-hidden="true"></i></button>
             </div>
-          </div>
 
-          <!-- Pay, location and Apply button -->
-          <div class="job-footer d-flex justify-content-between align-items-center">
-            <div>
-              <strong class="pay">$130–200 / month</strong>
-              <small class="muted d-block">Siem Reap</small>
+          </article>
+        </div>
+
+        <!-- Part-time Job 6: Mobile Shop Assistant -->
+        <div class="md:col-6 lg:col-4 job" data-cat="retail" data-loc="pp">
+          <article class="card job-card tone-retail h-100" style="--job-img: url('https://images.pexels.com/photos/28919443/pexels-photo-28919443.jpeg?auto=compress&cs=tinysrgb&w=900');">
+
+            <div class="job-media">
+              <i class="job-media-icon fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
+              <span class="job-pill">Retail &amp; Sales</span>
+              <div class="company-logo" aria-hidden="true"></div>
             </div>
-            <button type="button" class="btn btn-sm btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-5">Apply</button>
-          </div>
 
-        </article>
-      </div>
-
-      <!-- Part-time Job 6 -->
-      <div class="md:col-6 lg:col-4 job" data-cat="retail" data-loc="pp">
-        <article class="card job-card pt-card tone-retail h-100">
-
-          <!-- Job picture -->
-          <div class="pt-photo">
-            <i class="fa-solid fa-mobile-screen-button pt-icon" aria-hidden="true"></i>
-            <img src="assets/img/parttime/phone-shop.jpg" alt="">
-            <div class="pt-photo-top">
-              <span class="date-pill">Apply by 15 Dec 2026</span>
-              <label class="bookmark" aria-label="Save this job">
-                <input type="checkbox">
-                <i class="fa-regular fa-bookmark off"></i>
-                <i class="fa-solid fa-bookmark on"></i>
-              </label>
-            </div>
-          </div>
-
-          <!-- Job info -->
-          <div class="pt-body">
-            <div class="d-flex justify-content-between align-items-center gap-3 mb-3">
-              <div>
-                <div class="company">Techzone</div>
-                <h3 class="job-title">Mobile Shop Assistant</h3>
+            <div class="job-body">
+              <div class="job-head">
+                <div class="job-heading">
+                  <div class="company">Techzone</div>
+                  <h3 class="job-title">Mobile Shop Assistant</h3>
+                </div>
+                <label class="save">
+                  <input type="checkbox" aria-label="Save Mobile Shop Assistant">
+                  <i class="fa-regular fa-heart off" aria-hidden="true"></i>
+                  <i class="fa-solid fa-heart on" aria-hidden="true"></i>
+                </label>
               </div>
-              <div class="company-logo logo-purple">TZ</div>
+
+              <p class="job-price"><strong class="pay">$120–180</strong> <span class="per">/ month</span></p>
+
+              <ul class="job-meta">
+                <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>១៥ ធ្នូ ២០២៦</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>16 hrs/week</span></li>
+                <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>ភ្នំពេញ</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Weekends</span></li>
+              </ul>
             </div>
-            <div class="tags">
-              <span class="tag">Part-time</span>
-              <span class="tag">Weekends</span>
-              <span class="tag">On-site</span>
-              <span class="tag">16 hrs/week</span>
+
+            <div class="job-footer">
+              <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-6"
+                data-bs-backdrop="static"
+                aria-haspopup="dialog" aria-controls="applyModal-6">Apply <i class="fa-solid fa-arrow-right"
+                  aria-hidden="true"></i></button>
             </div>
-          </div>
 
-          <!-- Pay, location and Apply button -->
-          <div class="job-footer d-flex justify-content-between align-items-center">
-            <div>
-              <strong class="pay">$140–210 / month</strong>
-              <small class="muted d-block">Phnom Penh</small>
+          </article>
+        </div>
+
+        <!-- Part-time Job 7: English Tutor -->
+        <div class="md:col-6 lg:col-4 job" data-cat="education" data-loc="pp">
+          <article class="card job-card tone-education h-100" style="--job-img: url('https://images.pexels.com/photos/5311408/pexels-photo-5311408.jpeg?auto=compress&cs=tinysrgb&w=900');">
+
+            <div class="job-media">
+              <i class="job-media-icon fa-solid fa-book-open" aria-hidden="true"></i>
+              <span class="job-pill">Education</span>
+              <div class="company-logo" aria-hidden="true"></div>
             </div>
-            <button type="button" class="btn btn-sm btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-6">Apply</button>
-          </div>
 
-        </article>
-      </div>
-
-      <!-- Part-time Job 7 -->
-      <div class="md:col-6 lg:col-4 job" data-cat="education" data-loc="pp">
-        <article class="card job-card pt-card tone-education h-100">
-
-          <!-- Job picture -->
-          <div class="pt-photo">
-            <i class="fa-solid fa-book-open pt-icon" aria-hidden="true"></i>
-            <img src="assets/img/parttime/english-tutor.jpg" alt="">
-            <div class="pt-photo-top">
-              <span class="date-pill">Apply by 25 Nov 2026</span>
-              <label class="bookmark" aria-label="Save this job">
-                <input type="checkbox">
-                <i class="fa-regular fa-bookmark off"></i>
-                <i class="fa-solid fa-bookmark on"></i>
-              </label>
-            </div>
-          </div>
-
-          <!-- Job info -->
-          <div class="pt-body">
-            <div class="d-flex justify-content-between align-items-center gap-3 mb-3">
-              <div>
-                <div class="company">Bright Minds Center</div>
-                <h3 class="job-title">English Tutor</h3>
+            <div class="job-body">
+              <div class="job-head">
+                <div class="job-heading">
+                  <div class="company">Bright Minds Center</div>
+                  <h3 class="job-title">English Tutor</h3>
+                </div>
+                <label class="save">
+                  <input type="checkbox" aria-label="Save English Tutor">
+                  <i class="fa-regular fa-heart off" aria-hidden="true"></i>
+                  <i class="fa-solid fa-heart on" aria-hidden="true"></i>
+                </label>
               </div>
-              <div class="company-logo logo-blue">BM</div>
+
+              <p class="job-price"><strong class="pay">$2.50–4</strong> <span class="per">/ hour</span></p>
+
+              <ul class="job-meta">
+                <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>២៥ វិច្ឆិកា ២០២៦</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>12 hrs/week</span></li>
+                <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>ភ្នំពេញ</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Evenings</span></li>
+              </ul>
             </div>
-            <div class="tags">
-              <span class="tag">Part-time</span>
-              <span class="tag">Evenings</span>
-              <span class="tag">On-site</span>
-              <span class="tag">12 hrs/week</span>
+
+            <div class="job-footer">
+              <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-7"
+                data-bs-backdrop="static"
+                aria-haspopup="dialog" aria-controls="applyModal-7">Apply <i class="fa-solid fa-arrow-right"
+                  aria-hidden="true"></i></button>
             </div>
-          </div>
 
-          <!-- Pay, location and Apply button -->
-          <div class="job-footer d-flex justify-content-between align-items-center">
-            <div>
-              <strong class="pay">$4–6 / hour</strong>
-              <small class="muted d-block">Phnom Penh</small>
+          </article>
+        </div>
+
+        <!-- Part-time Job 8: Math Tutor (Online) -->
+        <div class="md:col-6 lg:col-4 job" data-cat="education" data-loc="remote">
+          <article class="card job-card tone-education h-100" style="--job-img: url('https://images.pexels.com/photos/7013900/pexels-photo-7013900.jpeg?auto=compress&cs=tinysrgb&w=900');">
+
+            <div class="job-media">
+              <i class="job-media-icon fa-solid fa-calculator" aria-hidden="true"></i>
+              <span class="job-pill">Education</span>
+              <div class="company-logo" aria-hidden="true"></div>
             </div>
-            <button type="button" class="btn btn-sm btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-7">Apply</button>
-          </div>
 
-        </article>
-      </div>
-
-      <!-- Part-time Job 8 -->
-      <div class="md:col-6 lg:col-4 job" data-cat="education" data-loc="remote">
-        <article class="card job-card pt-card tone-education h-100">
-
-          <!-- Job picture -->
-          <div class="pt-photo">
-            <i class="fa-solid fa-calculator pt-icon" aria-hidden="true"></i>
-            <img src="assets/img/parttime/math-tutor.jpg" alt="">
-            <div class="pt-photo-top">
-              <span class="date-pill">Apply by 10 Dec 2026</span>
-              <label class="bookmark" aria-label="Save this job">
-                <input type="checkbox">
-                <i class="fa-regular fa-bookmark off"></i>
-                <i class="fa-solid fa-bookmark on"></i>
-              </label>
-            </div>
-          </div>
-
-          <!-- Job info -->
-          <div class="pt-body">
-            <div class="d-flex justify-content-between align-items-center gap-3 mb-3">
-              <div>
-                <div class="company">LearnKH</div>
-                <h3 class="job-title">Math Tutor (Online)</h3>
+            <div class="job-body">
+              <div class="job-head">
+                <div class="job-heading">
+                  <div class="company">LearnKH</div>
+                  <h3 class="job-title">Math Tutor (Online)</h3>
+                </div>
+                <label class="save">
+                  <input type="checkbox" aria-label="Save Math Tutor (Online)">
+                  <i class="fa-regular fa-heart off" aria-hidden="true"></i>
+                  <i class="fa-solid fa-heart on" aria-hidden="true"></i>
+                </label>
               </div>
-              <div class="company-logo logo-orange">LK</div>
+
+              <p class="job-price"><strong class="pay">$3–5</strong> <span class="per">/ hour</span></p>
+
+              <ul class="job-meta">
+                <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>១០ ធ្នូ ២០២៦</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>10 hrs/week</span></li>
+                <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>ធ្វើការពីគ្រប់ទីកន្លែង</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Remote</span></li>
+              </ul>
             </div>
-            <div class="tags">
-              <span class="tag">Part-time</span>
-              <span class="tag">Flexible</span>
-              <span class="tag">Remote</span>
-              <span class="tag">10 hrs/week</span>
+
+            <div class="job-footer">
+              <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-8"
+                data-bs-backdrop="static"
+                aria-haspopup="dialog" aria-controls="applyModal-8">Apply <i class="fa-solid fa-arrow-right"
+                  aria-hidden="true"></i></button>
             </div>
-          </div>
 
-          <!-- Pay, location and Apply button -->
-          <div class="job-footer d-flex justify-content-between align-items-center">
-            <div>
-              <strong class="pay">$3–5 / hour</strong>
-              <small class="muted d-block">Work from anywhere</small>
+          </article>
+        </div>
+
+        <!-- Part-time Job 9: Teaching Assistant -->
+        <div class="md:col-6 lg:col-4 job" data-cat="education" data-loc="bb">
+          <article class="card job-card tone-education h-100" style="--job-img: url('https://images.pexels.com/photos/8617967/pexels-photo-8617967.jpeg?auto=compress&cs=tinysrgb&w=900');">
+
+            <div class="job-media">
+              <i class="job-media-icon fa-solid fa-chalkboard-user" aria-hidden="true"></i>
+              <span class="job-pill">Education</span>
+              <div class="company-logo" aria-hidden="true"></div>
             </div>
-            <button type="button" class="btn btn-sm btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-8">Apply</button>
-          </div>
 
-        </article>
-      </div>
-
-      <!-- Part-time Job 9 -->
-      <div class="md:col-6 lg:col-4 job" data-cat="education" data-loc="bb">
-        <article class="card job-card pt-card tone-education h-100">
-
-          <!-- Job picture -->
-          <div class="pt-photo">
-            <i class="fa-solid fa-chalkboard-user pt-icon" aria-hidden="true"></i>
-            <img src="assets/img/parttime/teaching-assistant.jpg" alt="">
-            <div class="pt-photo-top">
-              <span class="date-pill">Apply by 6 Dec 2026</span>
-              <label class="bookmark" aria-label="Save this job">
-                <input type="checkbox">
-                <i class="fa-regular fa-bookmark off"></i>
-                <i class="fa-solid fa-bookmark on"></i>
-              </label>
-            </div>
-          </div>
-
-          <!-- Job info -->
-          <div class="pt-body">
-            <div class="d-flex justify-content-between align-items-center gap-3 mb-3">
-              <div>
-                <div class="company">Sunrise School</div>
-                <h3 class="job-title">Teaching Assistant</h3>
+            <div class="job-body">
+              <div class="job-head">
+                <div class="job-heading">
+                  <div class="company">Sunrise School</div>
+                  <h3 class="job-title">Teaching Assistant</h3>
+                </div>
+                <label class="save">
+                  <input type="checkbox" aria-label="Save Teaching Assistant">
+                  <i class="fa-regular fa-heart off" aria-hidden="true"></i>
+                  <i class="fa-solid fa-heart on" aria-hidden="true"></i>
+                </label>
               </div>
-              <div class="company-logo logo-green">SS</div>
+
+              <p class="job-price"><strong class="pay">$100–150</strong> <span class="per">/ month</span></p>
+
+              <ul class="job-meta">
+                <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>៦ ធ្នូ ២០២៦</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>15 hrs/week</span></li>
+                <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>បាត់ដំបង</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Afternoons</span></li>
+              </ul>
             </div>
-            <div class="tags">
-              <span class="tag">Part-time</span>
-              <span class="tag">Afternoons</span>
-              <span class="tag">On-site</span>
-              <span class="tag">15 hrs/week</span>
+
+            <div class="job-footer">
+              <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-9"
+                data-bs-backdrop="static"
+                aria-haspopup="dialog" aria-controls="applyModal-9">Apply <i class="fa-solid fa-arrow-right"
+                  aria-hidden="true"></i></button>
             </div>
-          </div>
 
-          <!-- Pay, location and Apply button -->
-          <div class="job-footer d-flex justify-content-between align-items-center">
-            <div>
-              <strong class="pay">$100–170 / month</strong>
-              <small class="muted d-block">Battambang</small>
+          </article>
+        </div>
+
+        <!-- Part-time Job 10: Social Media Assistant -->
+        <div class="md:col-6 lg:col-4 job" data-cat="online" data-loc="remote">
+          <article class="card job-card tone-online h-100" style="--job-img: url('https://images.pexels.com/photos/11809788/pexels-photo-11809788.jpeg?auto=compress&cs=tinysrgb&w=900');">
+
+            <div class="job-media">
+              <i class="job-media-icon fa-solid fa-share-nodes" aria-hidden="true"></i>
+              <span class="job-pill">Online &amp; Admin</span>
+              <div class="company-logo" aria-hidden="true"></div>
             </div>
-            <button type="button" class="btn btn-sm btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-9">Apply</button>
-          </div>
 
-        </article>
-      </div>
-
-      <!-- Part-time Job 10 -->
-      <div class="md:col-6 lg:col-4 job" data-cat="online" data-loc="remote">
-        <article class="card job-card pt-card tone-online h-100">
-
-          <!-- Job picture -->
-          <div class="pt-photo">
-            <i class="fa-solid fa-share-nodes pt-icon" aria-hidden="true"></i>
-            <img src="assets/img/parttime/social-media.jpg" alt="">
-            <div class="pt-photo-top">
-              <span class="date-pill">Apply by 18 Dec 2026</span>
-              <label class="bookmark" aria-label="Save this job">
-                <input type="checkbox">
-                <i class="fa-regular fa-bookmark off"></i>
-                <i class="fa-solid fa-bookmark on"></i>
-              </label>
-            </div>
-          </div>
-
-          <!-- Job info -->
-          <div class="pt-body">
-            <div class="d-flex justify-content-between align-items-center gap-3 mb-3">
-              <div>
-                <div class="company">PixelPost</div>
-                <h3 class="job-title">Social Media Assistant</h3>
+            <div class="job-body">
+              <div class="job-head">
+                <div class="job-heading">
+                  <div class="company">PixelPost</div>
+                  <h3 class="job-title">Social Media Assistant</h3>
+                </div>
+                <label class="save">
+                  <input type="checkbox" aria-label="Save Social Media Assistant">
+                  <i class="fa-regular fa-heart off" aria-hidden="true"></i>
+                  <i class="fa-solid fa-heart on" aria-hidden="true"></i>
+                </label>
               </div>
-              <div class="company-logo logo-pink">PP</div>
+
+              <p class="job-price"><strong class="pay">$120–180</strong> <span class="per">/ month</span></p>
+
+              <ul class="job-meta">
+                <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>១៨ ធ្នូ ២០២៦</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>15 hrs/week</span></li>
+                <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>ធ្វើការពីគ្រប់ទីកន្លែង</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Remote</span></li>
+              </ul>
             </div>
-            <div class="tags">
-              <span class="tag">Part-time</span>
-              <span class="tag">Flexible</span>
-              <span class="tag">Remote</span>
-              <span class="tag">15 hrs/week</span>
+
+            <div class="job-footer">
+              <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-10"
+                data-bs-backdrop="static"
+                aria-haspopup="dialog" aria-controls="applyModal-10">Apply <i class="fa-solid fa-arrow-right"
+                  aria-hidden="true"></i></button>
             </div>
-          </div>
 
-          <!-- Pay, location and Apply button -->
-          <div class="job-footer d-flex justify-content-between align-items-center">
-            <div>
-              <strong class="pay">$100–180 / month</strong>
-              <small class="muted d-block">Work from anywhere</small>
+          </article>
+        </div>
+
+        <!-- Part-time Job 11: Data Entry Clerk -->
+        <div class="md:col-6 lg:col-4 job" data-cat="online" data-loc="pp">
+          <article class="card job-card tone-online h-100" style="--job-img: url('https://images.pexels.com/photos/5334179/pexels-photo-5334179.jpeg?auto=compress&cs=tinysrgb&w=900');">
+
+            <div class="job-media">
+              <i class="job-media-icon fa-solid fa-keyboard" aria-hidden="true"></i>
+              <span class="job-pill">Online &amp; Admin</span>
+              <div class="company-logo" aria-hidden="true"></div>
             </div>
-            <button type="button" class="btn btn-sm btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-10">Apply</button>
-          </div>
 
-        </article>
-      </div>
-
-      <!-- Part-time Job 11 -->
-      <div class="md:col-6 lg:col-4 job" data-cat="online" data-loc="pp">
-        <article class="card job-card pt-card tone-online h-100">
-
-          <!-- Job picture -->
-          <div class="pt-photo">
-            <i class="fa-solid fa-keyboard pt-icon" aria-hidden="true"></i>
-            <img src="assets/img/parttime/data-entry.jpg" alt="">
-            <div class="pt-photo-top">
-              <span class="date-pill">Apply by 22 Nov 2026</span>
-              <label class="bookmark" aria-label="Save this job">
-                <input type="checkbox">
-                <i class="fa-regular fa-bookmark off"></i>
-                <i class="fa-solid fa-bookmark on"></i>
-              </label>
-            </div>
-          </div>
-
-          <!-- Job info -->
-          <div class="pt-body">
-            <div class="d-flex justify-content-between align-items-center gap-3 mb-3">
-              <div>
-                <div class="company">OfficeLink</div>
-                <h3 class="job-title">Data Entry Clerk</h3>
+            <div class="job-body">
+              <div class="job-head">
+                <div class="job-heading">
+                  <div class="company">OfficeLink</div>
+                  <h3 class="job-title">Data Entry Clerk</h3>
+                </div>
+                <label class="save">
+                  <input type="checkbox" aria-label="Save Data Entry Clerk">
+                  <i class="fa-regular fa-heart off" aria-hidden="true"></i>
+                  <i class="fa-solid fa-heart on" aria-hidden="true"></i>
+                </label>
               </div>
-              <div class="company-logo logo-teal">OL</div>
+
+              <p class="job-price"><strong class="pay">$100–160</strong> <span class="per">/ month</span></p>
+
+              <ul class="job-meta">
+                <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>២២ វិច្ឆិកា ២០២៦</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>20 hrs/week</span></li>
+                <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>ភ្នំពេញ</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Afternoons</span></li>
+              </ul>
             </div>
-            <div class="tags">
-              <span class="tag">Part-time</span>
-              <span class="tag">Afternoons</span>
-              <span class="tag">On-site</span>
-              <span class="tag">20 hrs/week</span>
+
+            <div class="job-footer">
+              <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-11"
+                data-bs-backdrop="static"
+                aria-haspopup="dialog" aria-controls="applyModal-11">Apply <i class="fa-solid fa-arrow-right"
+                  aria-hidden="true"></i></button>
             </div>
-          </div>
 
-          <!-- Pay, location and Apply button -->
-          <div class="job-footer d-flex justify-content-between align-items-center">
-            <div>
-              <strong class="pay">$120–190 / month</strong>
-              <small class="muted d-block">Phnom Penh</small>
+          </article>
+        </div>
+
+        <!-- Part-time Job 12: Customer Support (Chat) -->
+        <div class="md:col-6 lg:col-4 job" data-cat="online" data-loc="remote">
+          <article class="card job-card tone-online h-100" style="--job-img: url('https://images.pexels.com/photos/7682103/pexels-photo-7682103.jpeg?auto=compress&cs=tinysrgb&w=900');">
+
+            <div class="job-media">
+              <i class="job-media-icon fa-solid fa-headset" aria-hidden="true"></i>
+              <span class="job-pill">Online &amp; Admin</span>
+              <div class="company-logo" aria-hidden="true"></div>
             </div>
-            <button type="button" class="btn btn-sm btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-11">Apply</button>
-          </div>
 
-        </article>
-      </div>
-
-      <!-- Part-time Job 12 -->
-      <div class="md:col-6 lg:col-4 job" data-cat="online" data-loc="remote">
-        <article class="card job-card pt-card tone-online h-100">
-
-          <!-- Job picture -->
-          <div class="pt-photo">
-            <i class="fa-solid fa-headset pt-icon" aria-hidden="true"></i>
-            <img src="assets/img/parttime/customer-support.jpg" alt="">
-            <div class="pt-photo-top">
-              <span class="date-pill">Apply by 8 Dec 2026</span>
-              <label class="bookmark" aria-label="Save this job">
-                <input type="checkbox">
-                <i class="fa-regular fa-bookmark off"></i>
-                <i class="fa-solid fa-bookmark on"></i>
-              </label>
-            </div>
-          </div>
-
-          <!-- Job info -->
-          <div class="pt-body">
-            <div class="d-flex justify-content-between align-items-center gap-3 mb-3">
-              <div>
-                <div class="company">ChatNow KH</div>
-                <h3 class="job-title">Customer Support (Chat)</h3>
+            <div class="job-body">
+              <div class="job-head">
+                <div class="job-heading">
+                  <div class="company">ChatNow KH</div>
+                  <h3 class="job-title">Customer Support (Chat)</h3>
+                </div>
+                <label class="save">
+                  <input type="checkbox" aria-label="Save Customer Support (Chat)">
+                  <i class="fa-regular fa-heart off" aria-hidden="true"></i>
+                  <i class="fa-solid fa-heart on" aria-hidden="true"></i>
+                </label>
               </div>
-              <div class="company-logo logo-purple">CN</div>
-            </div>
-            <div class="tags">
-              <span class="tag">Part-time</span>
-              <span class="tag">Evening shifts</span>
-              <span class="tag">Remote</span>
-              <span class="tag">20 hrs/week</span>
-            </div>
-          </div>
 
-          <!-- Pay, location and Apply button -->
-          <div class="job-footer d-flex justify-content-between align-items-center">
-            <div>
-              <strong class="pay">$130–200 / month</strong>
-              <small class="muted d-block">Work from anywhere</small>
-            </div>
-            <button type="button" class="btn btn-sm btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-12">Apply</button>
-          </div>
+              <p class="job-price"><strong class="pay">$120–180</strong> <span class="per">/ month</span></p>
 
-        </article>
+              <ul class="job-meta">
+                <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>៨ ធ្នូ ២០២៦</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>20 hrs/week</span></li>
+                <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>ធ្វើការពីគ្រប់ទីកន្លែង</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Remote</span></li>
+              </ul>
+            </div>
+
+            <div class="job-footer">
+              <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-12"
+                data-bs-backdrop="static"
+                aria-haspopup="dialog" aria-controls="applyModal-12">Apply <i class="fa-solid fa-arrow-right"
+                  aria-hidden="true"></i></button>
+            </div>
+
+          </article>
+        </div>
+
       </div>
     </div>
   </main>
 
-  <!-- APPLY MODALS (one per job, opened by the Apply buttons) -->
-    <!-- Apply modal 1: Barista -->
-    <dialog class="apply-dialog tone-food" id="applyModal-1" aria-labelledby="applyTitle-1">
-      <form method="dialog">
+  <!-- ============ APPLY DIALOGS (one per job) ============ -->
 
-        <div class="apply-head">
-          <div class="company-logo logo-blue">BB</div>
-          <div class="flex-grow-1">
-            <div class="company">Brew &amp; Bean Café</div>
+  <!-- Apply dialog 1: Barista -->
+  <dialog class="apply-dialog tone-food" id="applyModal-1" aria-labelledby="applyTitle-1" style="--job-img: url('https://images.pexels.com/photos/5192027/pexels-photo-5192027.jpeg?auto=compress&cs=tinysrgb&w=900');">
+    <form method="dialog">
+      <button type="submit" class="apply-close" formnovalidate aria-label="Close">&times;</button>
+
+      <div class="apply-scroll">
+
+        <section class="apply-top">
+          <div class="apply-cover">
+            <i class="fa-solid fa-mug-hot" aria-hidden="true"></i>
+            <div class="company-logo" aria-hidden="true"></div>
+            <span class="cover-pill"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i> Food &amp; Service</span>
+          </div>
+
+          <div class="apply-info">
             <h3 class="job-title" id="applyTitle-1">Barista</h3>
-          </div>
-          <button type="button" class="apply-close" data-bs-dismiss="dialog" aria-label="Close">&times;</button>
-        </div>
+            <p class="apply-company">Brew &amp; Bean Café</p>
 
-        <div class="apply-body">
-          <div class="tags mb-4">
-            <span class="tag">$2–3 / hour</span>
-            <span class="tag">Phnom Penh · On-site</span>
-            <span class="tag">Evenings</span>
-            <span class="tag">Apply by 28 Nov 2026</span>
-          </div>
+            <ul class="apply-chips">
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $1.25–2 / hour</li>
+              <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 20 hrs/week · Evenings</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Phnom Penh</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+            </ul>
 
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="name-1">Full name</label>
-            <input type="text" class="form-control" id="name-1" placeholder="Your full name" required>
+            <p class="apply-dates">Closing date <strong>28 Nov 2026</strong></p>
           </div>
-          <div class="row g-3 mb-3">
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="email-1">Email</label>
-              <input type="email" class="form-control" id="email-1" placeholder="you@email.com" required>
+        </section>
+
+        <section class="apply-form" id="apply-fields-1" aria-labelledby="applyFormTitle-1">
+          <h4 class="apply-form-title" id="applyFormTitle-1">Your application</h4>
+          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+
+          <div class="apply-fields">
+            <div>
+              <label class="form-label req" for="name-1">Full name</label>
+              <input type="text" class="form-control" id="name-1" name="Full name" placeholder="Your full name"
+                autocomplete="name" required>
             </div>
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="phone-1">Phone</label>
-              <input type="tel" class="form-control" id="phone-1" placeholder="012 345 678" required>
+            <div>
+              <label class="form-label req" for="email-1">Email</label>
+              <input type="email" class="form-control" id="email-1" name="Email" placeholder="you@email.com"
+                autocomplete="email" required>
+            </div>
+            <div>
+              <label class="form-label req" for="phone-1">Phone</label>
+              <input type="tel" class="form-control" id="phone-1" name="Phone" placeholder="012 345 678"
+                autocomplete="tel" required>
+            </div>
+            <div>
+              <label class="form-label" for="avail-1">Available days &amp; hours</label>
+              <input type="text" class="form-control" id="avail-1" name="Availability"
+                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+            </div>
+            <div class="wide">
+              <label class="form-label" for="cv-1">Upload your CV</label>
+              <input type="file" class="form-control cv-file" id="cv-1" name="CV file"
+                accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                aria-describedby="cvHint-1">
+              <small class="field-hint" id="cvHint-1">PDF, DOC or DOCX file.</small>
+            </div>
+            <div class="wide">
+              <label class="form-label" for="msg-1">Why do you want this part-time job?</label>
+              <textarea class="form-control" id="msg-1" name="Message" rows="3"
+                placeholder="Write a short message"></textarea>
             </div>
           </div>
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="avail-1">Available days &amp; hours</label>
-            <input type="text" class="form-control" id="avail-1" placeholder="e.g. Mon–Fri after 5 PM, weekends">
+        </section>
+
+      </div>
+
+      <div class="apply-foot">
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
+        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Apply dialog 2: Waiter / Waitress -->
+  <dialog class="apply-dialog tone-food" id="applyModal-2" aria-labelledby="applyTitle-2" style="--job-img: url('https://images.pexels.com/photos/4921153/pexels-photo-4921153.jpeg?auto=compress&cs=tinysrgb&w=900');">
+    <form method="dialog">
+      <button type="submit" class="apply-close" formnovalidate aria-label="Close">&times;</button>
+
+      <div class="apply-scroll">
+
+        <section class="apply-top">
+          <div class="apply-cover">
+            <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+            <div class="company-logo" aria-hidden="true"></div>
+            <span class="cover-pill"><i class="fa-solid fa-utensils" aria-hidden="true"></i> Food &amp; Service</span>
           </div>
-          <div class="mb-1">
-            <label class="form-label small fw-bold" for="msg-1">Tell us about yourself</label>
-            <textarea class="form-control" id="msg-1" rows="3" placeholder="Write a short message"></textarea>
-          </div>
-        </div>
 
-        <div class="apply-foot">
-          <button type="submit" class="btn btn-sm btn-apply">Submit</button>
-        </div>
-
-      </form>
-    </dialog>
-
-    <!-- Apply modal 2: Waiter / Waitress -->
-    <dialog class="apply-dialog tone-food" id="applyModal-2" aria-labelledby="applyTitle-2">
-      <form method="dialog">
-
-        <div class="apply-head">
-          <div class="company-logo logo-orange">KK</div>
-          <div class="flex-grow-1">
-            <div class="company">Khmer Kitchen</div>
+          <div class="apply-info">
             <h3 class="job-title" id="applyTitle-2">Waiter / Waitress</h3>
-          </div>
-          <button type="button" class="apply-close" data-bs-dismiss="dialog" aria-label="Close">&times;</button>
-        </div>
+            <p class="apply-company">Khmer Kitchen</p>
 
-        <div class="apply-body">
-          <div class="tags mb-4">
-            <span class="tag">$120–180 / month</span>
-            <span class="tag">Siem Reap · On-site</span>
-            <span class="tag">Weekends</span>
-            <span class="tag">Apply by 5 Dec 2026</span>
-          </div>
+            <ul class="apply-chips">
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $100–150 / month</li>
+              <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 16 hrs/week · Weekends</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Siem Reap</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+            </ul>
 
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="name-2">Full name</label>
-            <input type="text" class="form-control" id="name-2" placeholder="Your full name" required>
+            <p class="apply-dates">Closing date <strong>5 Dec 2026</strong></p>
           </div>
-          <div class="row g-3 mb-3">
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="email-2">Email</label>
-              <input type="email" class="form-control" id="email-2" placeholder="you@email.com" required>
+        </section>
+
+        <section class="apply-form" id="apply-fields-2" aria-labelledby="applyFormTitle-2">
+          <h4 class="apply-form-title" id="applyFormTitle-2">Your application</h4>
+          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+
+          <div class="apply-fields">
+            <div>
+              <label class="form-label req" for="name-2">Full name</label>
+              <input type="text" class="form-control" id="name-2" name="Full name" placeholder="Your full name"
+                autocomplete="name" required>
             </div>
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="phone-2">Phone</label>
-              <input type="tel" class="form-control" id="phone-2" placeholder="012 345 678" required>
+            <div>
+              <label class="form-label req" for="email-2">Email</label>
+              <input type="email" class="form-control" id="email-2" name="Email" placeholder="you@email.com"
+                autocomplete="email" required>
+            </div>
+            <div>
+              <label class="form-label req" for="phone-2">Phone</label>
+              <input type="tel" class="form-control" id="phone-2" name="Phone" placeholder="012 345 678"
+                autocomplete="tel" required>
+            </div>
+            <div>
+              <label class="form-label" for="avail-2">Available days &amp; hours</label>
+              <input type="text" class="form-control" id="avail-2" name="Availability"
+                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+            </div>
+            <div class="wide">
+              <label class="form-label" for="cv-2">Upload your CV</label>
+              <input type="file" class="form-control cv-file" id="cv-2" name="CV file"
+                accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                aria-describedby="cvHint-2">
+              <small class="field-hint" id="cvHint-2">PDF, DOC or DOCX file.</small>
+            </div>
+            <div class="wide">
+              <label class="form-label" for="msg-2">Why do you want this part-time job?</label>
+              <textarea class="form-control" id="msg-2" name="Message" rows="3"
+                placeholder="Write a short message"></textarea>
             </div>
           </div>
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="avail-2">Available days &amp; hours</label>
-            <input type="text" class="form-control" id="avail-2" placeholder="e.g. Mon–Fri after 5 PM, weekends">
+        </section>
+
+      </div>
+
+      <div class="apply-foot">
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
+        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Apply dialog 3: Bakery Assistant -->
+  <dialog class="apply-dialog tone-food" id="applyModal-3" aria-labelledby="applyTitle-3" style="--job-img: url('https://images.pexels.com/photos/10752710/pexels-photo-10752710.jpeg?auto=compress&cs=tinysrgb&w=900');">
+    <form method="dialog">
+      <button type="submit" class="apply-close" formnovalidate aria-label="Close">&times;</button>
+
+      <div class="apply-scroll">
+
+        <section class="apply-top">
+          <div class="apply-cover">
+            <i class="fa-solid fa-bread-slice" aria-hidden="true"></i>
+            <div class="company-logo" aria-hidden="true"></div>
+            <span class="cover-pill"><i class="fa-solid fa-bread-slice" aria-hidden="true"></i> Food &amp; Service</span>
           </div>
-          <div class="mb-1">
-            <label class="form-label small fw-bold" for="msg-2">Tell us about yourself</label>
-            <textarea class="form-control" id="msg-2" rows="3" placeholder="Write a short message"></textarea>
-          </div>
-        </div>
 
-        <div class="apply-foot">
-          <button type="submit" class="btn btn-sm btn-apply">Submit</button>
-        </div>
-
-      </form>
-    </dialog>
-
-    <!-- Apply modal 3: Bakery Assistant -->
-    <dialog class="apply-dialog tone-food" id="applyModal-3" aria-labelledby="applyTitle-3">
-      <form method="dialog">
-
-        <div class="apply-head">
-          <div class="company-logo logo-pink">SA</div>
-          <div class="flex-grow-1">
-            <div class="company">Sweet Angkor Bakery</div>
+          <div class="apply-info">
             <h3 class="job-title" id="applyTitle-3">Bakery Assistant</h3>
-          </div>
-          <button type="button" class="apply-close" data-bs-dismiss="dialog" aria-label="Close">&times;</button>
-        </div>
+            <p class="apply-company">Sweet Angkor Bakery</p>
 
-        <div class="apply-body">
-          <div class="tags mb-4">
-            <span class="tag">$100–160 / month</span>
-            <span class="tag">Battambang · On-site</span>
-            <span class="tag">Mornings</span>
-            <span class="tag">Apply by 12 Dec 2026</span>
-          </div>
+            <ul class="apply-chips">
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $100–140 / month</li>
+              <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 18 hrs/week · Mornings</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Battambang</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+            </ul>
 
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="name-3">Full name</label>
-            <input type="text" class="form-control" id="name-3" placeholder="Your full name" required>
+            <p class="apply-dates">Closing date <strong>12 Dec 2026</strong></p>
           </div>
-          <div class="row g-3 mb-3">
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="email-3">Email</label>
-              <input type="email" class="form-control" id="email-3" placeholder="you@email.com" required>
+        </section>
+
+        <section class="apply-form" id="apply-fields-3" aria-labelledby="applyFormTitle-3">
+          <h4 class="apply-form-title" id="applyFormTitle-3">Your application</h4>
+          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+
+          <div class="apply-fields">
+            <div>
+              <label class="form-label req" for="name-3">Full name</label>
+              <input type="text" class="form-control" id="name-3" name="Full name" placeholder="Your full name"
+                autocomplete="name" required>
             </div>
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="phone-3">Phone</label>
-              <input type="tel" class="form-control" id="phone-3" placeholder="012 345 678" required>
+            <div>
+              <label class="form-label req" for="email-3">Email</label>
+              <input type="email" class="form-control" id="email-3" name="Email" placeholder="you@email.com"
+                autocomplete="email" required>
+            </div>
+            <div>
+              <label class="form-label req" for="phone-3">Phone</label>
+              <input type="tel" class="form-control" id="phone-3" name="Phone" placeholder="012 345 678"
+                autocomplete="tel" required>
+            </div>
+            <div>
+              <label class="form-label" for="avail-3">Available days &amp; hours</label>
+              <input type="text" class="form-control" id="avail-3" name="Availability"
+                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+            </div>
+            <div class="wide">
+              <label class="form-label" for="cv-3">Upload your CV</label>
+              <input type="file" class="form-control cv-file" id="cv-3" name="CV file"
+                accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                aria-describedby="cvHint-3">
+              <small class="field-hint" id="cvHint-3">PDF, DOC or DOCX file.</small>
+            </div>
+            <div class="wide">
+              <label class="form-label" for="msg-3">Why do you want this part-time job?</label>
+              <textarea class="form-control" id="msg-3" name="Message" rows="3"
+                placeholder="Write a short message"></textarea>
             </div>
           </div>
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="avail-3">Available days &amp; hours</label>
-            <input type="text" class="form-control" id="avail-3" placeholder="e.g. Mon–Fri after 5 PM, weekends">
+        </section>
+
+      </div>
+
+      <div class="apply-foot">
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
+        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Apply dialog 4: Sales Assistant -->
+  <dialog class="apply-dialog tone-retail" id="applyModal-4" aria-labelledby="applyTitle-4" style="--job-img: url('https://images.pexels.com/photos/4903412/pexels-photo-4903412.jpeg?auto=compress&cs=tinysrgb&w=900');">
+    <form method="dialog">
+      <button type="submit" class="apply-close" formnovalidate aria-label="Close">&times;</button>
+
+      <div class="apply-scroll">
+
+        <section class="apply-top">
+          <div class="apply-cover">
+            <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
+            <div class="company-logo" aria-hidden="true"></div>
+            <span class="cover-pill"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Retail &amp; Sales</span>
           </div>
-          <div class="mb-1">
-            <label class="form-label small fw-bold" for="msg-3">Tell us about yourself</label>
-            <textarea class="form-control" id="msg-3" rows="3" placeholder="Write a short message"></textarea>
-          </div>
-        </div>
 
-        <div class="apply-foot">
-          <button type="submit" class="btn btn-sm btn-apply">Submit</button>
-        </div>
-
-      </form>
-    </dialog>
-
-    <!-- Apply modal 4: Sales Assistant -->
-    <dialog class="apply-dialog tone-retail" id="applyModal-4" aria-labelledby="applyTitle-4">
-      <form method="dialog">
-
-        <div class="apply-head">
-          <div class="company-logo logo-green">MM</div>
-          <div class="flex-grow-1">
-            <div class="company">Metro Mart</div>
+          <div class="apply-info">
             <h3 class="job-title" id="applyTitle-4">Sales Assistant</h3>
-          </div>
-          <button type="button" class="apply-close" data-bs-dismiss="dialog" aria-label="Close">&times;</button>
-        </div>
+            <p class="apply-company">Metro Mart</p>
 
-        <div class="apply-body">
-          <div class="tags mb-4">
-            <span class="tag">$150–220 / month</span>
-            <span class="tag">Phnom Penh · On-site</span>
-            <span class="tag">Flexible shifts</span>
-            <span class="tag">Apply by 20 Nov 2026</span>
-          </div>
+            <ul class="apply-chips">
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $110–170 / month</li>
+              <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 20 hrs/week · Flexible shifts</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Phnom Penh</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+            </ul>
 
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="name-4">Full name</label>
-            <input type="text" class="form-control" id="name-4" placeholder="Your full name" required>
+            <p class="apply-dates">Closing date <strong>20 Nov 2026</strong></p>
           </div>
-          <div class="row g-3 mb-3">
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="email-4">Email</label>
-              <input type="email" class="form-control" id="email-4" placeholder="you@email.com" required>
+        </section>
+
+        <section class="apply-form" id="apply-fields-4" aria-labelledby="applyFormTitle-4">
+          <h4 class="apply-form-title" id="applyFormTitle-4">Your application</h4>
+          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+
+          <div class="apply-fields">
+            <div>
+              <label class="form-label req" for="name-4">Full name</label>
+              <input type="text" class="form-control" id="name-4" name="Full name" placeholder="Your full name"
+                autocomplete="name" required>
             </div>
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="phone-4">Phone</label>
-              <input type="tel" class="form-control" id="phone-4" placeholder="012 345 678" required>
+            <div>
+              <label class="form-label req" for="email-4">Email</label>
+              <input type="email" class="form-control" id="email-4" name="Email" placeholder="you@email.com"
+                autocomplete="email" required>
+            </div>
+            <div>
+              <label class="form-label req" for="phone-4">Phone</label>
+              <input type="tel" class="form-control" id="phone-4" name="Phone" placeholder="012 345 678"
+                autocomplete="tel" required>
+            </div>
+            <div>
+              <label class="form-label" for="avail-4">Available days &amp; hours</label>
+              <input type="text" class="form-control" id="avail-4" name="Availability"
+                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+            </div>
+            <div class="wide">
+              <label class="form-label" for="cv-4">Upload your CV</label>
+              <input type="file" class="form-control cv-file" id="cv-4" name="CV file"
+                accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                aria-describedby="cvHint-4">
+              <small class="field-hint" id="cvHint-4">PDF, DOC or DOCX file.</small>
+            </div>
+            <div class="wide">
+              <label class="form-label" for="msg-4">Why do you want this part-time job?</label>
+              <textarea class="form-control" id="msg-4" name="Message" rows="3"
+                placeholder="Write a short message"></textarea>
             </div>
           </div>
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="avail-4">Available days &amp; hours</label>
-            <input type="text" class="form-control" id="avail-4" placeholder="e.g. Mon–Fri after 5 PM, weekends">
+        </section>
+
+      </div>
+
+      <div class="apply-foot">
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
+        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Apply dialog 5: Cashier -->
+  <dialog class="apply-dialog tone-retail" id="applyModal-5" aria-labelledby="applyTitle-5" style="--job-img: url('https://images.pexels.com/photos/12935048/pexels-photo-12935048.jpeg?auto=compress&cs=tinysrgb&w=900');">
+    <form method="dialog">
+      <button type="submit" class="apply-close" formnovalidate aria-label="Close">&times;</button>
+
+      <div class="apply-scroll">
+
+        <section class="apply-top">
+          <div class="apply-cover">
+            <i class="fa-solid fa-cash-register" aria-hidden="true"></i>
+            <div class="company-logo" aria-hidden="true"></div>
+            <span class="cover-pill"><i class="fa-solid fa-cash-register" aria-hidden="true"></i> Retail &amp; Sales</span>
           </div>
-          <div class="mb-1">
-            <label class="form-label small fw-bold" for="msg-4">Tell us about yourself</label>
-            <textarea class="form-control" id="msg-4" rows="3" placeholder="Write a short message"></textarea>
-          </div>
-        </div>
 
-        <div class="apply-foot">
-          <button type="submit" class="btn btn-sm btn-apply">Submit</button>
-        </div>
-
-      </form>
-    </dialog>
-
-    <!-- Apply modal 5: Cashier -->
-    <dialog class="apply-dialog tone-retail" id="applyModal-5" aria-labelledby="applyTitle-5">
-      <form method="dialog">
-
-        <div class="apply-head">
-          <div class="company-logo logo-teal">FM</div>
-          <div class="flex-grow-1">
-            <div class="company">Fresh Mart</div>
+          <div class="apply-info">
             <h3 class="job-title" id="applyTitle-5">Cashier</h3>
-          </div>
-          <button type="button" class="apply-close" data-bs-dismiss="dialog" aria-label="Close">&times;</button>
-        </div>
+            <p class="apply-company">Fresh Mart</p>
 
-        <div class="apply-body">
-          <div class="tags mb-4">
-            <span class="tag">$130–200 / month</span>
-            <span class="tag">Siem Reap · On-site</span>
-            <span class="tag">Evenings</span>
-            <span class="tag">Apply by 30 Nov 2026</span>
-          </div>
+            <ul class="apply-chips">
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $110–160 / month</li>
+              <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 20 hrs/week · Evenings</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Siem Reap</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+            </ul>
 
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="name-5">Full name</label>
-            <input type="text" class="form-control" id="name-5" placeholder="Your full name" required>
+            <p class="apply-dates">Closing date <strong>30 Nov 2026</strong></p>
           </div>
-          <div class="row g-3 mb-3">
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="email-5">Email</label>
-              <input type="email" class="form-control" id="email-5" placeholder="you@email.com" required>
+        </section>
+
+        <section class="apply-form" id="apply-fields-5" aria-labelledby="applyFormTitle-5">
+          <h4 class="apply-form-title" id="applyFormTitle-5">Your application</h4>
+          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+
+          <div class="apply-fields">
+            <div>
+              <label class="form-label req" for="name-5">Full name</label>
+              <input type="text" class="form-control" id="name-5" name="Full name" placeholder="Your full name"
+                autocomplete="name" required>
             </div>
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="phone-5">Phone</label>
-              <input type="tel" class="form-control" id="phone-5" placeholder="012 345 678" required>
+            <div>
+              <label class="form-label req" for="email-5">Email</label>
+              <input type="email" class="form-control" id="email-5" name="Email" placeholder="you@email.com"
+                autocomplete="email" required>
+            </div>
+            <div>
+              <label class="form-label req" for="phone-5">Phone</label>
+              <input type="tel" class="form-control" id="phone-5" name="Phone" placeholder="012 345 678"
+                autocomplete="tel" required>
+            </div>
+            <div>
+              <label class="form-label" for="avail-5">Available days &amp; hours</label>
+              <input type="text" class="form-control" id="avail-5" name="Availability"
+                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+            </div>
+            <div class="wide">
+              <label class="form-label" for="cv-5">Upload your CV</label>
+              <input type="file" class="form-control cv-file" id="cv-5" name="CV file"
+                accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                aria-describedby="cvHint-5">
+              <small class="field-hint" id="cvHint-5">PDF, DOC or DOCX file.</small>
+            </div>
+            <div class="wide">
+              <label class="form-label" for="msg-5">Why do you want this part-time job?</label>
+              <textarea class="form-control" id="msg-5" name="Message" rows="3"
+                placeholder="Write a short message"></textarea>
             </div>
           </div>
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="avail-5">Available days &amp; hours</label>
-            <input type="text" class="form-control" id="avail-5" placeholder="e.g. Mon–Fri after 5 PM, weekends">
+        </section>
+
+      </div>
+
+      <div class="apply-foot">
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
+        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Apply dialog 6: Mobile Shop Assistant -->
+  <dialog class="apply-dialog tone-retail" id="applyModal-6" aria-labelledby="applyTitle-6" style="--job-img: url('https://images.pexels.com/photos/28919443/pexels-photo-28919443.jpeg?auto=compress&cs=tinysrgb&w=900');">
+    <form method="dialog">
+      <button type="submit" class="apply-close" formnovalidate aria-label="Close">&times;</button>
+
+      <div class="apply-scroll">
+
+        <section class="apply-top">
+          <div class="apply-cover">
+            <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
+            <div class="company-logo" aria-hidden="true"></div>
+            <span class="cover-pill"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i> Retail &amp; Sales</span>
           </div>
-          <div class="mb-1">
-            <label class="form-label small fw-bold" for="msg-5">Tell us about yourself</label>
-            <textarea class="form-control" id="msg-5" rows="3" placeholder="Write a short message"></textarea>
-          </div>
-        </div>
 
-        <div class="apply-foot">
-          <button type="submit" class="btn btn-sm btn-apply">Submit</button>
-        </div>
-
-      </form>
-    </dialog>
-
-    <!-- Apply modal 6: Mobile Shop Assistant -->
-    <dialog class="apply-dialog tone-retail" id="applyModal-6" aria-labelledby="applyTitle-6">
-      <form method="dialog">
-
-        <div class="apply-head">
-          <div class="company-logo logo-purple">TZ</div>
-          <div class="flex-grow-1">
-            <div class="company">Techzone</div>
+          <div class="apply-info">
             <h3 class="job-title" id="applyTitle-6">Mobile Shop Assistant</h3>
-          </div>
-          <button type="button" class="apply-close" data-bs-dismiss="dialog" aria-label="Close">&times;</button>
-        </div>
+            <p class="apply-company">Techzone</p>
 
-        <div class="apply-body">
-          <div class="tags mb-4">
-            <span class="tag">$140–210 / month</span>
-            <span class="tag">Phnom Penh · On-site</span>
-            <span class="tag">Weekends</span>
-            <span class="tag">Apply by 15 Dec 2026</span>
-          </div>
+            <ul class="apply-chips">
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $120–180 / month</li>
+              <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 16 hrs/week · Weekends</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Phnom Penh</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+            </ul>
 
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="name-6">Full name</label>
-            <input type="text" class="form-control" id="name-6" placeholder="Your full name" required>
+            <p class="apply-dates">Closing date <strong>15 Dec 2026</strong></p>
           </div>
-          <div class="row g-3 mb-3">
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="email-6">Email</label>
-              <input type="email" class="form-control" id="email-6" placeholder="you@email.com" required>
+        </section>
+
+        <section class="apply-form" id="apply-fields-6" aria-labelledby="applyFormTitle-6">
+          <h4 class="apply-form-title" id="applyFormTitle-6">Your application</h4>
+          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+
+          <div class="apply-fields">
+            <div>
+              <label class="form-label req" for="name-6">Full name</label>
+              <input type="text" class="form-control" id="name-6" name="Full name" placeholder="Your full name"
+                autocomplete="name" required>
             </div>
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="phone-6">Phone</label>
-              <input type="tel" class="form-control" id="phone-6" placeholder="012 345 678" required>
+            <div>
+              <label class="form-label req" for="email-6">Email</label>
+              <input type="email" class="form-control" id="email-6" name="Email" placeholder="you@email.com"
+                autocomplete="email" required>
+            </div>
+            <div>
+              <label class="form-label req" for="phone-6">Phone</label>
+              <input type="tel" class="form-control" id="phone-6" name="Phone" placeholder="012 345 678"
+                autocomplete="tel" required>
+            </div>
+            <div>
+              <label class="form-label" for="avail-6">Available days &amp; hours</label>
+              <input type="text" class="form-control" id="avail-6" name="Availability"
+                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+            </div>
+            <div class="wide">
+              <label class="form-label" for="cv-6">Upload your CV</label>
+              <input type="file" class="form-control cv-file" id="cv-6" name="CV file"
+                accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                aria-describedby="cvHint-6">
+              <small class="field-hint" id="cvHint-6">PDF, DOC or DOCX file.</small>
+            </div>
+            <div class="wide">
+              <label class="form-label" for="msg-6">Why do you want this part-time job?</label>
+              <textarea class="form-control" id="msg-6" name="Message" rows="3"
+                placeholder="Write a short message"></textarea>
             </div>
           </div>
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="avail-6">Available days &amp; hours</label>
-            <input type="text" class="form-control" id="avail-6" placeholder="e.g. Mon–Fri after 5 PM, weekends">
+        </section>
+
+      </div>
+
+      <div class="apply-foot">
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
+        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Apply dialog 7: English Tutor -->
+  <dialog class="apply-dialog tone-education" id="applyModal-7" aria-labelledby="applyTitle-7" style="--job-img: url('https://images.pexels.com/photos/5311408/pexels-photo-5311408.jpeg?auto=compress&cs=tinysrgb&w=900');">
+    <form method="dialog">
+      <button type="submit" class="apply-close" formnovalidate aria-label="Close">&times;</button>
+
+      <div class="apply-scroll">
+
+        <section class="apply-top">
+          <div class="apply-cover">
+            <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+            <div class="company-logo" aria-hidden="true"></div>
+            <span class="cover-pill"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Education</span>
           </div>
-          <div class="mb-1">
-            <label class="form-label small fw-bold" for="msg-6">Tell us about yourself</label>
-            <textarea class="form-control" id="msg-6" rows="3" placeholder="Write a short message"></textarea>
-          </div>
-        </div>
 
-        <div class="apply-foot">
-          <button type="submit" class="btn btn-sm btn-apply">Submit</button>
-        </div>
-
-      </form>
-    </dialog>
-
-    <!-- Apply modal 7: English Tutor -->
-    <dialog class="apply-dialog tone-education" id="applyModal-7" aria-labelledby="applyTitle-7">
-      <form method="dialog">
-
-        <div class="apply-head">
-          <div class="company-logo logo-blue">BM</div>
-          <div class="flex-grow-1">
-            <div class="company">Bright Minds Center</div>
+          <div class="apply-info">
             <h3 class="job-title" id="applyTitle-7">English Tutor</h3>
-          </div>
-          <button type="button" class="apply-close" data-bs-dismiss="dialog" aria-label="Close">&times;</button>
-        </div>
+            <p class="apply-company">Bright Minds Center</p>
 
-        <div class="apply-body">
-          <div class="tags mb-4">
-            <span class="tag">$4–6 / hour</span>
-            <span class="tag">Phnom Penh · On-site</span>
-            <span class="tag">Evenings</span>
-            <span class="tag">Apply by 25 Nov 2026</span>
-          </div>
+            <ul class="apply-chips">
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $2.50–4 / hour</li>
+              <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 12 hrs/week · Evenings</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Phnom Penh</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+            </ul>
 
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="name-7">Full name</label>
-            <input type="text" class="form-control" id="name-7" placeholder="Your full name" required>
+            <p class="apply-dates">Closing date <strong>25 Nov 2026</strong></p>
           </div>
-          <div class="row g-3 mb-3">
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="email-7">Email</label>
-              <input type="email" class="form-control" id="email-7" placeholder="you@email.com" required>
+        </section>
+
+        <section class="apply-form" id="apply-fields-7" aria-labelledby="applyFormTitle-7">
+          <h4 class="apply-form-title" id="applyFormTitle-7">Your application</h4>
+          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+
+          <div class="apply-fields">
+            <div>
+              <label class="form-label req" for="name-7">Full name</label>
+              <input type="text" class="form-control" id="name-7" name="Full name" placeholder="Your full name"
+                autocomplete="name" required>
             </div>
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="phone-7">Phone</label>
-              <input type="tel" class="form-control" id="phone-7" placeholder="012 345 678" required>
+            <div>
+              <label class="form-label req" for="email-7">Email</label>
+              <input type="email" class="form-control" id="email-7" name="Email" placeholder="you@email.com"
+                autocomplete="email" required>
+            </div>
+            <div>
+              <label class="form-label req" for="phone-7">Phone</label>
+              <input type="tel" class="form-control" id="phone-7" name="Phone" placeholder="012 345 678"
+                autocomplete="tel" required>
+            </div>
+            <div>
+              <label class="form-label" for="avail-7">Available days &amp; hours</label>
+              <input type="text" class="form-control" id="avail-7" name="Availability"
+                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+            </div>
+            <div class="wide">
+              <label class="form-label" for="cv-7">Upload your CV</label>
+              <input type="file" class="form-control cv-file" id="cv-7" name="CV file"
+                accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                aria-describedby="cvHint-7">
+              <small class="field-hint" id="cvHint-7">PDF, DOC or DOCX file.</small>
+            </div>
+            <div class="wide">
+              <label class="form-label" for="msg-7">Why do you want this part-time job?</label>
+              <textarea class="form-control" id="msg-7" name="Message" rows="3"
+                placeholder="Write a short message"></textarea>
             </div>
           </div>
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="avail-7">Available days &amp; hours</label>
-            <input type="text" class="form-control" id="avail-7" placeholder="e.g. Mon–Fri after 5 PM, weekends">
+        </section>
+
+      </div>
+
+      <div class="apply-foot">
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
+        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Apply dialog 8: Math Tutor (Online) -->
+  <dialog class="apply-dialog tone-education" id="applyModal-8" aria-labelledby="applyTitle-8" style="--job-img: url('https://images.pexels.com/photos/7013900/pexels-photo-7013900.jpeg?auto=compress&cs=tinysrgb&w=900');">
+    <form method="dialog">
+      <button type="submit" class="apply-close" formnovalidate aria-label="Close">&times;</button>
+
+      <div class="apply-scroll">
+
+        <section class="apply-top">
+          <div class="apply-cover">
+            <i class="fa-solid fa-calculator" aria-hidden="true"></i>
+            <div class="company-logo" aria-hidden="true"></div>
+            <span class="cover-pill"><i class="fa-solid fa-calculator" aria-hidden="true"></i> Education</span>
           </div>
-          <div class="mb-1">
-            <label class="form-label small fw-bold" for="msg-7">Tell us about yourself</label>
-            <textarea class="form-control" id="msg-7" rows="3" placeholder="Write a short message"></textarea>
-          </div>
-        </div>
 
-        <div class="apply-foot">
-          <button type="submit" class="btn btn-sm btn-apply">Submit</button>
-        </div>
-
-      </form>
-    </dialog>
-
-    <!-- Apply modal 8: Math Tutor (Online) -->
-    <dialog class="apply-dialog tone-education" id="applyModal-8" aria-labelledby="applyTitle-8">
-      <form method="dialog">
-
-        <div class="apply-head">
-          <div class="company-logo logo-orange">LK</div>
-          <div class="flex-grow-1">
-            <div class="company">LearnKH</div>
+          <div class="apply-info">
             <h3 class="job-title" id="applyTitle-8">Math Tutor (Online)</h3>
-          </div>
-          <button type="button" class="apply-close" data-bs-dismiss="dialog" aria-label="Close">&times;</button>
-        </div>
+            <p class="apply-company">LearnKH</p>
 
-        <div class="apply-body">
-          <div class="tags mb-4">
-            <span class="tag">$3–5 / hour</span>
-            <span class="tag">Work from anywhere · Remote</span>
-            <span class="tag">Flexible</span>
-            <span class="tag">Apply by 10 Dec 2026</span>
-          </div>
+            <ul class="apply-chips">
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $3–5 / hour</li>
+              <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 10 hrs/week · Flexible</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Work from anywhere</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> Remote</li>
+            </ul>
 
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="name-8">Full name</label>
-            <input type="text" class="form-control" id="name-8" placeholder="Your full name" required>
+            <p class="apply-dates">Closing date <strong>10 Dec 2026</strong></p>
           </div>
-          <div class="row g-3 mb-3">
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="email-8">Email</label>
-              <input type="email" class="form-control" id="email-8" placeholder="you@email.com" required>
+        </section>
+
+        <section class="apply-form" id="apply-fields-8" aria-labelledby="applyFormTitle-8">
+          <h4 class="apply-form-title" id="applyFormTitle-8">Your application</h4>
+          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+
+          <div class="apply-fields">
+            <div>
+              <label class="form-label req" for="name-8">Full name</label>
+              <input type="text" class="form-control" id="name-8" name="Full name" placeholder="Your full name"
+                autocomplete="name" required>
             </div>
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="phone-8">Phone</label>
-              <input type="tel" class="form-control" id="phone-8" placeholder="012 345 678" required>
+            <div>
+              <label class="form-label req" for="email-8">Email</label>
+              <input type="email" class="form-control" id="email-8" name="Email" placeholder="you@email.com"
+                autocomplete="email" required>
+            </div>
+            <div>
+              <label class="form-label req" for="phone-8">Phone</label>
+              <input type="tel" class="form-control" id="phone-8" name="Phone" placeholder="012 345 678"
+                autocomplete="tel" required>
+            </div>
+            <div>
+              <label class="form-label" for="avail-8">Available days &amp; hours</label>
+              <input type="text" class="form-control" id="avail-8" name="Availability"
+                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+            </div>
+            <div class="wide">
+              <label class="form-label" for="cv-8">Upload your CV</label>
+              <input type="file" class="form-control cv-file" id="cv-8" name="CV file"
+                accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                aria-describedby="cvHint-8">
+              <small class="field-hint" id="cvHint-8">PDF, DOC or DOCX file.</small>
+            </div>
+            <div class="wide">
+              <label class="form-label" for="msg-8">Why do you want this part-time job?</label>
+              <textarea class="form-control" id="msg-8" name="Message" rows="3"
+                placeholder="Write a short message"></textarea>
             </div>
           </div>
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="avail-8">Available days &amp; hours</label>
-            <input type="text" class="form-control" id="avail-8" placeholder="e.g. Mon–Fri after 5 PM, weekends">
+        </section>
+
+      </div>
+
+      <div class="apply-foot">
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
+        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Apply dialog 9: Teaching Assistant -->
+  <dialog class="apply-dialog tone-education" id="applyModal-9" aria-labelledby="applyTitle-9" style="--job-img: url('https://images.pexels.com/photos/8617967/pexels-photo-8617967.jpeg?auto=compress&cs=tinysrgb&w=900');">
+    <form method="dialog">
+      <button type="submit" class="apply-close" formnovalidate aria-label="Close">&times;</button>
+
+      <div class="apply-scroll">
+
+        <section class="apply-top">
+          <div class="apply-cover">
+            <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>
+            <div class="company-logo" aria-hidden="true"></div>
+            <span class="cover-pill"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i> Education</span>
           </div>
-          <div class="mb-1">
-            <label class="form-label small fw-bold" for="msg-8">Tell us about yourself</label>
-            <textarea class="form-control" id="msg-8" rows="3" placeholder="Write a short message"></textarea>
-          </div>
-        </div>
 
-        <div class="apply-foot">
-          <button type="submit" class="btn btn-sm btn-apply">Submit</button>
-        </div>
-
-      </form>
-    </dialog>
-
-    <!-- Apply modal 9: Teaching Assistant -->
-    <dialog class="apply-dialog tone-education" id="applyModal-9" aria-labelledby="applyTitle-9">
-      <form method="dialog">
-
-        <div class="apply-head">
-          <div class="company-logo logo-green">SS</div>
-          <div class="flex-grow-1">
-            <div class="company">Sunrise School</div>
+          <div class="apply-info">
             <h3 class="job-title" id="applyTitle-9">Teaching Assistant</h3>
-          </div>
-          <button type="button" class="apply-close" data-bs-dismiss="dialog" aria-label="Close">&times;</button>
-        </div>
+            <p class="apply-company">Sunrise School</p>
 
-        <div class="apply-body">
-          <div class="tags mb-4">
-            <span class="tag">$100–170 / month</span>
-            <span class="tag">Battambang · On-site</span>
-            <span class="tag">Afternoons</span>
-            <span class="tag">Apply by 6 Dec 2026</span>
-          </div>
+            <ul class="apply-chips">
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $100–150 / month</li>
+              <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 15 hrs/week · Afternoons</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Battambang</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+            </ul>
 
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="name-9">Full name</label>
-            <input type="text" class="form-control" id="name-9" placeholder="Your full name" required>
+            <p class="apply-dates">Closing date <strong>6 Dec 2026</strong></p>
           </div>
-          <div class="row g-3 mb-3">
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="email-9">Email</label>
-              <input type="email" class="form-control" id="email-9" placeholder="you@email.com" required>
+        </section>
+
+        <section class="apply-form" id="apply-fields-9" aria-labelledby="applyFormTitle-9">
+          <h4 class="apply-form-title" id="applyFormTitle-9">Your application</h4>
+          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+
+          <div class="apply-fields">
+            <div>
+              <label class="form-label req" for="name-9">Full name</label>
+              <input type="text" class="form-control" id="name-9" name="Full name" placeholder="Your full name"
+                autocomplete="name" required>
             </div>
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="phone-9">Phone</label>
-              <input type="tel" class="form-control" id="phone-9" placeholder="012 345 678" required>
+            <div>
+              <label class="form-label req" for="email-9">Email</label>
+              <input type="email" class="form-control" id="email-9" name="Email" placeholder="you@email.com"
+                autocomplete="email" required>
+            </div>
+            <div>
+              <label class="form-label req" for="phone-9">Phone</label>
+              <input type="tel" class="form-control" id="phone-9" name="Phone" placeholder="012 345 678"
+                autocomplete="tel" required>
+            </div>
+            <div>
+              <label class="form-label" for="avail-9">Available days &amp; hours</label>
+              <input type="text" class="form-control" id="avail-9" name="Availability"
+                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+            </div>
+            <div class="wide">
+              <label class="form-label" for="cv-9">Upload your CV</label>
+              <input type="file" class="form-control cv-file" id="cv-9" name="CV file"
+                accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                aria-describedby="cvHint-9">
+              <small class="field-hint" id="cvHint-9">PDF, DOC or DOCX file.</small>
+            </div>
+            <div class="wide">
+              <label class="form-label" for="msg-9">Why do you want this part-time job?</label>
+              <textarea class="form-control" id="msg-9" name="Message" rows="3"
+                placeholder="Write a short message"></textarea>
             </div>
           </div>
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="avail-9">Available days &amp; hours</label>
-            <input type="text" class="form-control" id="avail-9" placeholder="e.g. Mon–Fri after 5 PM, weekends">
+        </section>
+
+      </div>
+
+      <div class="apply-foot">
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
+        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Apply dialog 10: Social Media Assistant -->
+  <dialog class="apply-dialog tone-online" id="applyModal-10" aria-labelledby="applyTitle-10" style="--job-img: url('https://images.pexels.com/photos/11809788/pexels-photo-11809788.jpeg?auto=compress&cs=tinysrgb&w=900');">
+    <form method="dialog">
+      <button type="submit" class="apply-close" formnovalidate aria-label="Close">&times;</button>
+
+      <div class="apply-scroll">
+
+        <section class="apply-top">
+          <div class="apply-cover">
+            <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
+            <div class="company-logo" aria-hidden="true"></div>
+            <span class="cover-pill"><i class="fa-solid fa-share-nodes" aria-hidden="true"></i> Online &amp; Admin</span>
           </div>
-          <div class="mb-1">
-            <label class="form-label small fw-bold" for="msg-9">Tell us about yourself</label>
-            <textarea class="form-control" id="msg-9" rows="3" placeholder="Write a short message"></textarea>
-          </div>
-        </div>
 
-        <div class="apply-foot">
-          <button type="submit" class="btn btn-sm btn-apply">Submit</button>
-        </div>
-
-      </form>
-    </dialog>
-
-    <!-- Apply modal 10: Social Media Assistant -->
-    <dialog class="apply-dialog tone-online" id="applyModal-10" aria-labelledby="applyTitle-10">
-      <form method="dialog">
-
-        <div class="apply-head">
-          <div class="company-logo logo-pink">PP</div>
-          <div class="flex-grow-1">
-            <div class="company">PixelPost</div>
+          <div class="apply-info">
             <h3 class="job-title" id="applyTitle-10">Social Media Assistant</h3>
-          </div>
-          <button type="button" class="apply-close" data-bs-dismiss="dialog" aria-label="Close">&times;</button>
-        </div>
+            <p class="apply-company">PixelPost</p>
 
-        <div class="apply-body">
-          <div class="tags mb-4">
-            <span class="tag">$100–180 / month</span>
-            <span class="tag">Work from anywhere · Remote</span>
-            <span class="tag">Flexible</span>
-            <span class="tag">Apply by 18 Dec 2026</span>
-          </div>
+            <ul class="apply-chips">
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $120–180 / month</li>
+              <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 15 hrs/week · Flexible</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Work from anywhere</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> Remote</li>
+            </ul>
 
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="name-10">Full name</label>
-            <input type="text" class="form-control" id="name-10" placeholder="Your full name" required>
+            <p class="apply-dates">Closing date <strong>18 Dec 2026</strong></p>
           </div>
-          <div class="row g-3 mb-3">
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="email-10">Email</label>
-              <input type="email" class="form-control" id="email-10" placeholder="you@email.com" required>
+        </section>
+
+        <section class="apply-form" id="apply-fields-10" aria-labelledby="applyFormTitle-10">
+          <h4 class="apply-form-title" id="applyFormTitle-10">Your application</h4>
+          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+
+          <div class="apply-fields">
+            <div>
+              <label class="form-label req" for="name-10">Full name</label>
+              <input type="text" class="form-control" id="name-10" name="Full name" placeholder="Your full name"
+                autocomplete="name" required>
             </div>
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="phone-10">Phone</label>
-              <input type="tel" class="form-control" id="phone-10" placeholder="012 345 678" required>
+            <div>
+              <label class="form-label req" for="email-10">Email</label>
+              <input type="email" class="form-control" id="email-10" name="Email" placeholder="you@email.com"
+                autocomplete="email" required>
+            </div>
+            <div>
+              <label class="form-label req" for="phone-10">Phone</label>
+              <input type="tel" class="form-control" id="phone-10" name="Phone" placeholder="012 345 678"
+                autocomplete="tel" required>
+            </div>
+            <div>
+              <label class="form-label" for="avail-10">Available days &amp; hours</label>
+              <input type="text" class="form-control" id="avail-10" name="Availability"
+                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+            </div>
+            <div class="wide">
+              <label class="form-label" for="cv-10">Upload your CV</label>
+              <input type="file" class="form-control cv-file" id="cv-10" name="CV file"
+                accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                aria-describedby="cvHint-10">
+              <small class="field-hint" id="cvHint-10">PDF, DOC or DOCX file.</small>
+            </div>
+            <div class="wide">
+              <label class="form-label" for="msg-10">Why do you want this part-time job?</label>
+              <textarea class="form-control" id="msg-10" name="Message" rows="3"
+                placeholder="Write a short message"></textarea>
             </div>
           </div>
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="avail-10">Available days &amp; hours</label>
-            <input type="text" class="form-control" id="avail-10" placeholder="e.g. Mon–Fri after 5 PM, weekends">
+        </section>
+
+      </div>
+
+      <div class="apply-foot">
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
+        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Apply dialog 11: Data Entry Clerk -->
+  <dialog class="apply-dialog tone-online" id="applyModal-11" aria-labelledby="applyTitle-11" style="--job-img: url('https://images.pexels.com/photos/5334179/pexels-photo-5334179.jpeg?auto=compress&cs=tinysrgb&w=900');">
+    <form method="dialog">
+      <button type="submit" class="apply-close" formnovalidate aria-label="Close">&times;</button>
+
+      <div class="apply-scroll">
+
+        <section class="apply-top">
+          <div class="apply-cover">
+            <i class="fa-solid fa-keyboard" aria-hidden="true"></i>
+            <div class="company-logo" aria-hidden="true"></div>
+            <span class="cover-pill"><i class="fa-solid fa-keyboard" aria-hidden="true"></i> Online &amp; Admin</span>
           </div>
-          <div class="mb-1">
-            <label class="form-label small fw-bold" for="msg-10">Tell us about yourself</label>
-            <textarea class="form-control" id="msg-10" rows="3" placeholder="Write a short message"></textarea>
-          </div>
-        </div>
 
-        <div class="apply-foot">
-          <button type="submit" class="btn btn-sm btn-apply">Submit</button>
-        </div>
-
-      </form>
-    </dialog>
-
-    <!-- Apply modal 11: Data Entry Clerk -->
-    <dialog class="apply-dialog tone-online" id="applyModal-11" aria-labelledby="applyTitle-11">
-      <form method="dialog">
-
-        <div class="apply-head">
-          <div class="company-logo logo-teal">OL</div>
-          <div class="flex-grow-1">
-            <div class="company">OfficeLink</div>
+          <div class="apply-info">
             <h3 class="job-title" id="applyTitle-11">Data Entry Clerk</h3>
-          </div>
-          <button type="button" class="apply-close" data-bs-dismiss="dialog" aria-label="Close">&times;</button>
-        </div>
+            <p class="apply-company">OfficeLink</p>
 
-        <div class="apply-body">
-          <div class="tags mb-4">
-            <span class="tag">$120–190 / month</span>
-            <span class="tag">Phnom Penh · On-site</span>
-            <span class="tag">Afternoons</span>
-            <span class="tag">Apply by 22 Nov 2026</span>
-          </div>
+            <ul class="apply-chips">
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $100–160 / month</li>
+              <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 20 hrs/week · Afternoons</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Phnom Penh</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+            </ul>
 
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="name-11">Full name</label>
-            <input type="text" class="form-control" id="name-11" placeholder="Your full name" required>
+            <p class="apply-dates">Closing date <strong>22 Nov 2026</strong></p>
           </div>
-          <div class="row g-3 mb-3">
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="email-11">Email</label>
-              <input type="email" class="form-control" id="email-11" placeholder="you@email.com" required>
+        </section>
+
+        <section class="apply-form" id="apply-fields-11" aria-labelledby="applyFormTitle-11">
+          <h4 class="apply-form-title" id="applyFormTitle-11">Your application</h4>
+          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+
+          <div class="apply-fields">
+            <div>
+              <label class="form-label req" for="name-11">Full name</label>
+              <input type="text" class="form-control" id="name-11" name="Full name" placeholder="Your full name"
+                autocomplete="name" required>
             </div>
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="phone-11">Phone</label>
-              <input type="tel" class="form-control" id="phone-11" placeholder="012 345 678" required>
+            <div>
+              <label class="form-label req" for="email-11">Email</label>
+              <input type="email" class="form-control" id="email-11" name="Email" placeholder="you@email.com"
+                autocomplete="email" required>
+            </div>
+            <div>
+              <label class="form-label req" for="phone-11">Phone</label>
+              <input type="tel" class="form-control" id="phone-11" name="Phone" placeholder="012 345 678"
+                autocomplete="tel" required>
+            </div>
+            <div>
+              <label class="form-label" for="avail-11">Available days &amp; hours</label>
+              <input type="text" class="form-control" id="avail-11" name="Availability"
+                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+            </div>
+            <div class="wide">
+              <label class="form-label" for="cv-11">Upload your CV</label>
+              <input type="file" class="form-control cv-file" id="cv-11" name="CV file"
+                accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                aria-describedby="cvHint-11">
+              <small class="field-hint" id="cvHint-11">PDF, DOC or DOCX file.</small>
+            </div>
+            <div class="wide">
+              <label class="form-label" for="msg-11">Why do you want this part-time job?</label>
+              <textarea class="form-control" id="msg-11" name="Message" rows="3"
+                placeholder="Write a short message"></textarea>
             </div>
           </div>
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="avail-11">Available days &amp; hours</label>
-            <input type="text" class="form-control" id="avail-11" placeholder="e.g. Mon–Fri after 5 PM, weekends">
+        </section>
+
+      </div>
+
+      <div class="apply-foot">
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
+        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Apply dialog 12: Customer Support (Chat) -->
+  <dialog class="apply-dialog tone-online" id="applyModal-12" aria-labelledby="applyTitle-12" style="--job-img: url('https://images.pexels.com/photos/7682103/pexels-photo-7682103.jpeg?auto=compress&cs=tinysrgb&w=900');">
+    <form method="dialog">
+      <button type="submit" class="apply-close" formnovalidate aria-label="Close">&times;</button>
+
+      <div class="apply-scroll">
+
+        <section class="apply-top">
+          <div class="apply-cover">
+            <i class="fa-solid fa-headset" aria-hidden="true"></i>
+            <div class="company-logo" aria-hidden="true"></div>
+            <span class="cover-pill"><i class="fa-solid fa-headset" aria-hidden="true"></i> Online &amp; Admin</span>
           </div>
-          <div class="mb-1">
-            <label class="form-label small fw-bold" for="msg-11">Tell us about yourself</label>
-            <textarea class="form-control" id="msg-11" rows="3" placeholder="Write a short message"></textarea>
-          </div>
-        </div>
 
-        <div class="apply-foot">
-          <button type="submit" class="btn btn-sm btn-apply">Submit</button>
-        </div>
-
-      </form>
-    </dialog>
-
-    <!-- Apply modal 12: Customer Support (Chat) -->
-    <dialog class="apply-dialog tone-online" id="applyModal-12" aria-labelledby="applyTitle-12">
-      <form method="dialog">
-
-        <div class="apply-head">
-          <div class="company-logo logo-purple">CN</div>
-          <div class="flex-grow-1">
-            <div class="company">ChatNow KH</div>
+          <div class="apply-info">
             <h3 class="job-title" id="applyTitle-12">Customer Support (Chat)</h3>
+            <p class="apply-company">ChatNow KH</p>
+
+            <ul class="apply-chips">
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $120–180 / month</li>
+              <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 20 hrs/week · Evening shifts</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Work from anywhere</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> Remote</li>
+            </ul>
+
+            <p class="apply-dates">Closing date <strong>8 Dec 2026</strong></p>
           </div>
-          <button type="button" class="apply-close" data-bs-dismiss="dialog" aria-label="Close">&times;</button>
+        </section>
+
+        <section class="apply-form" id="apply-fields-12" aria-labelledby="applyFormTitle-12">
+          <h4 class="apply-form-title" id="applyFormTitle-12">Your application</h4>
+          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+
+          <div class="apply-fields">
+            <div>
+              <label class="form-label req" for="name-12">Full name</label>
+              <input type="text" class="form-control" id="name-12" name="Full name" placeholder="Your full name"
+                autocomplete="name" required>
+            </div>
+            <div>
+              <label class="form-label req" for="email-12">Email</label>
+              <input type="email" class="form-control" id="email-12" name="Email" placeholder="you@email.com"
+                autocomplete="email" required>
+            </div>
+            <div>
+              <label class="form-label req" for="phone-12">Phone</label>
+              <input type="tel" class="form-control" id="phone-12" name="Phone" placeholder="012 345 678"
+                autocomplete="tel" required>
+            </div>
+            <div>
+              <label class="form-label" for="avail-12">Available days &amp; hours</label>
+              <input type="text" class="form-control" id="avail-12" name="Availability"
+                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+            </div>
+            <div class="wide">
+              <label class="form-label" for="cv-12">Upload your CV</label>
+              <input type="file" class="form-control cv-file" id="cv-12" name="CV file"
+                accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
+                aria-describedby="cvHint-12">
+              <small class="field-hint" id="cvHint-12">PDF, DOC or DOCX file.</small>
+            </div>
+            <div class="wide">
+              <label class="form-label" for="msg-12">Why do you want this part-time job?</label>
+              <textarea class="form-control" id="msg-12" name="Message" rows="3"
+                placeholder="Write a short message"></textarea>
+            </div>
+          </div>
+        </section>
+
+      </div>
+
+      <div class="apply-foot">
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
+        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Footer -->
+  <footer class="pt-12 pb-7">
+    <div class="container">
+      <div class="row g-7">
+        <!-- Brand Info -->
+        <div class="lg:col-4">
+          <a class="navbar-brand d-flex align-items-center cb-text-white mb-5" href="Home-Page.html">
+            <img src="assets/img/logo 3.png" alt="CareerBridge" class="logo">
+          </a>
+          <p class="small cb-text-white mb-5 text-footer">
+            CareerBridge គឺជាវេទិការស្វែងរកការងារ និងអាហារូបករណ៍ឥតគិតថ្លៃ
+            រចនាឡើងយ៉ាងពិសេសសម្រាប់សិស្ស-និស្សិត និងអ្នកទើបបញ្ចប់ការសិក្សានៅកម្ពុជា។
+          </p>
+          <div class="d-flex gap-5">
+            <a href="#" class="cb-text-white" aria-label="Facebook"><i class="fa-brands fa-facebook fs-lg"></i></a>
+            <a href="#" class="cb-text-white" aria-label="Telegram"><i class="fa-brands fa-telegram fs-lg"></i></a>
+          </div>
         </div>
 
-        <div class="apply-body">
-          <div class="tags mb-4">
-            <span class="tag">$130–200 / month</span>
-            <span class="tag">Work from anywhere · Remote</span>
-            <span class="tag">Evening shifts</span>
-            <span class="tag">Apply by 8 Dec 2026</span>
-          </div>
-
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="name-12">Full name</label>
-            <input type="text" class="form-control" id="name-12" placeholder="Your full name" required>
-          </div>
-          <div class="row g-3 mb-3">
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="email-12">Email</label>
-              <input type="email" class="form-control" id="email-12" placeholder="you@email.com" required>
-            </div>
-            <div class="md:col-6">
-              <label class="form-label small fw-bold" for="phone-12">Phone</label>
-              <input type="tel" class="form-control" id="phone-12" placeholder="012 345 678" required>
-            </div>
-          </div>
-          <div class="mb-3">
-            <label class="form-label small fw-bold" for="avail-12">Available days &amp; hours</label>
-            <input type="text" class="form-control" id="avail-12" placeholder="e.g. Mon–Fri after 5 PM, weekends">
-          </div>
-          <div class="mb-1">
-            <label class="form-label small fw-bold" for="msg-12">Tell us about yourself</label>
-            <textarea class="form-control" id="msg-12" rows="3" placeholder="Write a short message"></textarea>
-          </div>
+        <!-- Quick Links -->
+        <div class="col-6 lg:col-2">
+          <h5>តំណភ្ជាប់រហ័ស</h5>
+          <ul class="list-unstyled">
+            <li class="mb-3"><a href="Home-Page.html">ទំព័រដើម</a></li>
+            <li class="mb-3"><a href="Home-Page.html#featured-section">ស្វែងរកការងារ</a></li>
+            <li class="mb-3"><a href="schorlarship.html">អាហារូបករណ៍</a></li>
+            <li class="mb-3"><a href="Cv-Cover-letter.html">ធនធាន CV</a></li>
+            <li class="mb-3"><a href="about.html">អំពីយើង</a></li>
+          </ul>
         </div>
 
-        <div class="apply-foot">
-          <button type="submit" class="btn btn-sm btn-apply">Submit</button>
+        <!-- Categories Links -->
+        <div class="col-6 lg:col-2">
+          <h5>ប្រភេទការងារ</h5>
+          <ul class="list-unstyled">
+            <li class="mb-3"><a href="Internship.html">Internships</a></li>
+            <li class="mb-3"><a href="part-time.html">Part-Time Jobs</a></li>
+            <li class="mb-3"><a href="full-time.html">Full-Time Jobs</a></li>
+            <li class="mb-3"><a href="international.html">អាហារូបករណ៍ក្រៅប្រទេស</a></li>
+          </ul>
         </div>
 
-      </form>
-    </dialog>
-
- <!-- footer -->
-    <footer class="pt-12 pb-7">
-        <div class="container">
-            <div class="row g-7">
-                <!-- Brand Info -->
-                <div class="lg:col-4">
-                    <a class="navbar-brand d-flex align-items-center cb-text-white mb-5" href="#">
-                        <img src="assets/img/logo 3.png" alt="CareerBridge" class="logo">
-                    </a>
-                    <p class="small cb-text-white mb-5 text-footer">
-                        CareerBridge គឺជាវេទិការស្វែងរកការងារ និងអាហារូបករណ៍ឥតគិតថ្លៃ
-                        រចនាឡើងយ៉ាងពិសេសសម្រាប់សិស្ស-និស្សិត និងអ្នកទើបបញ្ចប់ការសិក្សានៅកម្ពុជា។
-                    </p>
-                    <div class="d-flex gap-5">
-                        <a href="#" class="cb-text-white" aria-label="Facebook"><i class="fa-brands fa-facebook fs-lg"></i></a>
-                        <a href="#" class="cb-text-white" aria-label="Telegram"><i class="fa-brands fa-telegram fs-lg"></i></a>
-                    </div>
-                </div>
-
-                <!-- Quick Links -->
-                <div class="col-6 lg:col-2">
-                    <h5>តំណភ្ជាប់រហ័ស</h5>
-                    <ul class="list-unstyled">
-                        <li class="mb-3"><a href="#">ទំព័រដើម</a></li>
-                        <li class="mb-3"><a href="#featured-section">ស្វែងរកការងារ</a></li>
-                        <li class="mb-3"><a href="#featured-section">អាហារូបករណ៍</a></li>
-                        <li class="mb-3"><a href="#resources-section">ធនធាន CV</a></li>
-                    </ul>
-                </div>
-
-                <!-- Categories Links -->
-                <div class="col-6 lg:col-2">
-                    <h5>ប្រភេទការងារ</h5>
-                    <ul class="list-unstyled">
-                        <li class="mb-3"><a href="#">Internships</a></li>
-                        <li class="mb-3"><a href="#">Part-Time Jobs</a></li>
-                        <li class="mb-3"><a href="#">Full-Time Jobs</a></li>
-                        <li class="mb-3"><a href="#">អាហារូបករណ៍ក្រៅប្រទេស</a></li>
-                    </ul>
-                </div>
-
-                <!-- Academic Assignment Credit -->
-                <div class="lg:col-4">
-                    <h5>ទំនាក់ទំនង</h5>
-                    <p class="small cb-text-white-75 mb-3">
-                        <i class="fa-solid fa-location-dot"></i>
-                        <strong>#42 ផ្លូវ 606 សង្កាត់បឹងកក់ ២ ខណ្ឌទួលគោក រាជធានីភ្នំពេញ, Phnom Penh, Cambodia</strong>
-                    </p>
-                    <p class="small cb-text-white-75 mb-3">
-                        <i class="fa-solid fa-phone"></i>
-                        <strong>+123 12345678</strong>
-                    </p>
-                    <p class="small cb-text-white-75 mb-3">
-                        <i class="fa-solid fa-envelope"></i>
-                        <strong>Email : CareerBridge@gmail.com</strong>
-                    </p>
-                </div>
-            </div>
-
-            <!-- Bottom Copyright -->
-            <div class="footer-bottom text-center small">
-                <p class="mb-0">&copy; ២០២៦ CareerBridge KH. រក្សាសិទ្ធិគ្រប់យ៉ាងដោយ រៀបចំឡើងសម្រាប់និស្សិតកម្ពុជាដែលទើបបញ្ចប់ការសិក្សា។</p>
-            </div>
+        <!-- Academic Assignment Credit -->
+        <div class="lg:col-4">
+          <h5>ទំនាក់ទំនង</h5>
+          <p class="small cb-text-white-75 mb-3">
+            <i class="fa-solid fa-location-dot"></i>
+            <strong>#42 ផ្លូវ 606 សង្កាត់បឹងកក់ ២ ខណ្ឌទួលគោក រាជធានីភ្នំពេញ, Phnom Penh, Cambodia</strong>
+          </p>
+          <p class="small cb-text-white-75 mb-3">
+            <i class="fa-solid fa-phone"></i>
+            <strong>+123 12345678</strong>
+          </p>
+          <p class="small cb-text-white-75 mb-3">
+            <i class="fa-solid fa-envelope"></i>
+            <strong>Email : CareerBridge@gmail.com</strong>
+          </p>
         </div>
-    </footer>
+      </div>
 
+      <!-- Bottom Copyright -->
+      <div class="footer-bottom text-center small">
+        <p class="mb-0">&copy; ២០២៦ CareerBridge KH. រក្សាសិទ្ធិគ្រប់យ៉ាងដោយ
+          រៀបចំឡើងសម្រាប់និស្សិតកម្ពុជាដែលទើបបញ្ចប់ការសិក្សា។</p>
+      </div>
+    </div>
+  </footer>
 
-    <script type="module">
-        import * as bootstrap from './assets/vendor/bootstrap/js/bootstrap.bundle.js';
-        window.bootstrap = bootstrap;
-    </script>
+  <!-- Logout confirmation -->
+  <dialog class="dialog rounded-6 border-0" id="logoutDialog" data-bs-theme="light">
+    <div class="dialog-body p-7 text-center">
+      <div class="mb-4" style="font-size:2.6rem;color:#dc3545"><i class="fa-solid fa-right-from-bracket"></i></div>
+      <h4 class="fw-bold mb-3">តើអ្នកប្រាកដថាចង់ចាកចេញមែនទេ?</h4>
+      <p class="fg-secondary small mb-7">អ្នកនឹងត្រូវចូលប្រើប្រាស់ម្តងទៀត ដើម្បីបន្តប្រើគណនីរបស់អ្នក។</p>
+      <div class="d-flex gap-3 justify-content-center">
+        <button type="button" class="btn-outline theme-secondary rounded-5 py-3 px-6 fw-bold"
+          data-bs-dismiss="dialog">បោះបង់</button>
+        <button type="button" class="btn-solid theme-danger rounded-5 py-3 px-6 fw-bold" data-bs-toggle="dialog"
+          data-bs-target="#logoutSuccessDialog" data-bs-dismiss="dialog">ចាកចេញ</button>
+      </div>
+    </div>
+  </dialog>
 
-    <script src="assets/vendor/Bootstrap/js/bootstrap.bundle.js"></script>
+  <!-- Logout success -->
+  <dialog class="dialog rounded-6 border-0" id="logoutSuccessDialog" data-bs-theme="light">
+    <div class="dialog-body p-7 text-center">
+      <div class="mb-4 text-success" style="font-size:3rem"><i class="fa-solid fa-circle-check"></i></div>
+      <h4 class="fw-bold mb-3">ចាកចេញបានជោគជ័យ!</h4>
+      <p class="fg-secondary small mb-7">អ្នកបានចាកចេញពីគណនីរបស់អ្នករួចរាល់។ ជួបគ្នាម្តងទៀត!</p>
+      <a href="index.html" class="btn-solid theme-primary rounded-5 py-3 px-6 fw-bold"
+        style="text-decoration:none">ទៅទំព័រដើម</a>
+    </div>
+  </dialog>
+
+  <script type="module">
+    import * as bootstrap from './assets/vendor/bootstrap/js/bootstrap.bundle.js';
+    window.bootstrap = bootstrap;
+  </script>
 </body>
+
+
 </html>

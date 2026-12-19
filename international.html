@@ -9,11 +9,41 @@
     <link rel="stylesheet" href="assets/vendor/Bootstrap/css/bootstrap.min.css">
     <link rel="stylesheet" href="assets/css/phallyka.css">
     <link rel="stylesheet" href="assets/css/navbar-footer.css">
+    <link rel="stylesheet" href="assets/css/hover.css">
+    <style>
+        /* ===== Scroll animations (content only: no navbar / footer) ===== */
+        [data-anim] {
+            opacity: 0;
+            transition: opacity .7s ease, transform .7s ease;
+            transition-delay: var(--anim-delay, 0s);
+            will-change: opacity, transform;
+        }
+
+        [data-anim="fade-up"]    { transform: translateY(40px); }
+        [data-anim="fade-down"]  { transform: translateY(-40px); }
+        [data-anim="fade-left"]  { transform: translateX(-40px); }
+        [data-anim="fade-right"] { transform: translateX(40px); }
+        [data-anim="zoom-in"]    { transform: scale(.92); }
+
+        [data-anim].in-view {
+            opacity: 1;
+            transform: none;
+        }
+
+        /* Respect users who turn off motion */
+        @media (prefers-reduced-motion: reduce) {
+            [data-anim] {
+                opacity: 1;
+                transform: none;
+                transition: none;
+            }
+        }
+    </style>
 </head>
 
 <body>
 
-    <!-- Top Announcement Bar -->
+       <!-- Top Announcement Bar -->
     <div class="top-bar py-3">
         <div class="container d-flex justify-content-between align-items-center">
             <div>
@@ -26,11 +56,11 @@
         </div>
     </div>
 
-    <!-- Main Navigation Bar -->
+   <!-- Main Navigation Bar -->
     <nav class="navbar lg:navbar-expand sticky-top border-bottom">
         <div class="container">
             <!-- Brand Logo -->
-            <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <a class="navbar-brand d-flex align-items-center" href="Home-Page.html">
                 <img class="logo" src="assets/img/Logo head.png" alt="CareerBridge">
             </a>
 
@@ -53,12 +83,12 @@
                     <ul class="navbar-nav m-auto lg:mb-0 mb-3 lg:align-items-center ">
 
                         <li class="nav-item">
-                            <a class="nav-link " aria-current="page" href="Home-Page.html">ទំព័រដើម</a>
+                            <a class="nav-link hvr-underline-from-center" aria-current="page" href="Home-Page.html">ទំព័រដើម</a>
                         </li>
 
                         <!-- Jobs Menu -->
                         <li class="nav-item">
-                            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu" aria-expanded="false">
                                 ការងារ (Jobs) <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
@@ -75,14 +105,13 @@
                         </li>
 
                         <!-- Scholarships Menu -->
-                        <li class="nav-item">
-                            <button class="nav-link active" type="button" data-bs-toggle="menu" aria-expanded="false">
+                        <li class="nav-item ">
+                            <button class="nav-link  active" type="button" data-bs-toggle="menu" aria-expanded="false">
                                 អាហារូបករណ៍ <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
                                 <a class="menu-item" href="schorlarship.html">
-                                    <i class="fa-solid fa-graduation-cap me-3 fg-warning"></i>អាហារូបករណ៍ទូទៅ (All
-                                    Scholarships)</a>
+                                    <i class="fa-solid fa-graduation-cap me-3 fg-warning"></i>អាហារូបករណ៍ទូទៅ (All Scholarships)</a>
                                 <a class="menu-item" href="local.html"><i
                                         class="fa-solid fa-flag me-3 fg-danger"></i>អាហារូបករណ៍ក្នុងប្រទេស
                                     (Local)</a>
@@ -93,31 +122,29 @@
                             </div>
                         </li>
 
-
                         <!-- Career Resources Menu -->
                         <li class="nav-item">
-                            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu" aria-expanded="false">
                                 ឯកសារផ្សេងៗ <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
-                                <a class="menu-item" href="Cv-Cover-Letter.html"><i
-                                        class="fa-solid fa-file-lines me-3 fg-primary"></i>គន្លឹះសរសេរ CV & Cover
-                                    Letter</a>
-                                <a class="menu-item" href="CV-Templates.html"><i
+                                <a class="menu-item" href="Cv-Cover-letter.html"><i
+                                        class="fa-solid fa-file-lines me-3 fg-primary"></i>គន្លឹះសរសេរ CV & ពាក្យការងារ</a>
+                                <a class="menu-item" href="Cv-Cover-letter.html"><i
                                         class="fa-solid fa-download me-3 fg-success"></i>ទាញយក CV Templates
                                     ឥតគិតថ្លៃ</a>
-                                <a class="menu-item" href="Job-Interview-Tips.html"><i
+                                <a class="menu-item" href="Interview-Tips.html"><i
                                         class="fa-solid fa-comments me-3 fg-warning"></i>គន្លឹះសម្ភាសន៍ការងារ</a>
 
                             </div>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link" href="Contact.html">ទំនាក់ទំនង</a>
+                            <a class="nav-link hvr-underline-from-center" href="contact.html">ទំនាក់ទំនង</a>
                         </li>
+
                         <li class="nav-item">
-                            <a class="nav-link hvr-underline-from-center " aria-current="page"
-                                href="about.html">អំពីយើង</a>
+                            <a class="nav-link hvr-underline-from-center" href="about.html">អំពីយើង</a>
                         </li>
                     </ul>
 
@@ -183,7 +210,7 @@
                                             </p>
                                         </div>
                                     </a>
-                                    <!-- Alert 3: Deadline Alert -->
+                                     <!-- Alert 3: Deadline Alert -->
                                     <a class="menu-item p-5 unread d-flex align-items-start gap-5" href="#">
                                         <div
                                             class="noti-icon bg-subtle-warning fg-emphasis-warning rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
@@ -203,7 +230,7 @@
                                 </div>
 
                                 <div class="noti-footer text-center p-3 bg-1 border-top">
-                                    <a href="applications.html"
+                                    <a href="Profile.html"
                                         class="fg-primary fw-semibold text-decoration-none small">
                                         មើលប្រវត្តិដាក់ពាក្យទាំងអស់ <i class="fa-solid fa-arrow-right ms-1"></i>
                                     </a>
@@ -221,91 +248,84 @@
                             </button>
                             <!-- User list Menu  -->
                             <div class="menu user-menu shadow-lg" aria-labelledby="userDropdown">
-                                <a class="menu-item" href="#"><i
+                                <a class="menu-item" href="Profile.html"><i
                                         class="fa-regular fa-user me-3 fg-primary"></i>ព័ត៌មានផ្ទាល់ខ្លួន</a>
-                                <a class="menu-item" href="#"><i
+                                <a class="menu-item" href="settings.html"><i
                                         class="fa-solid fa-gear me-3 fg-secondary"></i>ការកំណត់</a>
+                                <a class="menu-item" href="Home-Page-dark.html" data-theme-toggle><i class="fa-solid fa-moon me-3 fg-secondary"></i><span>ងងឹត (Dark mode)</span></a>
                                 <hr class="menu-divider">
-                                <a class="menu-item" href="#"><i
-                                        class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
+                                <a class="menu-item" href="#" data-bs-toggle="dialog" data-bs-target="#logoutDialog">
+                                <i  class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
                             </div>
                         </div>
 
-                        <!-- Auth Action Buttons -->
-                        <!-- <div class="d-flex align-items-center gap-3">
-
-                        </div> -->
                     </div>
                 </div>
             </dialog>
         </div>
     </nav>
 
-   <header class="sch-hero-inter">
-    <div class="blur"></div>
-    <div class="container" style="max-width: 1040px;">
-        <!-- Top Row -->
-        <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-3 mb-md-4">
-            <span class="cb-eyebrow">
-                <i class="fa-solid text-light fa-globe"></i> អាហារូបករណ៍អន្តរជាតិ
-            </span>
+    <header class="sch-hero-inter">
+        <div class="blur"></div>
+        <div class="container" style="max-width: 1040px;">
+            <!-- Top Row -->
+            <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-3 mb-md-4"
+                data-anim="fade-down">
+                <span class="cb-eyebrow">
+                    <i class="fa-solid text-light fa-globe"></i> អាហារូបករណ៍អន្តរជាតិ
+                </span>
+            </div>
+
+            <!-- Headline & Subtitle -->
+            <div class="mb-4" style="max-width: 720px; --anim-delay:.1s;" data-anim="fade-up">
+                <h1 class="fw-bold mb-3 text-white cb-hero-title">ពង្រីកពិភពសិក្សារបស់អ្នកទៅកាន់អន្តរជាតិ</h1>
+                <p class="mb-0 cb-hero-subtitle">
+                    ស្វែងរកឱកាសទៅសិក្សានៅក្រៅប្រទេស និងទទួលបានបទពិសោធន៍ថ្មីៗពីជុំវិញពិភពលោក។
+                </p>
+            </div>
+
+            <!-- Metrics Grid: 2 per row on phones, 4 per row from tablet up -->
+            <div class="row g-2 g-md-3">
+                <div class="col-3 col-md-12 col-lg-4" data-anim="zoom-in" style="--anim-delay:.15s">
+                    <div class="cb-metric-card btn-cb-back h-100">
+                        <div class="cb-metric-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <div class="cb-metric-number">៥០+</div>
+                        <div class="cb-metric-label">កម្មវិធីបើកទទួលពាក្យ</div>
+                    </div>
+                </div>
+
+                <div class="col-3 col-md-12 col-lg-4" data-anim="zoom-in" style="--anim-delay:.25s">
+                    <div class="cb-metric-card btn-cb-back h-100">
+                        <div class="cb-metric-icon"><i class="fa-solid fa-award"></i></div>
+                        <div class="cb-metric-number">១០០%</div>
+                        <div class="cb-metric-label">អាហារូបករណ៍ពេញថ្លៃ</div>
+                    </div>
+                </div>
+
+                <div class="col-3 col-md-12 col-lg-4" data-anim="zoom-in" style="--anim-delay:.35s">
+                    <div class="cb-metric-card btn-cb-back h-100">
+                        <div class="cb-metric-icon"><i class="fa-solid fa-earth-asia"></i></div>
+                        <div class="cb-metric-number">១៥+</div>
+                        <div class="cb-metric-label">ប្រទេសដៃគូអន្តរជាតិ</div>
+                    </div>
+                </div>
+
+                <div class="col-3 col-md-12 col-lg-4" data-anim="zoom-in" style="--anim-delay:.45s">
+                    <div class="cb-metric-card is-green btn-cb-back h-100">
+                        <div class="cb-metric-icon"><i class="fa-solid fa-comments"></i></div>
+                        <div class="cb-metric-number green">ឥតគិតថ្លៃ</div>
+                        <div class="cb-metric-label">ការប្រឹក្សា &amp; ឯកសារ</div>
+                    </div>
+                </div>
+            </div>
+
+            <a href="schorlarship.html#choose"
+                class="btn-solid rounded-pill mt-4 mt-md-5 d-block d-sm-inline-block text-center"
+                data-anim="fade-up" style="--anim-delay:.5s">
+                <i class="fa-solid fa-arrow-left me-2"></i>ត្រឡប់ទៅជ្រើសរើស
+            </a>
         </div>
-
-        <!-- Headline & Subtitle -->
-        <div class="mb-4" style="max-width: 720px;">
-            <h1 class="fw-bold mb-3 text-white cb-hero-title">ពង្រីកពិភពសិក្សារបស់អ្នកទៅកាន់អន្តរជាតិ</h1>
-            <p class="mb-0 cb-hero-subtitle">
-                ស្វែងរកឱកាសទៅសិក្សានៅក្រៅប្រទេស និងទទួលបានបទពិសោធន៍ថ្មីៗពីជុំវិញពិភពលោក។
-            </p>
-        </div>
-
-        <!-- Metrics Grid: 2 per row on phones, 4 per row from tablet up -->
-        <div class="row g-2 g-md-3">
-            <div class="col-3 col-md-12 col-lg-4">
-                <div class="cb-metric-card btn-cb-back h-100">
-                    <div class="cb-metric-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-                    <div class="cb-metric-number">៥០+</div>
-                    <div class="cb-metric-label">កម្មវិធីបើកទទួលពាក្យ</div>
-                </div>
-            </div>
-
-            <div class="col-3 col-md-12 col-lg-4">
-                <div class="cb-metric-card btn-cb-back h-100">
-                    <div class="cb-metric-icon"><i class="fa-solid fa-award"></i></div>
-                    <div class="cb-metric-number">១០០%</div>
-                    <div class="cb-metric-label">អាហារូបករណ៍ពេញថ្លៃ</div>
-                </div>
-            </div>
-
-            <div class="col-3 col-md-12 col-lg-4">
-                <div class="cb-metric-card btn-cb-back h-100">
-                    <div class="cb-metric-icon"><i class="fa-solid fa-earth-asia"></i></div>
-                    <div class="cb-metric-number">១៥+</div>
-                    <div class="cb-metric-label">ប្រទេសដៃគូអន្តរជាតិ</div>
-                </div>
-            </div>
-
-            <div class="col-3 col-md-12 col-lg-4">
-                <div class="cb-metric-card is-green btn-cb-back h-100">
-                    <div class="cb-metric-icon"><i class="fa-solid fa-comments"></i></div>
-                    <div class="cb-metric-number green">ឥតគិតថ្លៃ</div>
-                    <div class="cb-metric-label">ការប្រឹក្សា &amp; ឯកសារ</div>
-                </div>
-            </div>
-        </div>
-
-        <a href="schorlarship.html#choose"
-           class="btn-solid rounded-pill mt-4 mt-md-5 d-block d-sm-inline-block text-center">
-            <i class="fa-solid fa-arrow-left me-2"></i>ត្រឡប់ទៅជ្រើសរើស
-        </a>
-    </div>
-</header>
-
-
-
     </header>
-
-
 
     <main class="section">
         <div class="container">
@@ -313,8 +333,8 @@
             <!-- MAJOR FILTER SECTION -->
             <section class="major-section">
 
-                <h2 class="major-title">ស្វែងរកអាហារូបករណ៍តាមជំនាញ</h2>
-                <p class="major-description">
+                <h2 class="major-title" data-anim="fade-up">ស្វែងរកអាហារូបករណ៍តាមជំនាញ</h2>
+                <p class="major-description" data-anim="fade-up" style="--anim-delay:.1s">
                     ជ្រើសរើសជំនាញដែលអ្នកចាប់អារម្មណ៍ ដើម្បីមើលអាហារូបករណ៍
                 </p>
 
@@ -333,7 +353,7 @@
                     <input type="radio" name="major" id="major-architecture">
 
                     <!-- FILTER BUTTONS -->
-                    <div class="major-filter-options">
+                    <div class="major-filter-options" data-anim="fade-up" style="--anim-delay:.15s">
                         <label for="major-all">ទាំងអស់</label>
                         <label for="major-it">ព័ត៌មានវិទ្យា</label>
                         <label for="major-business">ពាណិជ្ជកម្ម</label>
@@ -350,7 +370,7 @@
 
                         <!-- ========== INFORMATION TECHNOLOGY ========== -->
                         <div class="col-12 col-md-6 col-lg-4 scholarship-item ">
-                            <div class="card scholar-compact h-100">
+                            <div class="card scholar-compact h-100" data-anim="fade-up">
                                 <div class="scholar-banner bn-blue">
                                     <span class="scholar-flag jp"></span>
                                     <span class="scholar-chip">អាហារូបករណ៍អន្តរជាតិ</span>
@@ -384,7 +404,7 @@
                         </div>
 
                         <div class="col-12 col-md-6 col-lg-4 scholarship-item it">
-                            <div class="card scholar-compact h-100">
+                            <div class="card scholar-compact h-100" data-anim="fade-up">
                                 <div class="scholar-banner bn-blue">
                                     <span class="scholar-flag kore"></span>
                                     <span class="scholar-chip">Fully Funded</span>
@@ -418,7 +438,7 @@
 
                         <!-- ========== BUSINESS ========== -->
                         <div class="col-12 col-md-6 col-lg-4 scholarship-item business">
-                            <div class="card scholar-compact h-100">
+                            <div class="card scholar-compact h-100" data-anim="fade-up">
                                 <div class="scholar-banner bn-teal">
                                     <span class="scholar-flag au"></span>
                                     <span class="scholar-chip">អាហារូបករណ៍អន្តរជាតិ</span>
@@ -452,7 +472,7 @@
                         </div>
 
                         <div class="col-12 col-md-6 col-lg-4 scholarship-item business">
-                            <div class="card scholar-compact h-100">
+                            <div class="card scholar-compact h-100" data-anim="fade-up">
                                 <div class="scholar-banner bn-purple">
                                     <span class="scholar-flag ch"></span>
                                     <span class="scholar-chip">អាហារូបករណ៍អន្តរជាតិ</span>
@@ -487,7 +507,7 @@
 
                         <!-- ========== ENGINEERING ========== -->
                         <div class="col-12 col-md-6 col-lg-4 scholarship-item engineering">
-                            <div class="card scholar-compact h-100">
+                            <div class="card scholar-compact h-100" data-anim="fade-up">
                                 <div class="scholar-banner bn-orange">
                                     <span class="scholar-flag gm"></span>
                                     <span class="scholar-chip">អាហារូបករណ៍អន្តរជាតិ</span>
@@ -521,7 +541,7 @@
 
                         <!-- ========== HEALTH ========== -->
                         <div class="col-12 col-md-6 col-lg-4 scholarship-item health">
-                            <div class="card scholar-compact h-100">
+                            <div class="card scholar-compact h-100" data-anim="fade-up">
                                 <div class="scholar-banner bn-red">
                                     <span class="scholar-flag jp"></span>
                                     <span class="scholar-chip">អាហារូបករណ៍អន្តរជាតិ</span>
@@ -556,7 +576,7 @@
 
                         <!-- ========== LAW ========== -->
                         <div class="col-12 col-md-6 col-lg-4 scholarship-item law">
-                            <div class="card scholar-compact h-100">
+                            <div class="card scholar-compact h-100" data-anim="fade-up">
                                 <div class="scholar-banner bn-indigo">
                                     <span class="scholar-flag us"></span>
                                     <span class="scholar-chip">អាហារូបករណ៍អន្តរជាតិ</span>
@@ -591,7 +611,7 @@
 
                         <!-- ========== EDUCATION ========== -->
                         <div class="col-12 col-md-6 col-lg-4 scholarship-item education">
-                            <div class="card scholar-compact h-100">
+                            <div class="card scholar-compact h-100" data-anim="fade-up">
                                 <div class="scholar-banner bn-green">
                                     <span class="scholar-flag eu"></span>
                                     <span class="scholar-chip">អាហារូបករណ៍អន្តរជាតិ</span>
@@ -625,7 +645,7 @@
 
                         <!-- ========== TOURISM ========== -->
                         <div class="col-12 col-md-6 col-lg-4 scholarship-item tourism">
-                            <div class="card scholar-compact h-100">
+                            <div class="card scholar-compact h-100" data-anim="fade-up">
                                 <div class="scholar-banner bn-cyan">
                                     <span class="scholar-flag tr"></span>
                                     <span class="scholar-chip">អាហារូបករណ៍អន្តរជាតិ</span>
@@ -659,7 +679,7 @@
 
                         <!-- ========== AGRICULTURE ========== -->
                         <div class="col-12 col-md-6 col-lg-4 scholarship-item agriculture">
-                            <div class="card scholar-compact h-100">
+                            <div class="card scholar-compact h-100" data-anim="fade-up">
                                 <div class="scholar-banner bn-lime">
                                     <span class="scholar-flag ch"></span>
                                     <span class="scholar-chip">អាហារូបករណ៍អន្តរជាតិ</span>
@@ -693,7 +713,7 @@
 
                         <!-- ========== ARCHITECTURE ========== -->
                         <div class="col-12 col-md-6 col-lg-4 scholarship-item architecture">
-                            <div class="card scholar-compact h-100">
+                            <div class="card scholar-compact h-100" data-anim="fade-up">
                                 <div class="scholar-banner bn-slate">
                                     <span class="scholar-flag jp"></span>
                                     <span class="scholar-chip">អាហារូបករណ៍អន្តរជាតិ</span>
@@ -736,7 +756,7 @@
     <!-- 6. Featured International Opportunities Section -->
     <section class="cb-section border-top">
         <div class="container">
-            <div class="d-flex flex-wrap justify-content-between align-items-end mb-4 gap-3">
+            <div class="d-flex flex-wrap justify-content-between align-items-end mb-4 gap-3" data-anim="fade-up">
                 <div>
                     <span class="cb-badge-pill">INTERNATIONAL OPPORTUNITIES</span>
                     <div class="tittle mb-0 fw-bold">អាហារូបករណ៍អន្តរជាតិលេចធ្លោ</div>
@@ -751,7 +771,7 @@
             <div class="row g-5">
 
                 <!-- Card 1 -->
-                <div class="col-4">
+                <div class="col-4" data-anim="fade-up">
                     <div class="cb-opp-card flex-column flex-md-row text-center text-md-start">
                         <div class="d-flex align-items-center gap-4">
                             <div class="bg-light border p-3 japan"></div>
@@ -784,7 +804,7 @@
                 </div>
 
                 <!-- Card 2 -->
-                <div class="col-4">
+                <div class="col-4" data-anim="fade-up" style="--anim-delay:.15s">
                     <div class="cb-opp-card flex-column flex-md-row text-center text-md-start">
                         <div class="d-flex align-items-center gap-4">
                             <div class="bg-light border p-3 korean"></div>
@@ -819,7 +839,7 @@
                 </div>
 
                 <!-- Card 3 -->
-                <div class="col-4">
+                <div class="col-4" data-anim="fade-up" style="--anim-delay:.3s">
                     <div class="cb-opp-card flex-column flex-md-row text-center text-md-start">
                         <div class="d-flex align-items-center gap-3">
                             <div class="bg-light border p-3 Us"></div>
@@ -863,7 +883,7 @@
             <div class="row align-items-center g-5">
 
                 <!-- Left: Accordion -->
-                <div class="col-8">
+                <div class="col-8" data-anim="fade-right">
                     <div class="d-flex flex-wrap justify-content-between align-items-end mb-4 gap-3">
                         <div>
                             <span class="cb-badge-pill">INTERNATIONAL SCHOLARSHIP</span>
@@ -925,7 +945,7 @@
                 </div>
 
                 <!-- Right: Animated Picture -->
-                <div class="col-4 text-center">
+                <div class="col-4 text-center" data-anim="fade-left" style="--anim-delay:.15s">
                     <div class="scholar-animation">
                         <img src="https://i.pinimg.com/1200x/bb/c8/06/bbc806c7acbdcaa47e56e64b2618bf7a.jpg"
                             alt="International Scholarship" class="img-fluid">
@@ -1528,6 +1548,42 @@
         }
     </script>
 
+    <!-- ======>> Scroll animations (only elements with data-anim) <<====== -->
+    <script>
+        (() => {
+            const animEls = document.querySelectorAll('[data-anim]');
+
+            // Once an element has finished animating, drop the animation
+            // attributes so its own hover/transition styles work normally again.
+            const finish = el => {
+                const onEnd = e => {
+                    if (e.target !== el || e.propertyName !== 'opacity') return;
+                    el.removeEventListener('transitionend', onEnd);
+                    el.removeAttribute('data-anim');
+                    el.classList.remove('in-view');
+                    el.style.removeProperty('--anim-delay');
+                };
+                el.addEventListener('transitionend', onEnd);
+            };
+
+            if ('IntersectionObserver' in window) {
+                const io = new IntersectionObserver((entries, obs) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            finish(entry.target);
+                            entry.target.classList.add('in-view');
+                            obs.unobserve(entry.target);   // animate once only
+                        }
+                    });
+                }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+                animEls.forEach(el => io.observe(el));
+            } else {
+                // Old browsers: just show everything
+                animEls.forEach(el => el.classList.add('in-view'));
+            }
+        })();
+    </script>
 
     <script type="module">
         import * as bootstrap from './assets/vendor/bootstrap/js/bootstrap.bundle.js';
