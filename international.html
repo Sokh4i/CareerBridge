@@ -96,7 +96,7 @@
                                         class="fa-solid fa-user-graduate me-3 fg-info hat"></i>ការងារហាត់ការ
                                     (Internship)</a>
                                 <a class="menu-item" href="part-time.html"><i
-                                        class="fa-solid fa-clock me-3 fg-warning"></i>ការងារភាគម៉ោង (Part-time)</a>
+                                        class="fa-solid fa-clock me-3 fg-warning"></i>ការងារក្រៅម៉ោង (Part-time)</a>
                                 <a class="menu-item" href="full-time.html"><i
                                         class="fa-solid fa-briefcase me-3 fg-success"></i>ការងារពេញម៉ោង
                                     (Full-time)</a>
@@ -164,78 +164,89 @@
                                 </span>
                             </button>
 
-                            <div class="menu noti-menu shadow-lg" aria-labelledby="notificationDropdown">
-                                <div
-                                    class="noti-header d-flex justify-content-between align-items-center bg-1 p-5 border-bottom">
-                                    <h6 class="m-0 fw-bold fg-1 fs-md">
-                                        <i class="fa-solid fa-bell fg-primary me-3"></i>ការជូនដំណឹង (Notifications)
+                          <div class="menu noti-menu shadow-lg" aria-labelledby="notificationDropdown">
+                                <div class="noti-header d-flex justify-content-between align-items-center">
+                                    <h6 class="m-0 fw-bold fg-1 d-flex align-items-center gap-2">
+                                        <i class="fa-solid fa-bell fg-primary"></i>
+                                        <span>ការជូនដំណឹង</span>
+                                        <span class="noti-count-pill" id="notiCountPill">3 ថ្មី</span>
                                     </h6>
+                                    <button type="button" class="noti-mark-btn" id="markAllReadBtn">
+                                        <i class="fa-solid fa-check-double me-1"></i>អានទាំងអស់
+                                    </button>
                                 </div>
 
                                 <div class="noti-list">
                                     <!-- Alert 1: Application Sent -->
-                                    <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5"
-                                        href="#">
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="Profile.html">
                                         <div
                                             class="noti-icon bg-subtle-success fg-emphasis-success rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-circle-check fs-md"></i>
+                                            <i class="fa-solid fa-circle-check"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
                                                 <strong class="fg-1 small">ដាក់ពាក្យជោគជ័យ</strong>
-                                                <span class="fg-2 noti-time">10 នាទីមុន</span>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>10 នាទីមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                ការដាក់ពាក្យរបស់អ្នកសម្រាប់ <strong>Junior Web Developer</strong>
-                                                ត្រូវបានបញ្ជូនជោគជ័យ។
+                                            <p class="mb-0 small">
+                                                ពាក្យសុំសម្រាប់ <strong>Junior Web Developer</strong> ត្រូវបានបញ្ជូន។
                                             </p>
                                         </div>
                                     </a>
 
                                     <!-- Alert 2: CV Status / Interview Alert -->
-                                    <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5"
-                                        href="#">
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="Profile.html">
                                         <div
                                             class="noti-icon bg-subtle-primary fg-emphasis-primary rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-user-tie fs-md"></i>
+                                            <i class="fa-solid fa-user-tie"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
-                                                <strong class="fg-1 small">កំពុងពិនិត្យ CV / ហៅសម្ភាសន៍</strong>
-                                                <span class="fg-2 noti-time">2 ម៉ោងមុន</span>
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
+                                                <strong class="fg-1 small">អញ្ជើញចូលសម្ភាសន៍</strong>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>2 ម៉ោងមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                ធនាគារ <strong>ABA Bank</strong> បានពិនិត្យ CV របស់អ្នក
-                                                និងបានអញ្ជើញអ្នកចូលរួមសម្ភាសន៍។
+                                            <p class="mb-0 small">
+                                                <strong>ABA Bank</strong> បានពិនិត្យ CV និងអញ្ជើញអ្នកសម្ភាសន៍។
                                             </p>
                                         </div>
                                     </a>
-                                     <!-- Alert 3: Deadline Alert -->
-                                    <a class="menu-item p-5 unread d-flex align-items-start gap-5" href="#">
+
+                                    <!-- Alert 3: Deadline Alert -->
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="international.html">
                                         <div
                                             class="noti-icon bg-subtle-warning fg-emphasis-warning rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-triangle-exclamation fs-md"></i>
+                                            <i class="fa-solid fa-triangle-exclamation"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
                                                 <strong class="fg-1 small">ជិតផុតកំណត់ដាក់ពាក្យ</strong>
-                                                <span class="fg-2 noti-time">1 ថ្ងៃមុន</span>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>1 ថ្ងៃមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                អាហារូបករណ៍ <strong>MEXT Japan Scholarship</strong>
-                                                នឹងផុតកំណត់ទទួលពាក្យក្នុងពេល 2 ថ្ងៃទៀត!
+                                            <p class="mb-0 small">
+                                                អាហារូបករណ៍ <strong>MEXT Japan</strong> ផុតកំណត់ក្នុង 2 ថ្ងៃទៀត។
                                             </p>
                                         </div>
                                     </a>
                                 </div>
 
-                                <div class="noti-footer text-center p-3 bg-1 border-top">
+                                <div class="noti-footer text-center">
                                     <a href="Profile.html"
-                                        class="fg-primary fw-semibold text-decoration-none small">
-                                        មើលប្រវត្តិដាក់ពាក្យទាំងអស់ <i class="fa-solid fa-arrow-right ms-1"></i>
+                                        class="noti-all-link fw-semibold text-decoration-none small d-inline-flex align-items-center gap-2">
+                                        <span>មើលប្រវត្តិដាក់ពាក្យទាំងអស់</span>
+                                        <i class="fa-solid fa-arrow-right small"></i>
                                     </a>
                                 </div>
                             </div>
+
 
                             <!-- Userrrr -->
                             <button type="button" class="btn-text theme-secondary btn-icon nav-user-btn"
@@ -958,13 +969,13 @@
 
 
 
-    <!-- Footer -->
+  <!-- Footer -->
     <footer class="pt-12 pb-7">
         <div class="container">
             <div class="row g-7">
                 <!-- Brand Info -->
                 <div class="lg:col-4">
-                    <a class="navbar-brand d-flex align-items-center cb-text-white mb-5" href="#">
+                    <a class="navbar-brand d-flex align-items-center cb-text-white mb-5" href="Home-Page.html">
                         <img src="assets/img/logo 3.png" alt="CareerBridge" class="logo">
                     </a>
                     <p class="small cb-text-white mb-5 text-footer">
@@ -983,10 +994,11 @@
                 <div class="col-6 lg:col-2">
                     <h5>តំណភ្ជាប់រហ័ស</h5>
                     <ul class="list-unstyled">
-                        <li class="mb-3"><a href="#">ទំព័រដើម</a></li>
-                        <li class="mb-3"><a href="#featured-section">ស្វែងរកការងារ</a></li>
-                        <li class="mb-3"><a href="#featured-section">អាហារូបករណ៍</a></li>
-                        <li class="mb-3"><a href="#resources-section">ធនធាន CV</a></li>
+                        <li class="mb-3"><a href="Home-Page.html">ទំព័រដើម</a></li>
+                        <li class="mb-3"><a href="full-time.html">ស្វែងរកការងារ</a></li>
+                        <li class="mb-3"><a href="schorlarship.html">អាហារូបករណ៍</a></li>
+                        <li class="mb-3"><a href="Cv-Cover-letter.html">ធនធាន CV</a></li>
+                        <li class="mb-3"><a href="about.html">អំពីយើង</a></li>
                     </ul>
                 </div>
 
@@ -994,20 +1006,19 @@
                 <div class="col-6 lg:col-2">
                     <h5>ប្រភេទការងារ</h5>
                     <ul class="list-unstyled">
-                        <li class="mb-3"><a href="#">Internships</a></li>
-                        <li class="mb-3"><a href="#">Part-Time Jobs</a></li>
-                        <li class="mb-3"><a href="#">Full-Time Jobs</a></li>
-                        <li class="mb-3"><a href="#">អាហារូបករណ៍ក្រៅប្រទេស</a></li>
+                        <li class="mb-3"><a href="Internship.html">Internships</a></li>
+                        <li class="mb-3"><a href="part-time.html">Part-Time Jobs</a></li>
+                        <li class="mb-3"><a href="Home-Page.html#featured-section">Full-Time Jobs</a></li>
+                        <li class="mb-3"><a href="international.html">អាហារូបករណ៍ក្រៅប្រទេស</a></li>
                     </ul>
-                </div>
+                </div>  
 
                 <!-- Academic Assignment Credit -->
                 <div class="lg:col-4">
                     <h5>ទំនាក់ទំនង</h5>
                     <p class="small cb-text-white-75 mb-3">
                         <i class="fa-solid fa-location-dot"></i>
-                        <strong>#42 ផ្លូវ 606 សង្កាត់បឹងកក់ ២ ខណ្ឌទួលគោក រាជធានីភ្នំពេញ, Phnom Penh,
-                            Cambodia</strong>
+                        <strong>#42 ផ្លូវ 606 សង្កាត់បឹងកក់ ២ ខណ្ឌទួលគោក រាជធានីភ្នំពេញ, Phnom Penh, Cambodia</strong>
                     </p>
                     <p class="small cb-text-white-75 mb-3">
                         <i class="fa-solid fa-phone"></i>
@@ -1028,6 +1039,33 @@
         </div>
     </footer>
 
+    
+
+    <!-- Logout confirmation -->
+    <dialog class="dialog rounded-6 border-0" id="logoutDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4" style="font-size:2.6rem;color:#dc3545"><i class="fa-solid fa-right-from-bracket"></i></div>
+            <h4 class="fw-bold mb-3">តើអ្នកប្រាកដថាចង់ចាកចេញមែនទេ?</h4>
+            <p class="fg-secondary small mb-7">អ្នកនឹងត្រូវចូលប្រើប្រាស់ម្តងទៀត ដើម្បីបន្តប្រើគណនីរបស់អ្នក។</p>
+            <div class="d-flex gap-3 justify-content-center">
+                <button type="button" class="btn-outline theme-secondary rounded-5 py-3 px-6 fw-bold"
+                    data-bs-dismiss="dialog">បោះបង់</button>
+                <button type="button" class="btn-solid theme-danger rounded-5 py-3 px-6 fw-bold"
+                    data-bs-toggle="dialog" data-bs-target="#logoutSuccessDialog" data-bs-dismiss="dialog">ចាកចេញ</button>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Logout success -->
+    <dialog class="dialog rounded-6 border-0" id="logoutSuccessDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4 text-success" style="font-size:3rem"><i class="fa-solid fa-circle-check"></i></div>
+            <h4 class="fw-bold mb-3">ចាកចេញបានជោគជ័យ!</h4>
+            <p class="fg-secondary small mb-7">អ្នកបានចាកចេញពីគណនីរបស់អ្នករួចរាល់។ ជួបគ្នាម្តងទៀត!</p>
+            <a href="index.html" class="btn-solid theme-primary rounded-5 py-3 px-6 fw-bold"
+                style="text-decoration:none">ទៅទំព័រដើម</a>
+        </div>
+    </dialog>
 
 
     <!-- ======>> Bootstrap 6 Dialog <<====== -->
@@ -1254,7 +1292,7 @@
 
             <!-- Footer -->
             <div class="bg-white border-top px-4 py-3 d-flex justify-content-end align-items-center gap-2">
-                <button type="button" class="btn-secondary fw-semibold px-4" data-bs-dismiss="dialog">
+                <button type="button" class="btn-secondary fw-semibold mx-4" data-bs-dismiss="dialog">
                     ចាកចេញ
                 </button>
             </div>
@@ -1589,6 +1627,92 @@
         import * as bootstrap from './assets/vendor/bootstrap/js/bootstrap.bundle.js';
         window.bootstrap = bootstrap;
     </script>
+
+
+
+
+    <script>
+        /* Custom dropdown: same look as the navbar menus. Wraps every <select data-cb-select>. */
+        (function () {
+            function build(native) {
+                var root = native.closest('.cb-select');
+                var tone = native.dataset.tone || 'blue', icon = native.dataset.icon;
+                var opts = Array.from(native.options);
+                root.insertAdjacentHTML('beforeend',
+                    '<button type="button" class="cb-select-trigger" aria-haspopup="listbox" aria-expanded="false">' +
+                    '<span class="cb-select-value"><span class="cb-select-icon tone-' + tone + '"><i class="bi ' + icon + '"></i></span>' +
+                    '<span class="cb-select-text"></span></span><i class="bi bi-chevron-down cb-select-arrow"></i></button>' +
+                    '<ul class="cb-select-menu" role="listbox">' + opts.map(function (o, i) {
+                        return '<li class="cb-select-option" role="option" data-i="' + i + '"><span class="cb-opt-label">' + o.text +
+                               '</span><i class="bi bi-check-lg cb-opt-check"></i></li>';
+                    }).join('') + '</ul>');
+                var trigger = root.querySelector('.cb-select-trigger'),
+                    text = root.querySelector('.cb-select-text'),
+                    items = Array.from(root.querySelectorAll('.cb-select-option')), focus = -1;
+                function paint() {
+                    var i = native.selectedIndex;
+                    text.textContent = opts[i].text;
+                    trigger.classList.toggle('is-placeholder', !native.value);
+                    items.forEach(function (li, k) { li.classList.toggle('is-selected', k === i); li.setAttribute('aria-selected', k === i); });
+                }
+                function open(v) {
+                    document.querySelectorAll('.cb-select.is-open').forEach(function (r) { if (r !== root) r.classList.remove('is-open'); });
+                    root.classList.toggle('is-open', v); trigger.setAttribute('aria-expanded', v);
+                    focus = v ? native.selectedIndex : -1; mark();
+                }
+                function mark() { items.forEach(function (li, k) { li.classList.toggle('is-focused', k === focus); }); }
+                function pick(i) { native.selectedIndex = i; native.dispatchEvent(new Event('change', { bubbles: true })); paint(); open(false); trigger.focus(); }
+                trigger.addEventListener('click', function () { open(!root.classList.contains('is-open')); });
+                items.forEach(function (li) { li.addEventListener('click', function () { pick(+li.dataset.i); }); });
+                trigger.addEventListener('keydown', function (e) {
+                    var isOpen = root.classList.contains('is-open');
+                    if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+                        e.preventDefault(); if (!isOpen) return open(true);
+                        focus = (focus + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length; mark();
+                    } else if ((e.key === 'Enter' || e.key === ' ') && isOpen) { e.preventDefault(); if (focus > -1) pick(focus); }
+                    else if (e.key === 'Escape') open(false);
+                });
+                native.addEventListener('change', paint);
+                paint();
+            }
+            document.querySelectorAll('select[data-cb-select]').forEach(build);
+            document.addEventListener('click', function (e) {
+                if (!e.target.closest('.cb-select')) document.querySelectorAll('.cb-select.is-open').forEach(function (r) { r.classList.remove('is-open'); });
+            });
+        })();
+    </script>
+
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 80,
+            easing: 'ease-out-cubic'
+        });
+    </script>
+
+    <script>
+        (function () {
+            var btn = document.getElementById('markAllReadBtn');
+            var pill = document.getElementById('notiCountPill');
+            var badge = document.getElementById('notiBadge');
+            if (!btn) return;
+            btn.addEventListener('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                document.querySelectorAll('.noti-menu .menu-item.unread').forEach(function (item) {
+                    item.classList.remove('unread');
+                });
+                if (pill) pill.textContent = '0 ថ្មី';
+                if (badge) badge.style.display = 'none';
+                btn.disabled = true;
+                btn.style.opacity = '0.5';
+            });
+        })();
+    </script>
+
 </body>
 
 </html>
