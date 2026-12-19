@@ -10,6 +10,7 @@ body {
 }
 
 #exampleDialog {
+
     --navy: #102b50;
     --blue: #1d5fd1;
     --gold: #e7b54a;
@@ -253,7 +254,13 @@ body {
     background: var(--ok);
 }
 
+.fw-lighter{
+    font-weight: lighter;
+
+}
+
 :root {
+    --cb-dark: #212529;
     --red: hsla(7, 96%, 35%, 0.852);
     --blue: #2563eb;
     --sky: #eaf3ff;
@@ -2988,14 +2995,196 @@ dialog.dialog::backdrop {
     display: inline-flex;
     align-items: center;
     gap: .35rem;
-     font-weight: 500;
-    color: #495057;
-    padding: 0.5rem 1rem;
 }
 
+.text-dark{
+    color:var(--cb-dark);
+}
 
+/* Notification Menu: width, no inner padding, clipped rounded corners */
+.noti-menu {
+    --bs-menu-min-width: 360px;
+    --bs-menu-padding-x: 0;
+    --bs-menu-padding-y: 0;
+    width: 360px;
+    max-width: 90vw;
+    border-radius: 14px;
+    overflow: hidden;
+    background-color: #ffffff;
+}
 
+.noti-header {
+    padding: 0.9rem 1.15rem;
+    border-bottom: 1px solid #e9ecef;
+    background-color: #ffffff;
+}
 
+.noti-count-pill {
+    background-color: #e7f1ff;
+    color: #0d6efd;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+}
+
+.noti-mark-btn {
+    border: none;
+    background: transparent;
+    color: #0d6efd;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.25rem 0.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.noti-mark-btn:hover {
+    background-color: #e7f1ff;
+}
+
+.noti-list {
+    max-height: 360px;
+    overflow-y: auto;
+}
+
+.noti-time {
+    font-size: 0.75rem;
+    color: #64748b;
+    white-space: nowrap;
+}
+
+.noti-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #0d6efd;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+/* Notification Icon Container Badge */
+.noti-icon {
+    width: 38px;
+    height: 38px;
+}
+
+/* Background Highlight for Unread Items */
+.noti-list .unread {
+    background-color: #f4f8ff;
+    transition: background-color 0.2s ease;
+}
+
+.noti-list .menu-item {
+    border-radius: 0;
+    padding: 0.85rem 1.15rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.noti-list .menu-item p {
+    color: #475569;
+    line-height: 1.45;
+}
+
+.noti-list .menu-item:not(.unread) .noti-dot {
+    display: none;
+}
+
+.noti-list .menu-item:hover {
+    background-color: #e9ecef;
+    white-space: normal;
+}
+
+.noti-footer {
+    padding: 0.8rem 1.15rem;
+    border-top: 1px solid #e9ecef;
+    background-color: #ffffff;
+}
+
+.noti-all-link {
+    color: #0d6efd;
+}
+
+.noti-all-link:hover {
+    text-decoration: underline !important;
+}
+.noti-menu {
+    border-radius: 14px;
+    overflow: hidden;
+    background-color: #ffffff;
+}
+
+.noti-header {
+    padding: 0.9rem 1.15rem;
+    border-bottom: 1px solid #e9ecef;
+    background-color: #ffffff;
+}
+
+.noti-count-pill {
+    background-color: #e7f1ff;
+    color: #0d6efd;
+    font-size: 0.72rem;
+    font-weight: 700;
+    padding: 0.2rem 0.6rem;
+    border-radius: 999px;
+}
+
+.noti-mark-btn {
+    border: none;
+    background: transparent;
+    color: #0d6efd;
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 0.25rem 0.5rem;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.noti-mark-btn:hover {
+    background-color: #e7f1ff;
+}
+
+.noti-time {
+    color: #64748b;
+    white-space: nowrap;
+}
+
+.noti-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #0d6efd;
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.noti-list .menu-item {
+    padding: 0.85rem 1.15rem;
+    border-bottom: 1px solid #f1f5f9;
+}
+
+.noti-list .menu-item p {
+    color: #475569;
+    line-height: 1.45;
+}
+
+.noti-list .menu-item:not(.unread) .noti-dot {
+    display: none;
+}
+
+.noti-footer {
+    padding: 0.8rem 1.15rem;
+    border-top: 1px solid #e9ecef;
+    background-color: #ffffff;
+}
+
+.noti-all-link {
+    color: #0d6efd;
+}
+
+.noti-all-link:hover {
+    text-decoration: underline !important;
+}
 
 
 /* ---------- Respect "reduce motion" setting ---------- */
