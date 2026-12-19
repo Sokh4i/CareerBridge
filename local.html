@@ -729,12 +729,13 @@
         </div>
     </section>
 
-    <!-- Footer -->
+  <!-- Footer -->
     <footer class="pt-12 pb-7">
         <div class="container">
-            <div class="row g-5 lg:g-7">
-                <div class="col-12 lg:col-4">
-                    <a class="navbar-brand d-flex align-items-center cb-text-white mb-5" href="#">
+            <div class="row g-7">
+                <!-- Brand Info -->
+                <div class="lg:col-4">
+                    <a class="navbar-brand d-flex align-items-center cb-text-white mb-5" href="Home-Page.html">
                         <img src="assets/img/logo 3.png" alt="CareerBridge" class="logo">
                     </a>
                     <p class="small cb-text-white mb-5 text-footer">
@@ -749,27 +750,31 @@
                     </div>
                 </div>
 
+                <!-- Quick Links -->
                 <div class="col-6 lg:col-2">
                     <h5>តំណភ្ជាប់រហ័ស</h5>
                     <ul class="list-unstyled">
-                        <li class="mb-3"><a href="#">ទំព័រដើម</a></li>
-                        <li class="mb-3"><a href="#featured-section">ស្វែងរកការងារ</a></li>
-                        <li class="mb-3"><a href="#featured-section">អាហារូបករណ៍</a></li>
-                        <li class="mb-3"><a href="#resources-section">ធនធាន CV</a></li>
+                        <li class="mb-3"><a href="Home-Page.html">ទំព័រដើម</a></li>
+                        <li class="mb-3"><a href="full-time.html">ស្វែងរកការងារ</a></li>
+                        <li class="mb-3"><a href="schorlarship.html">អាហារូបករណ៍</a></li>
+                        <li class="mb-3"><a href="Cv-Cover-letter.html">ធនធាន CV</a></li>
+                        <li class="mb-3"><a href="about.html">អំពីយើង</a></li>
                     </ul>
                 </div>
 
+                <!-- Categories Links -->
                 <div class="col-6 lg:col-2">
                     <h5>ប្រភេទការងារ</h5>
                     <ul class="list-unstyled">
-                        <li class="mb-3"><a href="#">Internships</a></li>
-                        <li class="mb-3"><a href="#">Part-Time Jobs</a></li>
-                        <li class="mb-3"><a href="#">Full-Time Jobs</a></li>
-                        <li class="mb-3"><a href="#">អាហារូបករណ៍ក្រៅប្រទេស</a></li>
+                        <li class="mb-3"><a href="Internship.html">Internships</a></li>
+                        <li class="mb-3"><a href="part-time.html">Part-Time Jobs</a></li>
+                        <li class="mb-3"><a href="Home-Page.html#featured-section">Full-Time Jobs</a></li>
+                        <li class="mb-3"><a href="international.html">អាហារូបករណ៍ក្រៅប្រទេស</a></li>
                     </ul>
-                </div>
+                </div>  
 
-                <div class="col-12 lg:col-4">
+                <!-- Academic Assignment Credit -->
+                <div class="lg:col-4">
                     <h5>ទំនាក់ទំនង</h5>
                     <p class="small cb-text-white-75 mb-3">
                         <i class="fa-solid fa-location-dot"></i>
@@ -786,12 +791,41 @@
                 </div>
             </div>
 
+            <!-- Bottom Copyright -->
             <div class="footer-bottom text-center small">
                 <p class="mb-0">&copy; ២០២៦ CareerBridge KH. រក្សាសិទ្ធិគ្រប់យ៉ាងដោយ
                     រៀបចំឡើងសម្រាប់និស្សិតកម្ពុជាដែលទើបបញ្ចប់ការសិក្សា។</p>
             </div>
         </div>
     </footer>
+
+    
+
+    <!-- Logout confirmation -->
+    <dialog class="dialog rounded-6 border-0" id="logoutDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4" style="font-size:2.6rem;color:#dc3545"><i class="fa-solid fa-right-from-bracket"></i></div>
+            <h4 class="fw-bold mb-3">តើអ្នកប្រាកដថាចង់ចាកចេញមែនទេ?</h4>
+            <p class="fg-secondary small mb-7">អ្នកនឹងត្រូវចូលប្រើប្រាស់ម្តងទៀត ដើម្បីបន្តប្រើគណនីរបស់អ្នក។</p>
+            <div class="d-flex gap-3 justify-content-center">
+                <button type="button" class="btn-outline theme-secondary rounded-5 py-3 px-6 fw-bold"
+                    data-bs-dismiss="dialog">បោះបង់</button>
+                <button type="button" class="btn-solid theme-danger rounded-5 py-3 px-6 fw-bold"
+                    data-bs-toggle="dialog" data-bs-target="#logoutSuccessDialog" data-bs-dismiss="dialog">ចាកចេញ</button>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- Logout success -->
+    <dialog class="dialog rounded-6 border-0" id="logoutSuccessDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4 text-success" style="font-size:3rem"><i class="fa-solid fa-circle-check"></i></div>
+            <h4 class="fw-bold mb-3">ចាកចេញបានជោគជ័យ!</h4>
+            <p class="fg-secondary small mb-7">អ្នកបានចាកចេញពីគណនីរបស់អ្នករួចរាល់។ ជួបគ្នាម្តងទៀត!</p>
+            <a href="index.html" class="btn-solid theme-primary rounded-5 py-3 px-6 fw-bold"
+                style="text-decoration:none">ទៅទំព័រដើម</a>
+        </div>
+    </dialog>
 
     <!-- ======>> Requirements Dialog <<====== -->
     <dialog class="dialog dialog-scrollable" id="exampleDialog" aria-labelledby="modalTitle">
