@@ -28,11 +28,14 @@
     <!-- Dark / light mode -->
     <link rel="stylesheet" href="assets/css/theme.css">
     <script src="assets/JS/theme.js"></script>
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 
 <body>
 
-        <!-- Top Announcement Bar -->
+     <!-- Top Announcement Bar -->
     <div class="top-bar py-3">
         <div class="container d-flex justify-content-between align-items-center">
             <div>
@@ -85,8 +88,8 @@
                                         class="fa-solid fa-user-graduate me-3 fg-info hat"></i>ការងារហាត់ការ
                                     (Internship)</a>
                                 <a class="menu-item" href="part-time.html"><i
-                                        class="fa-solid fa-clock me-3 fg-warning"></i>ការងារភាគម៉ោង (Part-time)</a>
-                                <a class="menu-item" href="Home-Page.html#featured-section"><i
+                                        class="fa-solid fa-clock me-3 fg-warning"></i>ការងារក្រៅម៉ោង (Part-time)</a>
+                                <a class="menu-item" href="full-time.html"><i
                                         class="fa-solid fa-briefcase me-3 fg-success"></i>ការងារពេញម៉ោង
                                     (Full-time)</a>
 
@@ -99,8 +102,11 @@
                                 អាហារូបករណ៍ <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
+                                <a class="menu-item" href="schorlarship.html">
+                                    <i class="fa-solid fa-graduation-cap me-3 fg-warning"></i>អាហារូបករណ៍ទូទៅ (All Scholarships)</a>
                                 <a class="menu-item" href="local.html"><i
-                                        class="fa-solid fa-flag me-3 fg-danger"></i>អាហារូបករណ៍ក្នុងប្រទេស (Local)</a>
+                                        class="fa-solid fa-flag me-3 fg-danger"></i>អាហារូបករណ៍ក្នុងប្រទេស
+                                    (Local)</a>
                                 <a class="menu-item" href="international.html"><i
                                         class="fa-solid fa-globe me-3 fg-primary"></i>អាហារូបករណ៍ក្រៅប្រទេស
                                     (International)</a>
@@ -151,74 +157,84 @@
                             </button>
 
                             <div class="menu noti-menu shadow-lg" aria-labelledby="notificationDropdown">
-                                <div
-                                    class="noti-header d-flex justify-content-between align-items-center bg-1 p-5 border-bottom">
-                                    <h6 class="m-0 fw-bold fg-1 fs-md">
-                                        <i class="fa-solid fa-bell fg-primary me-3"></i>ការជូនដំណឹង (Notifications)
+                                <div class="noti-header d-flex justify-content-between align-items-center">
+                                    <h6 class="m-0 fw-bold fg-1 d-flex align-items-center gap-2">
+                                        <i class="fa-solid fa-bell fg-primary"></i>
+                                        <span>ការជូនដំណឹង</span>
+                                        <span class="noti-count-pill" id="notiCountPill">3 ថ្មី</span>
                                     </h6>
+                                    <button type="button" class="noti-mark-btn" id="markAllReadBtn">
+                                        <i class="fa-solid fa-check-double me-1"></i>អានទាំងអស់
+                                    </button>
                                 </div>
 
                                 <div class="noti-list">
                                     <!-- Alert 1: Application Sent -->
-                                    <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5"
-                                        href="#">
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="Profile.html">
                                         <div
                                             class="noti-icon bg-subtle-success fg-emphasis-success rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-circle-check fs-md"></i>
+                                            <i class="fa-solid fa-circle-check"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
                                                 <strong class="fg-1 small">ដាក់ពាក្យជោគជ័យ</strong>
-                                                <span class="fg-2 noti-time">10 នាទីមុន</span>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>10 នាទីមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                ការដាក់ពាក្យរបស់អ្នកសម្រាប់ <strong>Junior Web Developer</strong>
-                                                ត្រូវបានបញ្ជូនជោគជ័យ។
+                                            <p class="mb-0 small">
+                                                ពាក្យសុំសម្រាប់ <strong>Junior Web Developer</strong> ត្រូវបានបញ្ជូន។
                                             </p>
                                         </div>
                                     </a>
 
                                     <!-- Alert 2: CV Status / Interview Alert -->
-                                    <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5"
-                                        href="#">
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="Profile.html">
                                         <div
                                             class="noti-icon bg-subtle-primary fg-emphasis-primary rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-user-tie fs-md"></i>
+                                            <i class="fa-solid fa-user-tie"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
-                                                <strong class="fg-1 small">កំពុងពិនិត្យ CV / ហៅសម្ភាសន៍</strong>
-                                                <span class="fg-2 noti-time">2 ម៉ោងមុន</span>
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
+                                                <strong class="fg-1 small">អញ្ជើញចូលសម្ភាសន៍</strong>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>2 ម៉ោងមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                ធនាគារ <strong>ABA Bank</strong> បានពិនិត្យ CV របស់អ្នក
-                                                និងបានអញ្ជើញអ្នកចូលរួមសម្ភាសន៍។
+                                            <p class="mb-0 small">
+                                                <strong>ABA Bank</strong> បានពិនិត្យ CV និងអញ្ជើញអ្នកសម្ភាសន៍។
                                             </p>
                                         </div>
                                     </a>
-                                     <!-- Alert 3: Deadline Alert -->
-                                    <a class="menu-item p-5 unread d-flex align-items-start gap-5" href="#">
+
+                                    <!-- Alert 3: Deadline Alert -->
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="international.html">
                                         <div
                                             class="noti-icon bg-subtle-warning fg-emphasis-warning rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-triangle-exclamation fs-md"></i>
+                                            <i class="fa-solid fa-triangle-exclamation"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
                                                 <strong class="fg-1 small">ជិតផុតកំណត់ដាក់ពាក្យ</strong>
-                                                <span class="fg-2 noti-time">1 ថ្ងៃមុន</span>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>1 ថ្ងៃមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                អាហារូបករណ៍ <strong>MEXT Japan Scholarship</strong>
-                                                នឹងផុតកំណត់ទទួលពាក្យក្នុងពេល 2 ថ្ងៃទៀត!
+                                            <p class="mb-0 small">
+                                                អាហារូបករណ៍ <strong>MEXT Japan</strong> ផុតកំណត់ក្នុង 2 ថ្ងៃទៀត។
                                             </p>
                                         </div>
                                     </a>
                                 </div>
 
-                                <div class="noti-footer text-center p-3 bg-1 border-top">
+                                <div class="noti-footer text-center">
                                     <a href="Profile.html"
-                                        class="fg-primary fw-semibold text-decoration-none small">
-                                        មើលប្រវត្តិដាក់ពាក្យទាំងអស់ <i class="fa-solid fa-arrow-right ms-1"></i>
+                                        class="noti-all-link fw-semibold text-decoration-none small d-inline-flex align-items-center gap-2">
+                                        <span>មើលប្រវត្តិដាក់ពាក្យទាំងអស់</span>
+                                        <i class="fa-solid fa-arrow-right small"></i>
                                     </a>
                                 </div>
                             </div>
@@ -238,7 +254,7 @@
                                         class="fa-regular fa-user me-3 fg-primary"></i>ព័ត៌មានផ្ទាល់ខ្លួន</a>
                                 <a class="menu-item" href="settings.html"><i
                                         class="fa-solid fa-gear me-3 fg-secondary"></i>ការកំណត់</a>
-                                <a class="menu-item" href="#" data-theme-toggle><i class="fa-solid fa-moon me-3 fg-secondary"></i><span>ងងឹត (Dark mode)</span></a>
+                                <a class="menu-item" href="Home-Page-dark.html" data-theme-toggle><i class="fa-solid fa-moon me-3 fg-secondary"></i><span>ងងឹត (Dark mode)</span></a>
                                 <hr class="menu-divider">
                                 <a class="menu-item" href="#" data-bs-toggle="dialog" data-bs-target="#logoutDialog">
                                 <i  class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
@@ -251,15 +267,16 @@
         </div>
     </nav>
 
+
     <main class="py-9" data-bs-theme="light">
       <div class="container">
-        <div class="settings-hero mb-7">
+        <div class="settings-hero mb-7" data-aos="fade-down">
           <h2><i class="fa-solid fa-gear me-3"></i>ការកំណត់ (Settings)</h2>
           <p class="mb-0 mt-2" style="opacity:.85">គ្រប់គ្រងរូបរាង ការជូនដំណឹង គណនី និងឯកជនភាពរបស់អ្នក</p>
         </div>
 
         <div class="settings-layout">
-          <aside class="settings-side d-none md:d-block" aria-label="Settings sections">
+          <aside class="settings-side d-none md:d-block" aria-label="Settings sections" data-aos="fade-right">
             <a href="#appearance" class="on"><i class="fa-solid fa-palette"></i>រូបរាង</a>
             <a href="#notifications"><i class="fa-regular fa-bell"></i>ការជូនដំណឹង</a>
             <a href="#account"><i class="fa-regular fa-user"></i>គណនី</a>
@@ -269,7 +286,7 @@
 
           <div>
             <!-- Appearance -->
-            <section class="settings-card" id="appearance">
+            <section class="settings-card" id="appearance" data-aos="fade-up" data-aos-delay="0">
               <h4><i class="fa-solid fa-palette"></i>រូបរាង (Appearance)</h4>
               <p class="sub">ជ្រើសរើសរបៀបបង្ហាញគេហទំព័រ។ ការកំណត់នេះត្រូវបានចងចាំលើឧបករណ៍របស់អ្នក។</p>
               <div class="theme-options" role="radiogroup" aria-label="Theme">
@@ -286,7 +303,7 @@
             </section>
 
             <!-- Notifications -->
-            <section class="settings-card" id="notifications">
+            <section class="settings-card" id="notifications" data-aos="fade-up" data-aos-delay="100">
               <h4><i class="fa-regular fa-bell"></i>ការជូនដំណឹង</h4>
               <p class="sub">ជ្រើសរើសព័ត៌មានដែលអ្នកចង់ទទួល។</p>
               <div class="set-row"><div><div class="t">ការងារថ្មីៗ</div><div class="d">ជូនដំណឹងពេលមានការងារត្រូវនឹងជំនាញរបស់អ្នក</div></div>
@@ -298,7 +315,7 @@
             </section>
 
             <!-- Account -->
-            <section class="settings-card" id="account">
+            <section class="settings-card" id="account" data-aos="fade-up">
               <h4><i class="fa-regular fa-user"></i>គណនី</h4>
               <p class="sub">ព័ត៌មានមូលដ្ឋានរបស់អ្នក។ កែលម្អលម្អិតបន្ថែមនៅ <a href="Profile.html">ទំព័រព័ត៌មានផ្ទាល់ខ្លួន</a>។</p>
               <div class="grid2">
@@ -312,7 +329,7 @@
             </section>
 
             <!-- Privacy -->
-            <section class="settings-card" id="privacy">
+            <section class="settings-card" id="privacy" data-aos="fade-up">
               <h4><i class="fa-solid fa-shield-halved"></i>ឯកជនភាព</h4>
               <p class="sub">គ្រប់គ្រងអ្នកដែលអាចឃើញព័ត៌មានរបស់អ្នក។</p>
               <div class="set-row"><div><div class="t">បង្ហាញប្រវត្តិរូបដល់និយោជក</div><div class="d">និយោជកអាចរកឃើញ និងមើល CV របស់អ្នក</div></div>
@@ -322,7 +339,7 @@
             </section>
 
             <!-- Danger -->
-            <section class="settings-card danger-card" id="danger">
+            <section class="settings-card danger-card" id="danger" data-aos="fade-up">
               <h4 style="color:#dc3545"><i class="fa-solid fa-triangle-exclamation"></i>តំបន់គ្រោះថ្នាក់</h4>
               <p class="sub">សកម្មភាពទាំងនេះមិនអាចត្រឡប់វិញបានទេ។</p>
               <div class="d-flex flex-wrap gap-3">
@@ -493,6 +510,35 @@
       document.querySelectorAll('.settings-card').forEach(function (s) { io.observe(s); });
     })();
     </script> -->
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 80,
+            easing: 'ease-out-cubic'
+        });
+    </script>
+    <script>
+        (function () {
+            var btn = document.getElementById('markAllReadBtn');
+            var pill = document.getElementById('notiCountPill');
+            var badge = document.getElementById('notiBadge');
+            if (!btn) return;
+            btn.addEventListener('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                document.querySelectorAll('.noti-menu .menu-item.unread').forEach(function (item) {
+                    item.classList.remove('unread');
+                });
+                if (pill) pill.textContent = '0 ថ្មី';
+                if (badge) badge.style.display = 'none';
+                btn.disabled = true;
+                btn.style.opacity = '0.5';
+            });
+        })();
+    </script>
 </body>
 
 </html>

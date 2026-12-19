@@ -24,6 +24,8 @@
     <!-- hover  -->
     <link rel="stylesheet" href="assets/css/hover.css">
 
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 
 <body>
@@ -68,14 +70,12 @@
                     <ul class="navbar-nav m-auto lg:mb-0 mb-3 lg:align-items-center ">
 
                         <li class="nav-item">
-                            <a class="nav-link hvr-underline-from-center" aria-current="page"
-                                href="Home-Page.html">ទំព័រដើម</a>
+                            <a class="nav-link hvr-underline-from-center" aria-current="page" href="Home-Page.html">ទំព័រដើម</a>
                         </li>
 
                         <!-- Jobs Menu -->
                         <li class="nav-item">
-                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu"
-                                aria-expanded="false">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu" aria-expanded="false">
                                 ការងារ (Jobs) <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
@@ -83,8 +83,8 @@
                                         class="fa-solid fa-user-graduate me-3 fg-info hat"></i>ការងារហាត់ការ
                                     (Internship)</a>
                                 <a class="menu-item" href="part-time.html"><i
-                                        class="fa-solid fa-clock me-3 fg-warning"></i>ការងារភាគម៉ោង (Part-time)</a>
-                                <a class="menu-item" href="Home-Page.html#featured-section"><i
+                                        class="fa-solid fa-clock me-3 fg-warning"></i>ការងារក្រៅម៉ោង (Part-time)</a>
+                                <a class="menu-item" href="full-time.html"><i
                                         class="fa-solid fa-briefcase me-3 fg-success"></i>ការងារពេញម៉ោង
                                     (Full-time)</a>
 
@@ -93,13 +93,15 @@
 
                         <!-- Scholarships Menu -->
                         <li class="nav-item">
-                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu"
-                                aria-expanded="false">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu" aria-expanded="false">
                                 អាហារូបករណ៍ <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
+                                <a class="menu-item" href="schorlarship.html">
+                                    <i class="fa-solid fa-graduation-cap me-3 fg-warning"></i>អាហារូបករណ៍ទូទៅ (All Scholarships)</a>
                                 <a class="menu-item" href="local.html"><i
-                                        class="fa-solid fa-flag me-3 fg-danger"></i>អាហារូបករណ៍ក្នុងប្រទេស (Local)</a>
+                                        class="fa-solid fa-flag me-3 fg-danger"></i>អាហារូបករណ៍ក្នុងប្រទេស
+                                    (Local)</a>
                                 <a class="menu-item" href="international.html"><i
                                         class="fa-solid fa-globe me-3 fg-primary"></i>អាហារូបករណ៍ក្រៅប្រទេស
                                     (International)</a>
@@ -109,18 +111,16 @@
 
                         <!-- Career Resources Menu -->
                         <li class="nav-item">
-                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu"
-                                aria-expanded="false">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu" aria-expanded="false">
                                 ឯកសារផ្សេងៗ <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
                                 <a class="menu-item" href="Cv-Cover-letter.html"><i
-                                        class="fa-solid fa-file-lines me-3 fg-primary"></i>គន្លឹះសរសេរ CV &
-                                    ពាក្យការងារ</a>
+                                        class="fa-solid fa-file-lines me-3 fg-primary"></i>គន្លឹះសរសេរ CV & ពាក្យការងារ</a>
                                 <a class="menu-item" href="Cv-Cover-letter.html"><i
                                         class="fa-solid fa-download me-3 fg-success"></i>ទាញយក CV Templates
                                     ឥតគិតថ្លៃ</a>
-                                    <a class="menu-item" href="Home-Page.html#resources-section"><i
+                                <a class="menu-item" href="Interview-Tips.html"><i
                                         class="fa-solid fa-comments me-3 fg-warning"></i>គន្លឹះសម្ភាសន៍ការងារ</a>
 
                             </div>
@@ -152,73 +152,84 @@
                             </button>
 
                             <div class="menu noti-menu shadow-lg" aria-labelledby="notificationDropdown">
-                                <div
-                                    class="noti-header d-flex justify-content-between align-items-center bg-1 p-5 border-bottom">
-                                    <h6 class="m-0 fw-bold fg-1 fs-md">
-                                        <i class="fa-solid fa-bell fg-primary me-3"></i>ការជូនដំណឹង (Notifications)
+                                <div class="noti-header d-flex justify-content-between align-items-center">
+                                    <h6 class="m-0 fw-bold fg-1 d-flex align-items-center gap-2">
+                                        <i class="fa-solid fa-bell fg-primary"></i>
+                                        <span>ការជូនដំណឹង</span>
+                                        <span class="noti-count-pill" id="notiCountPill">3 ថ្មី</span>
                                     </h6>
+                                    <button type="button" class="noti-mark-btn" id="markAllReadBtn">
+                                        <i class="fa-solid fa-check-double me-1"></i>អានទាំងអស់
+                                    </button>
                                 </div>
 
                                 <div class="noti-list">
                                     <!-- Alert 1: Application Sent -->
-                                    <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5"
-                                        href="#">
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="Profile.html">
                                         <div
                                             class="noti-icon bg-subtle-success fg-emphasis-success rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-circle-check fs-md"></i>
+                                            <i class="fa-solid fa-circle-check"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
                                                 <strong class="fg-1 small">ដាក់ពាក្យជោគជ័យ</strong>
-                                                <span class="fg-2 noti-time">10 នាទីមុន</span>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>10 នាទីមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                ការដាក់ពាក្យរបស់អ្នកសម្រាប់ <strong>Junior Web Developer</strong>
-                                                ត្រូវបានបញ្ជូនជោគជ័យ។
+                                            <p class="mb-0 small">
+                                                ពាក្យសុំសម្រាប់ <strong>Junior Web Developer</strong> ត្រូវបានបញ្ជូន។
                                             </p>
                                         </div>
                                     </a>
 
                                     <!-- Alert 2: CV Status / Interview Alert -->
-                                    <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5"
-                                        href="#">
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="Profile.html">
                                         <div
                                             class="noti-icon bg-subtle-primary fg-emphasis-primary rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-user-tie fs-md"></i>
+                                            <i class="fa-solid fa-user-tie"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
-                                                <strong class="fg-1 small">កំពុងពិនិត្យ CV / ហៅសម្ភាសន៍</strong>
-                                                <span class="fg-2 noti-time">2 ម៉ោងមុន</span>
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
+                                                <strong class="fg-1 small">អញ្ជើញចូលសម្ភាសន៍</strong>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>2 ម៉ោងមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                ធនាគារ <strong>ABA Bank</strong> បានពិនិត្យ CV របស់អ្នក
-                                                និងបានអញ្ជើញអ្នកចូលរួមសម្ភាសន៍។
+                                            <p class="mb-0 small">
+                                                <strong>ABA Bank</strong> បានពិនិត្យ CV និងអញ្ជើញអ្នកសម្ភាសន៍។
                                             </p>
                                         </div>
                                     </a>
+
                                     <!-- Alert 3: Deadline Alert -->
-                                    <a class="menu-item p-5 unread d-flex align-items-start gap-5" href="#">
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="international.html">
                                         <div
                                             class="noti-icon bg-subtle-warning fg-emphasis-warning rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-triangle-exclamation fs-md"></i>
+                                            <i class="fa-solid fa-triangle-exclamation"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
                                                 <strong class="fg-1 small">ជិតផុតកំណត់ដាក់ពាក្យ</strong>
-                                                <span class="fg-2 noti-time">1 ថ្ងៃមុន</span>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>1 ថ្ងៃមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                អាហារូបករណ៍ <strong>MEXT Japan Scholarship</strong>
-                                                នឹងផុតកំណត់ទទួលពាក្យក្នុងពេល 2 ថ្ងៃទៀត!
+                                            <p class="mb-0 small">
+                                                អាហារូបករណ៍ <strong>MEXT Japan</strong> ផុតកំណត់ក្នុង 2 ថ្ងៃទៀត។
                                             </p>
                                         </div>
                                     </a>
                                 </div>
 
-                                <div class="noti-footer text-center p-3 bg-1 border-top">
-                                    <a href="Profile.html" class="fg-primary fw-semibold text-decoration-none small">
-                                        មើលប្រវត្តិដាក់ពាក្យទាំងអស់ <i class="fa-solid fa-arrow-right ms-1"></i>
+                                <div class="noti-footer text-center">
+                                    <a href="Profile.html"
+                                        class="noti-all-link fw-semibold text-decoration-none small d-inline-flex align-items-center gap-2">
+                                        <span>មើលប្រវត្តិដាក់ពាក្យទាំងអស់</span>
+                                        <i class="fa-solid fa-arrow-right small"></i>
                                     </a>
                                 </div>
                             </div>
@@ -238,11 +249,10 @@
                                         class="fa-regular fa-user me-3 fg-primary"></i>ព័ត៌មានផ្ទាល់ខ្លួន</a>
                                 <a class="menu-item" href="settings.html"><i
                                         class="fa-solid fa-gear me-3 fg-secondary"></i>ការកំណត់</a>
-                                <a class="menu-item" href="#" data-theme-toggle><i
-                                        class="fa-solid fa-moon me-3 fg-secondary"></i><span>ងងឹត (Dark mode)</span></a>
+                                <a class="menu-item" href="Home-Page-dark.html" data-theme-toggle><i class="fa-solid fa-moon me-3 fg-secondary"></i><span>ងងឹត (Dark mode)</span></a>
                                 <hr class="menu-divider">
                                 <a class="menu-item" href="#" data-bs-toggle="dialog" data-bs-target="#logoutDialog">
-                                    <i class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
+                                <i  class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
                             </div>
                         </div>
 
@@ -252,12 +262,13 @@
         </div>
     </nav>
 
+
     <!-- Profile Page -->
     <section class="py-12" data-bs-theme="light">
         <div class="container py-5">
 
             <!-- Profile header card -->
-            <div class="profile-card overflow-hidden mb-7">
+            <div class="profile-card overflow-hidden mb-7" data-aos="fade-down">
                 <img src="assets/img/Sokhai/profile/Cover.jpg" class="profile-cover"></img>
                 <div class="px-7 py-7">
                     <div class="d-flex flex-column md:flex-row justify-content-between md:align-items-end">
@@ -277,7 +288,7 @@
                                 data-bs-target="#editProfileDialog">
                                 <i class="fa-solid fa-pen me-2"></i>កែប្រែប្រវត្តិរូប
                             </button>
-                            <a href="#" class="btn-solid theme-primary rounded-pill">
+                            <a href="CV-Templates.html" class="btn-solid theme-primary rounded-pill">
                                 <i class="fa-solid fa-download me-2"></i>ទាញយក CV
                             </a>
                         </div>
@@ -288,27 +299,27 @@
 
             <!-- Stats -->
             <div class="row g-5 mb-7">
-                <div class="col-6 md:col-3">
-                    <div class="profile-card stat-card tone-blue">
+                <div class="col-6 md:col-3" data-aos="fade-up" data-aos-delay="0">
+                    <div class="profile-card stat-card stat-link tone-blue" data-bs-toggle="dialog" data-bs-target="#dlgApplied">
                         <div><small>ការដាក់ពាក្យ</small><b>8</b><span class="stat-note up">+2 សប្តាហ៍នេះ</span></div>
                         <span class="stat-icon"><i class="fa-solid fa-paper-plane"></i></span>
                     </div>
                 </div>
-                <div class="col-6 md:col-3">
-                    <div class="profile-card stat-card tone-green">
+                <div class="col-6 md:col-3" data-aos="fade-up" data-aos-delay="100">
+                    <div class="profile-card stat-card stat-link tone-green" data-bs-toggle="dialog" data-bs-target="#dlgSaved">
                         <div><small>ការងារបានរក្សាទុក</small><b>12</b><span class="stat-note">ការងារ</span></div>
                         <span class="stat-icon"><i class="fa-solid fa-bookmark"></i></span>
                     </div>
                 </div>
-                <div class="col-6 md:col-3">
-                    <div class="profile-card stat-card tone-teal">
+                <div class="col-6 md:col-3" data-aos="fade-up" data-aos-delay="200">
+                    <div class="profile-card stat-card stat-link tone-teal" data-bs-toggle="dialog" data-bs-target="#dlgInterview">
                         <div><small>ការសម្ភាសន៍</small><b>2</b><span class="stat-note"><i
                                     class="fa-regular fa-clock me-1"></i>ថ្ងៃនេះ</span></div>
                         <span class="stat-icon"><i class="fa-solid fa-video"></i></span>
                     </div>
                 </div>
-                <div class="col-6 md:col-3">
-                    <div class="profile-card stat-card tone-navy">
+                <div class="col-6 md:col-3" data-aos="fade-up" data-aos-delay="300">
+                    <div class="profile-card stat-card stat-link tone-navy" data-bs-toggle="dialog" data-bs-target="#dlgScholar">
                         <div><small>អាហារូបករណ៍តាមដាន</small><b>5</b><span class="stat-note">កំពុងតាមដាន</span></div>
                         <span class="stat-icon"><i class="fa-solid fa-graduation-cap"></i></span>
                     </div>
@@ -321,7 +332,7 @@
                 <div class="lg:col-4">
 
                     <!-- Contact -->
-                    <div class="profile-card p-7 mb-7">
+                    <div class="profile-card p-7 mb-7" data-aos="fade-right" data-aos-delay="0">
                         <div class="card-head">
                             <h6 class="card-title"><i class="fa-regular fa-address-card"></i>ព័ត៌មានទំនាក់ទំនង</h6>
                             <button class="icon-btn" type="button" id="editContactBtn" data-bs-toggle="dialog" data-bs-target="#dlgContact" aria-label="កែប្រែ"><i
@@ -354,7 +365,7 @@
                     </div>
 
                     <!-- Skills -->
-                    <div class="profile-card p-7">
+                    <div class="profile-card p-7" data-aos="fade-right" data-aos-delay="100">
                         <div class="card-head">
                             <h6 class="card-title"><i class="fa-solid fa-bolt"></i>ជំនាញ (Skills)</h6>
                             <span class="skill-count">7 ជំនាញ</span>
@@ -372,7 +383,7 @@
                 <div class="lg:col-8">
 
                     <!-- About -->
-                    <div class="profile-card p-7 mb-7">
+                    <div class="profile-card p-7 mb-7" data-aos="fade-up" data-aos-delay="0">
                         <div class="card-head">
                             <h5 class="card-title">អំពីខ្ញុំ (About Me)</h5>
                             <button class="icon-btn" type="button" id="editAboutBtn" data-bs-toggle="dialog" data-bs-target="#dlgAbout" aria-label="កែប្រែ"><i
@@ -387,7 +398,7 @@
                     </div>
 
                     <!-- Education -->
-                    <div class="profile-card p-7 mb-7">
+                    <div class="profile-card p-7 mb-7" data-aos="fade-up">
                         <div class="card-head">
                             <h5 class="card-title"><i class="fa-solid fa-graduation-cap"></i>ការអប់រំ (Education)</h5>
                             <button class="add-btn" type="button" id="addEduBtn" data-bs-toggle="dialog" data-bs-target="#dlgEdu">+ បន្ថែម</button>
@@ -420,7 +431,7 @@
                     </div>
 
                     <!-- Experience -->
-                    <div class="profile-card p-7 mb-7">
+                    <div class="profile-card p-7 mb-7" data-aos="fade-up">
                         <div class="card-head">
                             <h5 class="card-title"><i class="fa-solid fa-briefcase"></i>បទពិសោធន៍ និងគម្រោង (Experience
                                 &amp; Projects)</h5>
@@ -466,7 +477,7 @@
                     </div>
 
                     <!-- Applications -->
-                    <div class="profile-card p-7 mb-7">
+                    <div class="profile-card p-7 mb-7" data-aos="fade-up">
                         <div class="card-head">
                             <div>
                                 <h5 class="card-title"><i class="fa-regular fa-file-lines"></i>ការដាក់ពាក្យរបស់ខ្ញុំ (My
@@ -511,7 +522,7 @@
                     </div>
 
                     <!-- Documents -->
-                    <div class="profile-card p-7">
+                    <div class="profile-card p-7" data-aos="fade-up">
                         <div class="card-head">
                             <div>
                                 <h5 class="card-title"><i class="fa-regular fa-folder-open"></i>ឯកសាររបស់ខ្ញុំ (My
@@ -613,7 +624,7 @@
     </footer>
 
     <!-- Edit Profile Dialog (opened by the button with data-bs-target="#editProfileDialog") -->
-    <dialog class="dialog edit-dialog" id="editProfileDialog" aria-labelledby="editProfileTitle" data-bs-theme="light">
+    <dialog class="dialog edit-dialog" id="editProfileDialog" aria-labelledby="editProfileTitle" data-bs-theme="light" data-bs-target="#staticBackdropDialog" data-bs-backdrop="static">
         <form class="edit-form" method="post" action="#">
             <input type="hidden" name="section" value="profile">
 
@@ -679,7 +690,7 @@
             </div>
 
             <div class="edit-foot">
-                <button type="button" class="edit-btn cancel" data-bs-dismiss="dialog">បោះបង់ (Cancel)</button>
+                <button type="button" class="edit-btn cancel" data-bs-dismiss="dialog" >បោះបង់ (Cancel)</button>
                                 <button type="button" class="edit-btn save" data-bs-dismiss="dialog">រក្សាទុកការផ្លាស់ប្តូរ (Save
                     Changes)</button>
             </div>
@@ -687,7 +698,7 @@
     </dialog>
 
     <!-- Edit Contact Info dialog (static page: saved in this browser via localStorage) -->
-    <dialog class="dialog edit-dialog" id="dlgContact" aria-labelledby="dlgContactTitle" data-bs-theme="light">
+    <dialog class="dialog edit-dialog" id="dlgContact" aria-labelledby="dlgContactTitle" data-bs-theme="light" data-bs-target="#staticBackdropDialog" data-bs-backdrop="static">
         <form class="edit-form" method="post" action="#">
             <input type="hidden" name="section" value="contact">
             <div class="edit-head">
@@ -841,6 +852,308 @@
         </form>
     </dialog>
 
+
+    <!-- ការដាក់ពាក្យរបស់ខ្ញុំ (Applications) -->
+    <dialog class="dialog edit-dialog stat-dialog tone-blue" id="dlgApplied" aria-labelledby="dlgAppliedTitle" data-bs-theme="light">
+        <div class="edit-form">
+            <div class="edit-head">
+                <div>
+                    <h5 class="edit-title" id="dlgAppliedTitle"><i class="fa-solid fa-paper-plane"></i>ការដាក់ពាក្យរបស់ខ្ញុំ (Applications)</h5>
+                    <small class="stat-dialog-sub">សរុប ៨ ការដាក់ពាក្យ • +២ សប្តាហ៍នេះ</small>
+                </div>
+                <button type="button" class="edit-close" data-bs-dismiss="dialog" aria-label="បិទ"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="edit-body">
+                <div class="stat-chips">
+                    <span class="stat-chip">សរុប <b>8</b></span>
+                    <span class="stat-chip c-green">សម្ភាសន៍ <b>1</b></span>
+                    <span class="stat-chip c-amber">កំពុងពិនិត្យ <b>3</b></span>
+                    <span class="stat-chip c-blue">បានដាក់ពាក្យ <b>3</b></span>
+                    <span class="stat-chip c-red">មិនជាប់ <b>1</b></span>
+                </div>
+                <a href="#" class="app-item">
+                    <span class="app-ico"><i class="fa-solid fa-code"></i></span>
+                    <div class="app-body"><b>Junior Frontend Developer</b><small>ABA Bank Tech Hub • ពេញម៉ោង</small><small>ដាក់ពាក្យ: 14 តុលា 2025</small></div>
+                    <span class="status-pill status-interview">បានអញ្ជើញសម្ភាសន៍</span>
+                </a>
+                <a href="#" class="app-item">
+                    <span class="app-ico"><i class="fa-solid fa-palette"></i></span>
+                    <div class="app-body"><b>Graphic &amp; UI/UX Designer</b><small>Digital Creative Agency • Internship</small><small>ដាក់ពាក្យ: 28 តុលា 2025</small></div>
+                    <span class="status-pill status-review">កំពុងពិនិត្យ</span>
+                </a>
+                <a href="#" class="app-item">
+                    <span class="app-ico"><i class="fa-solid fa-graduation-cap"></i></span>
+                    <div class="app-body"><b>MEXT Overseas Scholarship 2027</b><small>រាជរដ្ឋាភិបាលជប៉ុន • អាហារូបករណ៍</small><small>ដាក់ពាក្យ: 10 វិច្ឆិកា 2025</small></div>
+                    <span class="status-pill status-sent">បានដាក់ពាក្យរួចរាល់</span>
+                </a>
+                <a href="#" class="app-item">
+                    <span class="app-ico"><i class="fa-solid fa-laptop-code"></i></span>
+                    <div class="app-body"><b>Web Developer Intern</b><small>Smart Axiata • Internship</small><small>ដាក់ពាក្យ: 3 វិច្ឆិកា 2025</small></div>
+                    <span class="status-pill status-review">កំពុងពិនិត្យ</span>
+                </a>
+                <a href="#" class="app-item">
+                    <span class="app-ico"><i class="fa-solid fa-headset"></i></span>
+                    <div class="app-body"><b>IT Support Officer</b><small>Wing Bank • ពេញម៉ោង</small><small>ដាក់ពាក្យ: 5 វិច្ឆិកា 2025</small></div>
+                    <span class="status-pill status-sent">បានដាក់ពាក្យរួចរាល់</span>
+                </a>
+                <a href="#" class="app-item">
+                    <span class="app-ico"><i class="fa-solid fa-pen-nib"></i></span>
+                    <div class="app-body"><b>Content Creator</b><small>Khmer Digital • ភាគម៉ោង</small><small>ដាក់ពាក្យ: 12 វិច្ឆិកា 2025</small></div>
+                    <span class="status-pill status-sent">បានដាក់ពាក្យរួចរាល់</span>
+                </a>
+                <a href="#" class="app-item">
+                    <span class="app-ico"><i class="fa-solid fa-chart-line"></i></span>
+                    <div class="app-body"><b>Business Analyst Intern</b><small>Canadia Bank • Internship</small><small>ដាក់ពាក្យ: 18 វិច្ឆិកា 2025</small></div>
+                    <span class="status-pill status-review">កំពុងពិនិត្យ</span>
+                </a>
+                <a href="#" class="app-item">
+                    <span class="app-ico"><i class="fa-solid fa-graduation-cap"></i></span>
+                    <div class="app-body"><b>KGSP Scholarship</b><small>រដ្ឋាភិបាលកូរ៉េ • អាហារូបករណ៍</small><small>ដាក់ពាក្យ: 20 វិច្ឆិកា 2025</small></div>
+                    <span class="status-pill status-rejected">មិនជាប់</span>
+                </a>
+            </div>
+            <div class="edit-foot">
+                <button type="button" class="edit-btn cancel" data-bs-dismiss="dialog">បិទ (Close)</button>
+                <a href="#" class="edit-btn save text-decoration-none">មើលទាំងអស់ <i class="fa-solid fa-arrow-right ms-1"></i></a>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- ការងារបានរក្សាទុក (Saved Jobs) -->
+    <dialog class="dialog edit-dialog stat-dialog tone-green" id="dlgSaved" aria-labelledby="dlgSavedTitle" data-bs-theme="light">
+        <div class="edit-form">
+            <div class="edit-head">
+                <div>
+                    <h5 class="edit-title" id="dlgSavedTitle"><i class="fa-solid fa-bookmark"></i>ការងារបានរក្សាទុក (Saved Jobs)</h5>
+                    <small class="stat-dialog-sub">ការងារដែលអ្នកបានរក្សាទុកសម្រាប់ដាក់ពាក្យនៅពេលក្រោយ</small>
+                </div>
+                <button type="button" class="edit-close" data-bs-dismiss="dialog" aria-label="បិទ"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="edit-body">
+                <div class="stat-row">
+                    <span class="app-ico"><i class="fa-solid fa-briefcase"></i></span>
+                    <div class="app-body">
+                        <b>Junior Backend Developer</b>
+                        <small>Sabay Digital • ភ្នំពេញ</small>
+                        <small><span class="mini-tag">ពេញម៉ោង</span> $500 - $800</small>
+                    </div>
+                    <a href="#" class="mini-btn primary text-decoration-none">ដាក់ពាក្យ</a>
+                </div>
+                <div class="stat-row">
+                    <span class="app-ico"><i class="fa-solid fa-briefcase"></i></span>
+                    <div class="app-body">
+                        <b>Digital Marketing Intern</b>
+                        <small>Cellcard • ភ្នំពេញ</small>
+                        <small><span class="mini-tag">Internship</span> $150 - $200</small>
+                    </div>
+                    <a href="#" class="mini-btn primary text-decoration-none">ដាក់ពាក្យ</a>
+                </div>
+                <div class="stat-row">
+                    <span class="app-ico"><i class="fa-solid fa-briefcase"></i></span>
+                    <div class="app-body">
+                        <b>UI/UX Designer</b>
+                        <small>Nham24 • ភ្នំពេញ</small>
+                        <small><span class="mini-tag">ពេញម៉ោង</span> $600 - $900</small>
+                    </div>
+                    <a href="#" class="mini-btn primary text-decoration-none">ដាក់ពាក្យ</a>
+                </div>
+                <div class="stat-row">
+                    <span class="app-ico"><i class="fa-solid fa-briefcase"></i></span>
+                    <div class="app-body">
+                        <b>Data Entry Assistant</b>
+                        <small>Prudential Cambodia • ភ្នំពេញ</small>
+                        <small><span class="mini-tag">ភាគម៉ោង</span> $250 - $350</small>
+                    </div>
+                    <a href="#" class="mini-btn primary text-decoration-none">ដាក់ពាក្យ</a>
+                </div>
+                <div class="stat-row">
+                    <span class="app-ico"><i class="fa-solid fa-briefcase"></i></span>
+                    <div class="app-body">
+                        <b>IT Helpdesk Intern</b>
+                        <small>ACLEDA Bank • ភ្នំពេញ</small>
+                        <small><span class="mini-tag">Internship</span> $120 - $180</small>
+                    </div>
+                    <a href="#" class="mini-btn primary text-decoration-none">ដាក់ពាក្យ</a>
+                </div>
+                <div class="stat-row">
+                    <span class="app-ico"><i class="fa-solid fa-briefcase"></i></span>
+                    <div class="app-body">
+                        <b>Mobile App Developer</b>
+                        <small>PiPay • ភ្នំពេញ</small>
+                        <small><span class="mini-tag">ពេញម៉ោង</span> $700 - $1,100</small>
+                    </div>
+                    <a href="#" class="mini-btn primary text-decoration-none">ដាក់ពាក្យ</a>
+                </div>
+                <div class="stat-row">
+                    <span class="app-ico"><i class="fa-solid fa-briefcase"></i></span>
+                    <div class="app-body">
+                        <b>Social Media Assistant</b>
+                        <small>Grab Cambodia • ភ្នំពេញ</small>
+                        <small><span class="mini-tag">ភាគម៉ោង</span> $200 - $300</small>
+                    </div>
+                    <a href="#" class="mini-btn primary text-decoration-none">ដាក់ពាក្យ</a>
+                </div>
+                <div class="stat-row">
+                    <span class="app-ico"><i class="fa-solid fa-briefcase"></i></span>
+                    <div class="app-body">
+                        <b>QA Tester Intern</b>
+                        <small>Mekong NET • ភ្នំពេញ</small>
+                        <small><span class="mini-tag">Internship</span> $150 - $200</small>
+                    </div>
+                    <a href="#" class="mini-btn primary text-decoration-none">ដាក់ពាក្យ</a>
+                </div>
+                <div class="stat-row">
+                    <span class="app-ico"><i class="fa-solid fa-briefcase"></i></span>
+                    <div class="app-body">
+                        <b>System Administrator</b>
+                        <small>Metfone • ភ្នំពេញ</small>
+                        <small><span class="mini-tag">ពេញម៉ោង</span> $600 - $850</small>
+                    </div>
+                    <a href="#" class="mini-btn primary text-decoration-none">ដាក់ពាក្យ</a>
+                </div>
+                <div class="stat-row">
+                    <span class="app-ico"><i class="fa-solid fa-briefcase"></i></span>
+                    <div class="app-body">
+                        <b>Graphic Designer</b>
+                        <small>Angkor Beer • ភ្នំពេញ</small>
+                        <small><span class="mini-tag">ពេញម៉ោង</span> $450 - $650</small>
+                    </div>
+                    <a href="#" class="mini-btn primary text-decoration-none">ដាក់ពាក្យ</a>
+                </div>
+                <div class="stat-row">
+                    <span class="app-ico"><i class="fa-solid fa-briefcase"></i></span>
+                    <div class="app-body">
+                        <b>Research Assistant</b>
+                        <small>CDRI • ភ្នំពេញ</small>
+                        <small><span class="mini-tag">ភាគម៉ោង</span> $300 - $400</small>
+                    </div>
+                    <a href="#" class="mini-btn primary text-decoration-none">ដាក់ពាក្យ</a>
+                </div>
+                <div class="stat-row">
+                    <span class="app-ico"><i class="fa-solid fa-briefcase"></i></span>
+                    <div class="app-body">
+                        <b>Project Coordinator Intern</b>
+                        <small>World Vision • ភ្នំពេញ</small>
+                        <small><span class="mini-tag">Internship</span> $150 - $220</small>
+                    </div>
+                    <a href="#" class="mini-btn primary text-decoration-none">ដាក់ពាក្យ</a>
+                </div>
+            </div>
+            <div class="edit-foot">
+                <button type="button" class="edit-btn cancel" data-bs-dismiss="dialog">បិទ (Close)</button>
+                <a href="Internship.html" class="edit-btn save text-decoration-none">ស្វែងរកការងារបន្ថែម <i class="fa-solid fa-arrow-right ms-1"></i></a>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- ការសម្ភាសន៍ថ្ងៃនេះ (Today's Interviews) -->
+    <dialog class="dialog edit-dialog stat-dialog tone-teal" id="dlgInterview" aria-labelledby="dlgInterviewTitle" data-bs-theme="light">
+        <div class="edit-form">
+            <div class="edit-head">
+                <div>
+                    <h5 class="edit-title" id="dlgInterviewTitle"><i class="fa-solid fa-video"></i>ការសម្ភាសន៍ថ្ងៃនេះ (Today's Interviews)</h5>
+                    <small class="stat-dialog-sub">អ្នកមានការសម្ភាសន៍ ២ នៅថ្ងៃនេះ</small>
+                </div>
+                <button type="button" class="edit-close" data-bs-dismiss="dialog" aria-label="បិទ"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="edit-body">
+                <div class="iv-card">
+                    <div class="iv-time"><i class="fa-regular fa-clock"></i>09:30 ព្រឹក</div>
+                    <div class="app-body">
+                        <b>Junior Frontend Developer</b>
+                        <small>ABA Bank Tech Hub</small>
+                        <small><i class="fa-solid fa-video me-1"></i>Zoom • ជាមួយ HR Manager • ១ ម៉ោង</small>
+                    </div>
+                    <a href="#" class="mini-btn primary text-decoration-none">ចូលបន្ទប់សម្ភាសន៍</a>
+                </div>
+                <div class="iv-card">
+                    <div class="iv-time"><i class="fa-regular fa-clock"></i>02:00 រសៀល</div>
+                    <div class="app-body">
+                        <b>Graphic &amp; UI/UX Designer</b>
+                        <small>Digital Creative Agency</small>
+                        <small><i class="fa-solid fa-location-dot me-1"></i>ផ្ទាល់ (Onsite) • ផ្លូវ ២៧៨, បឹងកេងកង១ • ៤៥ នាទី</small>
+                    </div>
+                    <a href="#" class="mini-btn primary text-decoration-none">មើលទីតាំង</a>
+                </div>
+                <div class="stat-tip"><i class="fa-regular fa-lightbulb"></i>
+                    <span>គន្លឹះ: ចូលបន្ទប់សម្ភាសន៍មុន ១០ នាទី ហើយពិនិត្យមីក្រូហ្វូន និងកាមេរ៉ារបស់អ្នក។</span></div>
+            </div>
+            <div class="edit-foot">
+                <button type="button" class="edit-btn cancel" data-bs-dismiss="dialog">បិទ (Close)</button>
+                <a href="#" class="edit-btn save text-decoration-none">មើលកាលវិភាគទាំងអស់ <i class="fa-solid fa-arrow-right ms-1"></i></a>
+            </div>
+        </div>
+    </dialog>
+
+    <!-- អាហារូបករណ៍តាមដាន (Tracked Scholarships) -->
+    <dialog class="dialog edit-dialog stat-dialog tone-navy" id="dlgScholar" aria-labelledby="dlgScholarTitle" data-bs-theme="light">
+        <div class="edit-form">
+            <div class="edit-head">
+                <div>
+                    <h5 class="edit-title" id="dlgScholarTitle"><i class="fa-solid fa-graduation-cap"></i>អាហារូបករណ៍តាមដាន (Tracked Scholarships)</h5>
+                    <small class="stat-dialog-sub">កំពុងតាមដាន ៥ អាហារូបករណ៍</small>
+                </div>
+                <button type="button" class="edit-close" data-bs-dismiss="dialog" aria-label="បិទ"><i class="fa-solid fa-xmark"></i></button>
+            </div>
+            <div class="edit-body">
+                <div class="stat-row">
+                    <span class="app-ico"><i class="fa-solid fa-graduation-cap"></i></span>
+                    <div class="app-body">
+                        <b>MEXT Overseas Scholarship 2027</b>
+                        <small>រាជរដ្ឋាភិបាលជប៉ុន • ជប៉ុន</small>
+                        <small><i class="fa-regular fa-calendar me-1"></i>ផុតកំណត់: 30 មករា 2026</small>
+                        <div class="sch-bar"><span style="width:80%"></span></div>
+                        <small class="sch-step">បានដាក់ពាក្យរួចរាល់ • 80%</small>
+                    </div>
+                </div>
+                <div class="stat-row">
+                    <span class="app-ico"><i class="fa-solid fa-graduation-cap"></i></span>
+                    <div class="app-body">
+                        <b>KGSP Graduate Scholarship</b>
+                        <small>រដ្ឋាភិបាលកូរ៉េ • កូរ៉េខាងត្បូង</small>
+                        <small><i class="fa-regular fa-calendar me-1"></i>ផុតកំណត់: 15 កុម្ភៈ 2026</small>
+                        <div class="sch-bar"><span style="width:40%"></span></div>
+                        <small class="sch-step">កំពុងរៀបចំឯកសារ • 40%</small>
+                    </div>
+                </div>
+                <div class="stat-row">
+                    <span class="app-ico"><i class="fa-solid fa-graduation-cap"></i></span>
+                    <div class="app-body">
+                        <b>Chevening Scholarship</b>
+                        <small>រាជរដ្ឋាភិបាលអង់គ្លេស • ចក្រភពអង់គ្លេស</small>
+                        <small><i class="fa-regular fa-calendar me-1"></i>ផុតកំណត់: 07 វិច្ឆិកា 2026</small>
+                        <div class="sch-bar"><span style="width:20%"></span></div>
+                        <small class="sch-step">កំពុងស្រាវជ្រាវ • 20%</small>
+                    </div>
+                </div>
+                <div class="stat-row">
+                    <span class="app-ico"><i class="fa-solid fa-graduation-cap"></i></span>
+                    <div class="app-body">
+                        <b>Australia Awards</b>
+                        <small>រដ្ឋាភិបាលអូស្ត្រាលី • អូស្ត្រាលី</small>
+                        <small><i class="fa-regular fa-calendar me-1"></i>ផុតកំណត់: 30 មេសា 2026</small>
+                        <div class="sch-bar"><span style="width:55%"></span></div>
+                        <small class="sch-step">សរសេរលិខិតបញ្ជាក់ • 55%</small>
+                    </div>
+                </div>
+                <div class="stat-row">
+                    <span class="app-ico"><i class="fa-solid fa-graduation-cap"></i></span>
+                    <div class="app-body">
+                        <b>Fulbright Scholarship</b>
+                        <small>រដ្ឋាភិបាលសហរដ្ឋអាមេរិក • សហរដ្ឋអាមេរិក</small>
+                        <small><i class="fa-regular fa-calendar me-1"></i>ផុតកំណត់: 01 ឧសភា 2026</small>
+                        <div class="sch-bar"><span style="width:10%"></span></div>
+                        <small class="sch-step">ទើបចាប់ផ្តើមតាមដាន • 10%</small>
+                    </div>
+                </div>
+            </div>
+            <div class="edit-foot">
+                <button type="button" class="edit-btn cancel" data-bs-dismiss="dialog">បិទ (Close)</button>
+                <a href="scholarship.html" class="edit-btn save text-decoration-none">ស្វែងរកអាហារូបករណ៍ <i class="fa-solid fa-arrow-right ms-1"></i></a>
+            </div>
+        </div>
+    </dialog>
+
     <!-- Logout confirmation -->
     <dialog class="dialog rounded-6 border-0" id="logoutDialog" data-bs-theme="light">
         <div class="dialog-body p-7 text-center">
@@ -871,9 +1184,35 @@
         import * as bootstrap from './assets/vendor/bootstrap/js/bootstrap.bundle.js';
         window.bootstrap = bootstrap;
     </script>
-
-
-
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 80,
+            easing: 'ease-out-cubic'
+        });
+    </script>
+    <script>
+        (function () {
+            var btn = document.getElementById('markAllReadBtn');
+            var pill = document.getElementById('notiCountPill');
+            var badge = document.getElementById('notiBadge');
+            if (!btn) return;
+            btn.addEventListener('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                document.querySelectorAll('.noti-menu .menu-item.unread').forEach(function (item) {
+                    item.classList.remove('unread');
+                });
+                if (pill) pill.textContent = '0 ថ្មី';
+                if (badge) badge.style.display = 'none';
+                btn.disabled = true;
+                btn.style.opacity = '0.5';
+            });
+        })();
+    </script>
 </body>
 
 </html>

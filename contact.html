@@ -27,7 +27,8 @@
     <!-- hover -->
     <link rel="stylesheet" href="assets/css/hover.css">
 
-
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 
 </head>
 
@@ -73,13 +74,12 @@
                     <ul class="navbar-nav m-auto lg:mb-0 mb-3 lg:align-items-center ">
 
                         <li class="nav-item">
-                            <a class="nav-link" aria-current="page" href="Home-Page.html">ទំព័រដើម</a>
+                            <a class="nav-link hvr-underline-from-center" aria-current="page" href="Home-Page.html">ទំព័រដើម</a>
                         </li>
 
                         <!-- Jobs Menu -->
                         <li class="nav-item">
-                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu"
-                                aria-expanded="false">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu" aria-expanded="false">
                                 ការងារ (Jobs) <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
@@ -87,8 +87,8 @@
                                         class="fa-solid fa-user-graduate me-3 fg-info hat"></i>ការងារហាត់ការ
                                     (Internship)</a>
                                 <a class="menu-item" href="part-time.html"><i
-                                        class="fa-solid fa-clock me-3 fg-warning"></i>ការងារភាគម៉ោង (Part-time)</a>
-                                <a class="menu-item" href="Home-Page.html#featured-section"><i
+                                        class="fa-solid fa-clock me-3 fg-warning"></i>ការងារក្រៅម៉ោង (Part-time)</a>
+                                <a class="menu-item" href="full-time.html"><i
                                         class="fa-solid fa-briefcase me-3 fg-success"></i>ការងារពេញម៉ោង
                                     (Full-time)</a>
 
@@ -97,13 +97,15 @@
 
                         <!-- Scholarships Menu -->
                         <li class="nav-item">
-                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu"
-                                aria-expanded="false">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu" aria-expanded="false">
                                 អាហារូបករណ៍ <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
+                                <a class="menu-item" href="schorlarship.html">
+                                    <i class="fa-solid fa-graduation-cap me-3 fg-warning"></i>អាហារូបករណ៍ទូទៅ (All Scholarships)</a>
                                 <a class="menu-item" href="local.html"><i
-                                        class="fa-solid fa-flag me-3 fg-danger"></i>អាហារូបករណ៍ក្នុងប្រទេស (Local)</a>
+                                        class="fa-solid fa-flag me-3 fg-danger"></i>អាហារូបករណ៍ក្នុងប្រទេស
+                                    (Local)</a>
                                 <a class="menu-item" href="international.html"><i
                                         class="fa-solid fa-globe me-3 fg-primary"></i>អាហារូបករណ៍ក្រៅប្រទេស
                                     (International)</a>
@@ -113,14 +115,12 @@
 
                         <!-- Career Resources Menu -->
                         <li class="nav-item">
-                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu"
-                                aria-expanded="false">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu" aria-expanded="false">
                                 ឯកសារផ្សេងៗ <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
                                 <a class="menu-item" href="Cv-Cover-letter.html"><i
-                                        class="fa-solid fa-file-lines me-3 fg-primary"></i>គន្លឹះសរសេរ CV &
-                                    ពាក្យការងារ</a>
+                                        class="fa-solid fa-file-lines me-3 fg-primary"></i>គន្លឹះសរសេរ CV & ពាក្យការងារ</a>
                                 <a class="menu-item" href="Cv-Cover-letter.html"><i
                                         class="fa-solid fa-download me-3 fg-success"></i>ទាញយក CV Templates
                                     ឥតគិតថ្លៃ</a>
@@ -156,73 +156,84 @@
                             </button>
 
                             <div class="menu noti-menu shadow-lg" aria-labelledby="notificationDropdown">
-                                <div
-                                    class="noti-header d-flex justify-content-between align-items-center bg-1 p-5 border-bottom">
-                                    <h6 class="m-0 fw-bold fg-1 fs-md">
-                                        <i class="fa-solid fa-bell fg-primary me-3"></i>ការជូនដំណឹង (Notifications)
+                                <div class="noti-header d-flex justify-content-between align-items-center">
+                                    <h6 class="m-0 fw-bold fg-1 d-flex align-items-center gap-2">
+                                        <i class="fa-solid fa-bell fg-primary"></i>
+                                        <span>ការជូនដំណឹង</span>
+                                        <span class="noti-count-pill" id="notiCountPill">3 ថ្មី</span>
                                     </h6>
+                                    <button type="button" class="noti-mark-btn" id="markAllReadBtn">
+                                        <i class="fa-solid fa-check-double me-1"></i>អានទាំងអស់
+                                    </button>
                                 </div>
 
                                 <div class="noti-list">
                                     <!-- Alert 1: Application Sent -->
-                                    <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5"
-                                        href="#">
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="Profile.html">
                                         <div
                                             class="noti-icon bg-subtle-success fg-emphasis-success rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-circle-check fs-md"></i>
+                                            <i class="fa-solid fa-circle-check"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
                                                 <strong class="fg-1 small">ដាក់ពាក្យជោគជ័យ</strong>
-                                                <span class="fg-2 noti-time">10 នាទីមុន</span>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>10 នាទីមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                ការដាក់ពាក្យរបស់អ្នកសម្រាប់ <strong>Junior Web Developer</strong>
-                                                ត្រូវបានបញ្ជូនជោគជ័យ។
+                                            <p class="mb-0 small">
+                                                ពាក្យសុំសម្រាប់ <strong>Junior Web Developer</strong> ត្រូវបានបញ្ជូន។
                                             </p>
                                         </div>
                                     </a>
 
                                     <!-- Alert 2: CV Status / Interview Alert -->
-                                    <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5"
-                                        href="#">
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="Profile.html">
                                         <div
                                             class="noti-icon bg-subtle-primary fg-emphasis-primary rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-user-tie fs-md"></i>
+                                            <i class="fa-solid fa-user-tie"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
-                                                <strong class="fg-1 small">កំពុងពិនិត្យ CV / ហៅសម្ភាសន៍</strong>
-                                                <span class="fg-2 noti-time">2 ម៉ោងមុន</span>
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
+                                                <strong class="fg-1 small">អញ្ជើញចូលសម្ភាសន៍</strong>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>2 ម៉ោងមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                ធនាគារ <strong>ABA Bank</strong> បានពិនិត្យ CV របស់អ្នក
-                                                និងបានអញ្ជើញអ្នកចូលរួមសម្ភាសន៍។
+                                            <p class="mb-0 small">
+                                                <strong>ABA Bank</strong> បានពិនិត្យ CV និងអញ្ជើញអ្នកសម្ភាសន៍។
                                             </p>
                                         </div>
                                     </a>
+
                                     <!-- Alert 3: Deadline Alert -->
-                                    <a class="menu-item p-5 unread d-flex align-items-start gap-5" href="#">
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="international.html">
                                         <div
                                             class="noti-icon bg-subtle-warning fg-emphasis-warning rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-triangle-exclamation fs-md"></i>
+                                            <i class="fa-solid fa-triangle-exclamation"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
                                                 <strong class="fg-1 small">ជិតផុតកំណត់ដាក់ពាក្យ</strong>
-                                                <span class="fg-2 noti-time">1 ថ្ងៃមុន</span>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>1 ថ្ងៃមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                អាហារូបករណ៍ <strong>MEXT Japan Scholarship</strong>
-                                                នឹងផុតកំណត់ទទួលពាក្យក្នុងពេល 2 ថ្ងៃទៀត!
+                                            <p class="mb-0 small">
+                                                អាហារូបករណ៍ <strong>MEXT Japan</strong> ផុតកំណត់ក្នុង 2 ថ្ងៃទៀត។
                                             </p>
                                         </div>
                                     </a>
                                 </div>
 
-                                <div class="noti-footer text-center p-3 bg-1 border-top">
-                                    <a href="Profile.html" class="fg-primary fw-semibold text-decoration-none small">
-                                        មើលប្រវត្តិដាក់ពាក្យទាំងអស់ <i class="fa-solid fa-arrow-right ms-1"></i>
+                                <div class="noti-footer text-center">
+                                    <a href="Profile.html"
+                                        class="noti-all-link fw-semibold text-decoration-none small d-inline-flex align-items-center gap-2">
+                                        <span>មើលប្រវត្តិដាក់ពាក្យទាំងអស់</span>
+                                        <i class="fa-solid fa-arrow-right small"></i>
                                     </a>
                                 </div>
                             </div>
@@ -242,11 +253,10 @@
                                         class="fa-regular fa-user me-3 fg-primary"></i>ព័ត៌មានផ្ទាល់ខ្លួន</a>
                                 <a class="menu-item" href="settings.html"><i
                                         class="fa-solid fa-gear me-3 fg-secondary"></i>ការកំណត់</a>
-                                <a class="menu-item" href="#" data-theme-toggle><i
-                                        class="fa-solid fa-moon me-3 fg-secondary"></i><span>ងងឹត (Dark mode)</span></a>
+                                <a class="menu-item" href="Home-Page-dark.html" data-theme-toggle><i class="fa-solid fa-moon me-3 fg-secondary"></i><span>ងងឹត (Dark mode)</span></a>
                                 <hr class="menu-divider">
                                 <a class="menu-item" href="#" data-bs-toggle="dialog" data-bs-target="#logoutDialog">
-                                    <i class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
+                                <i  class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
                             </div>
                         </div>
 
@@ -259,9 +269,10 @@
 
 
 
+
     <!-- HERO -->
     <section class="contact-hero">
-        <div class="container text-center">
+        <div class="container text-center" data-aos="fade-up">
 
             <div class="breadcrumb-text mb-4">
                 <a href="index.html" style="color: var(--cb-main);">ទំព័រដើម</a>
@@ -292,7 +303,7 @@
     <section class="contact-section">
         <div class="container">
 
-            <div class="mb-5">
+            <div class="mb-5" data-aos="fade-up">
                 <span class=" fw-bold small" style="color: var(--cb-main);">CONTACT INFORMATION</span>
 
                 <h2 class="section-title mt-2">
@@ -307,7 +318,7 @@
             <div class="row g-4">
 
                 <!-- EMAIL -->
-                <div class="col-12 md:col-6 lg:col-3">
+                <div class="col-12 md:col-6 lg:col-3" data-aos="fade-up" data-aos-delay="0">
                     <div class="contact-card">
 
                         <div class="contact-icon icon-blue">
@@ -329,7 +340,7 @@
                 </div>
 
                 <!-- PHONE -->
-                <div class="col-12 md:col-6 lg:col-3">
+                <div class="col-12 md:col-6 lg:col-3" data-aos="fade-up" data-aos-delay="100">
                     <div class="contact-card">
 
                         <div class="contact-icon icon-green">
@@ -351,7 +362,7 @@
                 </div>
 
                 <!-- LOCATION -->
-                <div class="col-12 md:col-6 lg:col-3">
+                <div class="col-12 md:col-6 lg:col-3" data-aos="fade-up" data-aos-delay="200">
                     <div class="contact-card">
 
                         <div class="contact-icon icon-orange">
@@ -374,7 +385,7 @@
                 </div>
 
                 <!-- WORKING HOURS -->
-                <div class="col-12 md:col-6 lg:col-3">
+                <div class="col-12 md:col-6 lg:col-3" data-aos="fade-up" data-aos-delay="300">
                     <div class="contact-card">
 
                         <div class="contact-icon icon-purple">
@@ -410,7 +421,7 @@
             <div class="row g-5">
 
                 <!-- FORM -->
-                <div class="col-12 lg:col-8">
+                <div class="col-12 lg:col-8" data-aos="fade-right">
 
                     <div class="form-card">
 
@@ -469,41 +480,63 @@
                                 <!-- CATEGORY -->
                                 <div class="col-12 md:col-6">
 
-                                    <label for="category" class="form-label">
+                                    <label for="category" class="form-label d-block">
                                         ប្រភេទសំណួរ <span class="required">*</span>
                                     </label>
 
-                                    <select class="form-select" id="category" required>
+                                    <div class="cb-select" id="categorySelectWrapper">
+                                        <select class="form-select visually-hidden" id="category" required tabindex="-1" aria-hidden="true">
+                                            <option value="" selected disabled>ជ្រើសរើសប្រភេទសំណួរ</option>
+                                            <option value="Jobs">ការងារ និង Internship</option>
+                                            <option value="Scholarship">អាហារូបករណ៍</option>
+                                            <option value="Partnership">ភាពជាដៃគូ</option>
+                                            <option value="Technical">ជំនួយបច្ចេកទេស</option>
+                                            <option value="Account">គណនីអ្នកប្រើប្រាស់</option>
+                                            <option value="Other">ផ្សេងៗ</option>
+                                        </select>
 
-                                        <option value="" selected disabled>
-                                            ជ្រើសរើសប្រភេទសំណួរ
-                                        </option>
+                                        <button type="button" class="cb-select-trigger is-placeholder" id="categoryTrigger"
+                                            aria-haspopup="listbox" aria-expanded="false" aria-labelledby="categoryTrigger">
+                                            <span class="cb-select-value">
+                                                <span class="cb-select-icon is-empty"><i class="fa-solid fa-layer-group"></i></span>
+                                                <span class="cb-select-text">ជ្រើសរើសប្រភេទសំណួរ</span>
+                                            </span>
+                                            <i class="fa-solid fa-chevron-down cb-select-arrow" aria-hidden="true"></i>
+                                        </button>
 
-                                        <option value="Jobs">
-                                            ការងារ និង Internship
-                                        </option>
-
-                                        <option value="Scholarship">
-                                            អាហារូបករណ៍
-                                        </option>
-
-                                        <option value="Partnership">
-                                            ភាពជាដៃគូ
-                                        </option>
-
-                                        <option value="Technical">
-                                            ជំនួយបច្ចេកទេស
-                                        </option>
-
-                                        <option value="Account">
-                                            គណនីអ្នកប្រើប្រាស់
-                                        </option>
-
-                                        <option value="Other">
-                                            ផ្សេងៗ
-                                        </option>
-
-                                    </select>
+                                        <ul class="cb-select-menu" role="listbox" aria-label="ប្រភេទសំណួរ">
+                                            <li class="cb-select-option" role="option" data-value="Jobs" data-icon="fa-solid fa-briefcase" data-tone="blue" aria-selected="false">
+                                                <span class="cb-opt-badge tone-blue"><i class="fa-solid fa-briefcase"></i></span>
+                                                <span class="cb-opt-label">ការងារ និង Internship</span>
+                                                <i class="fa-solid fa-check cb-opt-check" aria-hidden="true"></i>
+                                            </li>
+                                            <li class="cb-select-option" role="option" data-value="Scholarship" data-icon="fa-solid fa-graduation-cap" data-tone="green" aria-selected="false">
+                                                <span class="cb-opt-badge tone-green"><i class="fa-solid fa-graduation-cap"></i></span>
+                                                <span class="cb-opt-label">អាហារូបករណ៍</span>
+                                                <i class="fa-solid fa-check cb-opt-check" aria-hidden="true"></i>
+                                            </li>
+                                            <li class="cb-select-option" role="option" data-value="Partnership" data-icon="fa-solid fa-handshake" data-tone="orange" aria-selected="false">
+                                                <span class="cb-opt-badge tone-orange"><i class="fa-solid fa-handshake"></i></span>
+                                                <span class="cb-opt-label">ភាពជាដៃគូ</span>
+                                                <i class="fa-solid fa-check cb-opt-check" aria-hidden="true"></i>
+                                            </li>
+                                            <li class="cb-select-option" role="option" data-value="Technical" data-icon="fa-solid fa-screwdriver-wrench" data-tone="purple" aria-selected="false">
+                                                <span class="cb-opt-badge tone-purple"><i class="fa-solid fa-screwdriver-wrench"></i></span>
+                                                <span class="cb-opt-label">ជំនួយបច្ចេកទេស</span>
+                                                <i class="fa-solid fa-check cb-opt-check" aria-hidden="true"></i>
+                                            </li>
+                                            <li class="cb-select-option" role="option" data-value="Account" data-icon="fa-solid fa-user-gear" data-tone="teal" aria-selected="false">
+                                                <span class="cb-opt-badge tone-teal"><i class="fa-solid fa-user-gear"></i></span>
+                                                <span class="cb-opt-label">គណនីអ្នកប្រើប្រាស់</span>
+                                                <i class="fa-solid fa-check cb-opt-check" aria-hidden="true"></i>
+                                            </li>
+                                            <li class="cb-select-option" role="option" data-value="Other" data-icon="fa-solid fa-circle-dot" data-tone="slate" aria-selected="false">
+                                                <span class="cb-opt-badge tone-slate"><i class="fa-solid fa-circle-dot"></i></span>
+                                                <span class="cb-opt-label">ផ្សេងៗ</span>
+                                                <i class="fa-solid fa-check cb-opt-check" aria-hidden="true"></i>
+                                            </li>
+                                        </ul>
+                                    </div>
 
                                 </div>
 
@@ -576,7 +609,7 @@
 
 
                 <!-- RIGHT SIDE INFORMATION -->
-                <div class="col-12 lg:col-4">
+                <div class="col-12 lg:col-4" data-aos="fade-left" data-aos-delay="150">
 
                     <!-- SUPPORT -->
                     <div class="side-card">
@@ -698,7 +731,7 @@
     <section class="faq-section" id="faq">
     <div class="container">
 
-        <div class="faq-head">
+        <div class="faq-head" data-aos="fade-up">
             <span class="faq-badge">
                 មជ្ឈមណ្ឌលជំនួយ CareerBridge
             </span>
@@ -706,14 +739,14 @@
             <p>ស្វែងរកចម្លើយចំពោះសំណួរទូទៅ និងស្វែងយល់បន្ថែមអំពីសេវាកម្មរបស់ <strong>CareerBridge</strong></p>
         </div>
 
-        <div class="faq-tabs" role="tablist">
+        <div class="faq-tabs" role="tablist" data-aos="fade-up" data-aos-delay="100">
             <button class="faq-tab active" type="button" data-filter="all">ទាំងអស់ (All)</button>
             <button class="faq-tab" type="button" data-filter="about">អំពី CareerBridge</button>
             <button class="faq-tab" type="button" data-filter="career">ការងារ &amp; CV</button>
             <button class="faq-tab" type="button" data-filter="scholarship">អាហារូបករណ៍</button>
         </div>
 
-        <div class="faq-list">
+        <div class="faq-list" data-aos="fade-up" data-aos-delay="150">
 
             <details class="faq-item" name="faqGroup" data-cat="about" open>
                 <summary class="faq-q">
@@ -765,7 +798,7 @@
 
         </div>
 
-        <div class="faq-cta">
+        <div class="faq-cta" data-aos="zoom-in">
             <div>
                 <h3>នៅតែមានចម្ងល់បន្ថែមទៀតទេ?</h3>
                 <p>ក្រុមការងារ CareerBridge រីករាយនឹងជួយឆ្លើយតបរាល់សំណួររបស់អ្នកជានិច្ច។</p>
@@ -788,7 +821,7 @@
     <section class="map-section" id="office-location">
         <div class="container">
 
-            <div class="mb-4">
+            <div class="mb-4" data-aos="fade-up">
 
                 <span class="fw-bold small" style="color: var(--cb-main);">
                     OUR LOCATION
@@ -805,7 +838,7 @@
 
             </div>
 
-            <div class="map-wrapper">
+            <div class="map-wrapper" data-aos="fade-up" data-aos-delay="100">
 
                 <iframe
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3588.076772899044!2d104.89075227459863!3d11.572390144008828!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3109519e706d9cdf%3A0xb0bf13884e6cd05f!2sANT%20Technology%20Training%20Center!5e1!3m2!1sen!2skh!4v1794291575453!5m2!1sen!2skh"
@@ -928,8 +961,127 @@
     </script>
     <script src="assets/JS/contact.js"></script>
 
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 80,
+            easing: 'ease-out-cubic'
+        });
+    </script>
 
+    <!-- Custom Category Select -->
+    <script>
+        (function () {
+            const wrapper = document.getElementById('categorySelectWrapper');
+            if (!wrapper) return;
 
+            const nativeSelect = document.getElementById('category');
+            const trigger = document.getElementById('categoryTrigger');
+            const triggerIcon = trigger.querySelector('.cb-select-icon');
+            const triggerText = trigger.querySelector('.cb-select-text');
+            const options = Array.from(wrapper.querySelectorAll('.cb-select-option'));
+            let focusedIndex = -1;
+
+            function setOpen(open) {
+                wrapper.classList.toggle('is-open', open);
+                trigger.setAttribute('aria-expanded', String(open));
+                if (!open) {
+                    focusedIndex = -1;
+                    options.forEach(o => o.classList.remove('is-focused'));
+                }
+            }
+
+            function selectOption(opt) {
+                const value = opt.dataset.value;
+                const icon = opt.dataset.icon;
+                const tone = opt.dataset.tone;
+                const label = opt.querySelector('.cb-opt-label').textContent.trim();
+
+                nativeSelect.value = value;
+                nativeSelect.dispatchEvent(new Event('change', { bubbles: true }));
+
+                trigger.classList.remove('is-placeholder');
+                triggerIcon.className = 'cb-select-icon tone-' + tone;
+                triggerIcon.innerHTML = '<i class="' + icon + '"></i>';
+                triggerText.textContent = label;
+
+                options.forEach(o => {
+                    const selected = o === opt;
+                    o.classList.toggle('is-selected', selected);
+                    o.setAttribute('aria-selected', String(selected));
+                });
+
+                setOpen(false);
+                trigger.focus();
+            }
+
+            trigger.addEventListener('click', () => {
+                setOpen(!wrapper.classList.contains('is-open'));
+            });
+
+            options.forEach(opt => {
+                opt.addEventListener('click', () => selectOption(opt));
+            });
+
+            trigger.addEventListener('keydown', (e) => {
+                const isOpen = wrapper.classList.contains('is-open');
+                if (e.key === 'ArrowDown' || e.key === 'ArrowUp') {
+                    e.preventDefault();
+                    if (!isOpen) setOpen(true);
+                    focusedIndex = e.key === 'ArrowDown'
+                        ? (focusedIndex + 1) % options.length
+                        : (focusedIndex - 1 + options.length) % options.length;
+                    options.forEach((o, i) => o.classList.toggle('is-focused', i === focusedIndex));
+                } else if (e.key === 'Enter' && isOpen && focusedIndex >= 0) {
+                    e.preventDefault();
+                    selectOption(options[focusedIndex]);
+                } else if (e.key === 'Escape' && isOpen) {
+                    setOpen(false);
+                }
+            });
+
+            document.addEventListener('click', (e) => {
+                if (!wrapper.contains(e.target)) setOpen(false);
+            });
+
+            const form = wrapper.closest('form');
+            if (form) {
+                form.addEventListener('reset', () => {
+                    trigger.classList.add('is-placeholder');
+                    triggerIcon.className = 'cb-select-icon is-empty';
+                    triggerIcon.innerHTML = '<i class="fa-solid fa-layer-group"></i>';
+                    triggerText.textContent = 'ជ្រើសរើសប្រភេទសំណួរ';
+                    options.forEach(o => {
+                        o.classList.remove('is-selected');
+                        o.setAttribute('aria-selected', 'false');
+                    });
+                });
+            }
+        })();
+    </script>
+
+    <script>
+        (function () {
+            var btn = document.getElementById('markAllReadBtn');
+            var pill = document.getElementById('notiCountPill');
+            var badge = document.getElementById('notiBadge');
+            if (!btn) return;
+            btn.addEventListener('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                document.querySelectorAll('.noti-menu .menu-item.unread').forEach(function (item) {
+                    item.classList.remove('unread');
+                });
+                if (pill) pill.textContent = '0 ថ្មី';
+                if (badge) badge.style.display = 'none';
+                btn.disabled = true;
+                btn.style.opacity = '0.5';
+            });
+        })();
+    </script>
 
 </body>
 
