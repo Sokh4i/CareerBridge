@@ -87,7 +87,7 @@
                                         class="fa-solid fa-user-graduate me-3 fg-info hat"></i>ការងារហាត់ការ
                                     (Internship)</a>
                                 <a class="menu-item" href="part-time.html"><i
-                                        class="fa-solid fa-clock me-3 fg-warning"></i>ការងារភាគម៉ោង (Part-time)</a>
+                                        class="fa-solid fa-clock me-3 fg-warning"></i>ការងារក្រៅម៉ោង (Part-time)</a>
                                 <a class="menu-item" href="full-time.html"><i
                                         class="fa-solid fa-briefcase me-3 fg-success"></i>ការងារពេញម៉ោង
                                     (Full-time)</a>
@@ -156,74 +156,84 @@
                             </button>
 
                             <div class="menu noti-menu shadow-lg" aria-labelledby="notificationDropdown">
-                                <div
-                                    class="noti-header d-flex justify-content-between align-items-center bg-1 p-5 border-bottom">
-                                    <h6 class="m-0 fw-bold fg-1 fs-md">
-                                        <i class="fa-solid fa-bell fg-primary me-3"></i>ការជូនដំណឹង (Notifications)
+                                <div class="noti-header d-flex justify-content-between align-items-center">
+                                    <h6 class="m-0 fw-bold fg-1 d-flex align-items-center gap-2">
+                                        <i class="fa-solid fa-bell fg-primary"></i>
+                                        <span>ការជូនដំណឹង</span>
+                                        <span class="noti-count-pill" id="notiCountPill">3 ថ្មី</span>
                                     </h6>
+                                    <button type="button" class="noti-mark-btn" id="markAllReadBtn">
+                                        <i class="fa-solid fa-check-double me-1"></i>អានទាំងអស់
+                                    </button>
                                 </div>
 
                                 <div class="noti-list">
                                     <!-- Alert 1: Application Sent -->
-                                    <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5"
-                                        href="#">
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="Profile.html">
                                         <div
                                             class="noti-icon bg-subtle-success fg-emphasis-success rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-circle-check fs-md"></i>
+                                            <i class="fa-solid fa-circle-check"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
                                                 <strong class="fg-1 small">ដាក់ពាក្យជោគជ័យ</strong>
-                                                <span class="fg-2 noti-time">10 នាទីមុន</span>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>10 នាទីមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                ការដាក់ពាក្យរបស់អ្នកសម្រាប់ <strong>Junior Web Developer</strong>
-                                                ត្រូវបានបញ្ជូនជោគជ័យ។
+                                            <p class="mb-0 small">
+                                                ពាក្យសុំសម្រាប់ <strong>Junior Web Developer</strong> ត្រូវបានបញ្ជូន។
                                             </p>
                                         </div>
                                     </a>
 
                                     <!-- Alert 2: CV Status / Interview Alert -->
-                                    <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5"
-                                        href="#">
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="Profile.html">
                                         <div
                                             class="noti-icon bg-subtle-primary fg-emphasis-primary rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-user-tie fs-md"></i>
+                                            <i class="fa-solid fa-user-tie"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
-                                                <strong class="fg-1 small">កំពុងពិនិត្យ CV / ហៅសម្ភាសន៍</strong>
-                                                <span class="fg-2 noti-time">2 ម៉ោងមុន</span>
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
+                                                <strong class="fg-1 small">អញ្ជើញចូលសម្ភាសន៍</strong>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>2 ម៉ោងមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                ធនាគារ <strong>ABA Bank</strong> បានពិនិត្យ CV របស់អ្នក
-                                                និងបានអញ្ជើញអ្នកចូលរួមសម្ភាសន៍។
+                                            <p class="mb-0 small">
+                                                <strong>ABA Bank</strong> បានពិនិត្យ CV និងអញ្ជើញអ្នកសម្ភាសន៍។
                                             </p>
                                         </div>
                                     </a>
-                                     <!-- Alert 3: Deadline Alert -->
-                                    <a class="menu-item p-5 unread d-flex align-items-start gap-5" href="#">
+
+                                    <!-- Alert 3: Deadline Alert -->
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="international.html">
                                         <div
                                             class="noti-icon bg-subtle-warning fg-emphasis-warning rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-triangle-exclamation fs-md"></i>
+                                            <i class="fa-solid fa-triangle-exclamation"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
                                                 <strong class="fg-1 small">ជិតផុតកំណត់ដាក់ពាក្យ</strong>
-                                                <span class="fg-2 noti-time">1 ថ្ងៃមុន</span>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>1 ថ្ងៃមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                អាហារូបករណ៍ <strong>MEXT Japan Scholarship</strong>
-                                                នឹងផុតកំណត់ទទួលពាក្យក្នុងពេល 2 ថ្ងៃទៀត!
+                                            <p class="mb-0 small">
+                                                អាហារូបករណ៍ <strong>MEXT Japan</strong> ផុតកំណត់ក្នុង 2 ថ្ងៃទៀត។
                                             </p>
                                         </div>
                                     </a>
                                 </div>
 
-                                <div class="noti-footer text-center p-3 bg-1 border-top">
+                                <div class="noti-footer text-center">
                                     <a href="Profile.html"
-                                        class="fg-primary fw-semibold text-decoration-none small">
-                                        មើលប្រវត្តិដាក់ពាក្យទាំងអស់ <i class="fa-solid fa-arrow-right ms-1"></i>
+                                        class="noti-all-link fw-semibold text-decoration-none small d-inline-flex align-items-center gap-2">
+                                        <span>មើលប្រវត្តិដាក់ពាក្យទាំងអស់</span>
+                                        <i class="fa-solid fa-arrow-right small"></i>
                                     </a>
                                 </div>
                             </div>
@@ -1050,6 +1060,26 @@
                     });
                 });
             }
+        })();
+    </script>
+
+    <script>
+        (function () {
+            var btn = document.getElementById('markAllReadBtn');
+            var pill = document.getElementById('notiCountPill');
+            var badge = document.getElementById('notiBadge');
+            if (!btn) return;
+            btn.addEventListener('click', function (e) {
+                e.preventDefault();
+                e.stopPropagation();
+                document.querySelectorAll('.noti-menu .menu-item.unread').forEach(function (item) {
+                    item.classList.remove('unread');
+                });
+                if (pill) pill.textContent = '0 ថ្មី';
+                if (badge) badge.style.display = 'none';
+                btn.disabled = true;
+                btn.style.opacity = '0.5';
+            });
         })();
     </script>
 

@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="km">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Part-time Jobs | CareerBridge</title>
-  <meta name="description" content="Browse part-time jobs in Cambodia by location and category, and apply in a few steps.">
+  <title>ការងារភាគម៉ោង | CareerBridge</title>
+  <meta name="description" content="ស្វែងរកការងារភាគម៉ោងនៅកម្ពុជាតាមទីតាំង និងប្រភេទការងារ ហើយដាក់ពាក្យបានយ៉ាងងាយស្រួល។">
 
   <!-- Google Fonts (Kantumruy Pro & Inter) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -20,13 +20,12 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
   <!-- site header/footer, then this page (loaded last so it can override) -->
   <link rel="stylesheet" href="assets/css/navbar-footer.css">
-  <link rel="stylesheet" href="assets/css/jobs.css">
+  <link rel="stylesheet" href="assets/css/part-time.css">
   <link rel="stylesheet" href="assets/css/hover.css">
 </head>
 
 <body class="jobs-page">
-
-    <!-- Top Announcement Bar -->
+ <!-- Top Announcement Bar -->
     <div class="top-bar py-3">
         <div class="container d-flex justify-content-between align-items-center">
             <div>
@@ -79,7 +78,7 @@
                                         class="fa-solid fa-user-graduate me-3 fg-info hat"></i>ការងារហាត់ការ
                                     (Internship)</a>
                                 <a class="menu-item" href="part-time.html"><i
-                                        class="fa-solid fa-clock me-3 fg-warning"></i>ការងារភាគម៉ោង (Part-time)</a>
+                                        class="fa-solid fa-clock me-3 fg-warning"></i>ការងារក្រៅម៉ោង (Part-time)</a>
                                 <a class="menu-item" href="full-time.html"><i
                                         class="fa-solid fa-briefcase me-3 fg-success"></i>ការងារពេញម៉ោង
                                     (Full-time)</a>
@@ -148,74 +147,84 @@
                             </button>
 
                             <div class="menu noti-menu shadow-lg" aria-labelledby="notificationDropdown">
-                                <div
-                                    class="noti-header d-flex justify-content-between align-items-center bg-1 p-5 border-bottom">
-                                    <h6 class="m-0 fw-bold fg-1 fs-md">
-                                        <i class="fa-solid fa-bell fg-primary me-3"></i>ការជូនដំណឹង (Notifications)
+                                <div class="noti-header d-flex justify-content-between align-items-center">
+                                    <h6 class="m-0 fw-bold fg-1 d-flex align-items-center gap-2">
+                                        <i class="fa-solid fa-bell fg-primary"></i>
+                                        <span>ការជូនដំណឹង</span>
+                                        <span class="noti-count-pill" id="notiCountPill">3 ថ្មី</span>
                                     </h6>
+                                    <button type="button" class="noti-mark-btn" id="markAllReadBtn">
+                                        <i class="fa-solid fa-check-double me-1"></i>អានទាំងអស់
+                                    </button>
                                 </div>
 
                                 <div class="noti-list">
                                     <!-- Alert 1: Application Sent -->
-                                    <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5"
-                                        href="#">
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="Profile.html">
                                         <div
                                             class="noti-icon bg-subtle-success fg-emphasis-success rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-circle-check fs-md"></i>
+                                            <i class="fa-solid fa-circle-check"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
                                                 <strong class="fg-1 small">ដាក់ពាក្យជោគជ័យ</strong>
-                                                <span class="fg-2 noti-time">10 នាទីមុន</span>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>10 នាទីមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                ការដាក់ពាក្យរបស់អ្នកសម្រាប់ <strong>Junior Web Developer</strong>
-                                                ត្រូវបានបញ្ជូនជោគជ័យ។
+                                            <p class="mb-0 small">
+                                                ពាក្យសុំសម្រាប់ <strong>Junior Web Developer</strong> ត្រូវបានបញ្ជូន។
                                             </p>
                                         </div>
                                     </a>
 
                                     <!-- Alert 2: CV Status / Interview Alert -->
-                                    <a class="menu-item p-5 border-bottom unread d-flex align-items-start gap-5"
-                                        href="#">
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="Profile.html">
                                         <div
                                             class="noti-icon bg-subtle-primary fg-emphasis-primary rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-user-tie fs-md"></i>
+                                            <i class="fa-solid fa-user-tie"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
-                                                <strong class="fg-1 small">កំពុងពិនិត្យ CV / ហៅសម្ភាសន៍</strong>
-                                                <span class="fg-2 noti-time">2 ម៉ោងមុន</span>
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
+                                                <strong class="fg-1 small">អញ្ជើញចូលសម្ភាសន៍</strong>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>2 ម៉ោងមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                ធនាគារ <strong>ABA Bank</strong> បានពិនិត្យ CV របស់អ្នក
-                                                និងបានអញ្ជើញអ្នកចូលរួមសម្ភាសន៍។
+                                            <p class="mb-0 small">
+                                                <strong>ABA Bank</strong> បានពិនិត្យ CV និងអញ្ជើញអ្នកសម្ភាសន៍។
                                             </p>
                                         </div>
                                     </a>
-                                     <!-- Alert 3: Deadline Alert -->
-                                    <a class="menu-item p-5 unread d-flex align-items-start gap-5" href="#">
+
+                                    <!-- Alert 3: Deadline Alert -->
+                                    <a class="menu-item unread d-flex align-items-start gap-3" href="international.html">
                                         <div
                                             class="noti-icon bg-subtle-warning fg-emphasis-warning rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
-                                            <i class="fa-solid fa-triangle-exclamation fs-md"></i>
+                                            <i class="fa-solid fa-triangle-exclamation"></i>
                                         </div>
                                         <div class="flex-grow-1 text-wrap">
-                                            <div class="d-flex justify-content-between align-items-center mb-1">
+                                            <div class="d-flex justify-content-between align-items-center gap-2 mb-1">
                                                 <strong class="fg-1 small">ជិតផុតកំណត់ដាក់ពាក្យ</strong>
-                                                <span class="fg-2 noti-time">1 ថ្ងៃមុន</span>
+                                                <span class="noti-time d-inline-flex align-items-center gap-2">
+                                                    <span>1 ថ្ងៃមុន</span>
+                                                    <span class="noti-dot" aria-hidden="true"></span>
+                                                </span>
                                             </div>
-                                            <p class="mb-0 fg-2 small lh-sm">
-                                                អាហារូបករណ៍ <strong>MEXT Japan Scholarship</strong>
-                                                នឹងផុតកំណត់ទទួលពាក្យក្នុងពេល 2 ថ្ងៃទៀត!
+                                            <p class="mb-0 small">
+                                                អាហារូបករណ៍ <strong>MEXT Japan</strong> ផុតកំណត់ក្នុង 2 ថ្ងៃទៀត។
                                             </p>
                                         </div>
                                     </a>
                                 </div>
 
-                                <div class="noti-footer text-center p-3 bg-1 border-top">
+                                <div class="noti-footer text-center">
                                     <a href="Profile.html"
-                                        class="fg-primary fw-semibold text-decoration-none small">
-                                        មើលប្រវត្តិដាក់ពាក្យទាំងអស់ <i class="fa-solid fa-arrow-right ms-1"></i>
+                                        class="noti-all-link fw-semibold text-decoration-none small d-inline-flex align-items-center gap-2">
+                                        <span>មើលប្រវត្តិដាក់ពាក្យទាំងអស់</span>
+                                        <i class="fa-solid fa-arrow-right small"></i>
                                     </a>
                                 </div>
                             </div>
@@ -247,7 +256,6 @@
             </dialog>
         </div>
     </nav>
-
 
 
   <!-- ============ HERO ============ -->
@@ -302,8 +310,7 @@
             Service</label>
           <label class="btn btn-sm btn-outline btn-check filter"><input type="radio" name="cat" id="cat-retail"> Retail
             &amp; Sales</label>
-          <label class="btn btn-sm btn-outline btn-check filter"><input type="radio" name="cat" id="cat-education">
-            Education</label>
+          <label class="btn btn-sm btn-outline btn-check filter"><input type="radio" name="cat" id="cat-education">អប់រំ</label>
           <label class="btn btn-sm btn-outline btn-check filter"><input type="radio" name="cat" id="cat-online"> Online
             &amp; Admin</label>
         </div>
@@ -317,7 +324,7 @@
 
             <div class="job-media">
               <i class="job-media-icon fa-solid fa-mug-hot" aria-hidden="true"></i>
-              <span class="job-pill">Food &amp; Service</span>
+              <span class="job-pill">ម្ហូបអាហារ និងសេវាកម្ម</span>
               <div class="company-logo" aria-hidden="true"></div>
             </div>
 
@@ -334,20 +341,20 @@
                 </label>
               </div>
 
-              <p class="job-price"><strong class="pay">$1.25–2</strong> <span class="per">/ hour</span></p>
+              <p class="job-price"><strong class="pay">$1.25–2</strong> <span class="per">/ ម៉ោង</span></p>
 
               <ul class="job-meta">
                 <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>២៨ វិច្ឆិកា ២០២៦</span></li>
-                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>20 hrs/week</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>20 ម៉ោង/សប្តាហ៍</span></li>
                 <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>ភ្នំពេញ</span></li>
-                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Evenings</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · ពេលល្ងាច</span></li>
               </ul>
             </div>
 
             <div class="job-footer">
               <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-1"
                 data-bs-backdrop="static"
-                aria-haspopup="dialog" aria-controls="applyModal-1">Apply <i class="fa-solid fa-arrow-right"
+                aria-haspopup="dialog" aria-controls="applyModal-1">ដាក់ពាក្យ <i class="fa-solid fa-arrow-right"
                   aria-hidden="true"></i></button>
             </div>
 
@@ -360,7 +367,7 @@
 
             <div class="job-media">
               <i class="job-media-icon fa-solid fa-utensils" aria-hidden="true"></i>
-              <span class="job-pill">Food &amp; Service</span>
+              <span class="job-pill">ម្ហូបអាហារ និងសេវាកម្ម</span>
               <div class="company-logo" aria-hidden="true"></div>
             </div>
 
@@ -377,20 +384,20 @@
                 </label>
               </div>
 
-              <p class="job-price"><strong class="pay">$100–150</strong> <span class="per">/ month</span></p>
+              <p class="job-price"><strong class="pay">$100–150</strong> <span class="per">/ ខែ</span></p>
 
               <ul class="job-meta">
                 <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>៥ ធ្នូ ២០២៦</span></li>
-                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>16 hrs/week</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>16 ម៉ោង/សប្តាហ៍</span></li>
                 <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>សៀមរាប</span></li>
-                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Weekends</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · ចុងសប្តាហ៍</span></li>
               </ul>
             </div>
 
             <div class="job-footer">
               <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-2"
                 data-bs-backdrop="static"
-                aria-haspopup="dialog" aria-controls="applyModal-2">Apply <i class="fa-solid fa-arrow-right"
+                aria-haspopup="dialog" aria-controls="applyModal-2">ដាក់ពាក្យ <i class="fa-solid fa-arrow-right"
                   aria-hidden="true"></i></button>
             </div>
 
@@ -403,7 +410,7 @@
 
             <div class="job-media">
               <i class="job-media-icon fa-solid fa-bread-slice" aria-hidden="true"></i>
-              <span class="job-pill">Food &amp; Service</span>
+              <span class="job-pill">ម្ហូបអាហារ និងសេវាកម្ម</span>
               <div class="company-logo" aria-hidden="true"></div>
             </div>
 
@@ -420,20 +427,20 @@
                 </label>
               </div>
 
-              <p class="job-price"><strong class="pay">$100–140</strong> <span class="per">/ month</span></p>
+              <p class="job-price"><strong class="pay">$100–140</strong> <span class="per">/ ខែ</span></p>
 
               <ul class="job-meta">
                 <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>១២ ធ្នូ ២០២៦</span></li>
-                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>18 hrs/week</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>18 ម៉ោង/សប្តាហ៍</span></li>
                 <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>បាត់ដំបង</span></li>
-                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Mornings</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · ពេលព្រឹក</span></li>
               </ul>
             </div>
 
             <div class="job-footer">
               <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-3"
                 data-bs-backdrop="static"
-                aria-haspopup="dialog" aria-controls="applyModal-3">Apply <i class="fa-solid fa-arrow-right"
+                aria-haspopup="dialog" aria-controls="applyModal-3">ដាក់ពាក្យ <i class="fa-solid fa-arrow-right"
                   aria-hidden="true"></i></button>
             </div>
 
@@ -446,7 +453,7 @@
 
             <div class="job-media">
               <i class="job-media-icon fa-solid fa-bag-shopping" aria-hidden="true"></i>
-              <span class="job-pill">Retail &amp; Sales</span>
+              <span class="job-pill">លក់រាយ និងការលក់</span>
               <div class="company-logo" aria-hidden="true"></div>
             </div>
 
@@ -463,20 +470,20 @@
                 </label>
               </div>
 
-              <p class="job-price"><strong class="pay">$110–170</strong> <span class="per">/ month</span></p>
+              <p class="job-price"><strong class="pay">$110–170</strong> <span class="per">/ ខែ</span></p>
 
               <ul class="job-meta">
                 <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>២០ វិច្ឆិកា ២០២៦</span></li>
-                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>20 hrs/week</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>20 ម៉ោង/សប្តាហ៍</span></li>
                 <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>ភ្នំពេញ</span></li>
-                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Flexible</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · បត់បែន</span></li>
               </ul>
             </div>
 
             <div class="job-footer">
               <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-4"
                 data-bs-backdrop="static"
-                aria-haspopup="dialog" aria-controls="applyModal-4">Apply <i class="fa-solid fa-arrow-right"
+                aria-haspopup="dialog" aria-controls="applyModal-4">ដាក់ពាក្យ <i class="fa-solid fa-arrow-right"
                   aria-hidden="true"></i></button>
             </div>
 
@@ -489,7 +496,7 @@
 
             <div class="job-media">
               <i class="job-media-icon fa-solid fa-cash-register" aria-hidden="true"></i>
-              <span class="job-pill">Retail &amp; Sales</span>
+              <span class="job-pill">លក់រាយ និងការលក់</span>
               <div class="company-logo" aria-hidden="true"></div>
             </div>
 
@@ -506,20 +513,20 @@
                 </label>
               </div>
 
-              <p class="job-price"><strong class="pay">$110–160</strong> <span class="per">/ month</span></p>
+              <p class="job-price"><strong class="pay">$110–160</strong> <span class="per">/ ខែ</span></p>
 
               <ul class="job-meta">
                 <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>៣០ វិច្ឆិកា ២០២៦</span></li>
-                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>20 hrs/week</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>20 ម៉ោង/សប្តាហ៍</span></li>
                 <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>សៀមរាប</span></li>
-                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Evenings</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · ពេលល្ងាច</span></li>
               </ul>
             </div>
 
             <div class="job-footer">
               <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-5"
                 data-bs-backdrop="static"
-                aria-haspopup="dialog" aria-controls="applyModal-5">Apply <i class="fa-solid fa-arrow-right"
+                aria-haspopup="dialog" aria-controls="applyModal-5">ដាក់ពាក្យ <i class="fa-solid fa-arrow-right"
                   aria-hidden="true"></i></button>
             </div>
 
@@ -532,7 +539,7 @@
 
             <div class="job-media">
               <i class="job-media-icon fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
-              <span class="job-pill">Retail &amp; Sales</span>
+              <span class="job-pill">លក់រាយ និងការលក់</span>
               <div class="company-logo" aria-hidden="true"></div>
             </div>
 
@@ -549,20 +556,20 @@
                 </label>
               </div>
 
-              <p class="job-price"><strong class="pay">$120–180</strong> <span class="per">/ month</span></p>
+              <p class="job-price"><strong class="pay">$120–180</strong> <span class="per">/ ខែ</span></p>
 
               <ul class="job-meta">
                 <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>១៥ ធ្នូ ២០២៦</span></li>
-                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>16 hrs/week</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>16 ម៉ោង/សប្តាហ៍</span></li>
                 <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>ភ្នំពេញ</span></li>
-                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Weekends</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · ចុងសប្តាហ៍</span></li>
               </ul>
             </div>
 
             <div class="job-footer">
               <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-6"
                 data-bs-backdrop="static"
-                aria-haspopup="dialog" aria-controls="applyModal-6">Apply <i class="fa-solid fa-arrow-right"
+                aria-haspopup="dialog" aria-controls="applyModal-6">ដាក់ពាក្យ <i class="fa-solid fa-arrow-right"
                   aria-hidden="true"></i></button>
             </div>
 
@@ -575,7 +582,7 @@
 
             <div class="job-media">
               <i class="job-media-icon fa-solid fa-book-open" aria-hidden="true"></i>
-              <span class="job-pill">Education</span>
+              <span class="job-pill">អប់រំ</span>
               <div class="company-logo" aria-hidden="true"></div>
             </div>
 
@@ -592,20 +599,20 @@
                 </label>
               </div>
 
-              <p class="job-price"><strong class="pay">$2.50–4</strong> <span class="per">/ hour</span></p>
+              <p class="job-price"><strong class="pay">$2.50–4</strong> <span class="per">/ ម៉ោង</span></p>
 
               <ul class="job-meta">
                 <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>២៥ វិច្ឆិកា ២០២៦</span></li>
-                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>12 hrs/week</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>12 ម៉ោង/សប្តាហ៍</span></li>
                 <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>ភ្នំពេញ</span></li>
-                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Evenings</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · ពេលល្ងាច</span></li>
               </ul>
             </div>
 
             <div class="job-footer">
               <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-7"
                 data-bs-backdrop="static"
-                aria-haspopup="dialog" aria-controls="applyModal-7">Apply <i class="fa-solid fa-arrow-right"
+                aria-haspopup="dialog" aria-controls="applyModal-7">ដាក់ពាក្យ <i class="fa-solid fa-arrow-right"
                   aria-hidden="true"></i></button>
             </div>
 
@@ -618,7 +625,7 @@
 
             <div class="job-media">
               <i class="job-media-icon fa-solid fa-calculator" aria-hidden="true"></i>
-              <span class="job-pill">Education</span>
+              <span class="job-pill">អប់រំ</span>
               <div class="company-logo" aria-hidden="true"></div>
             </div>
 
@@ -635,20 +642,20 @@
                 </label>
               </div>
 
-              <p class="job-price"><strong class="pay">$3–5</strong> <span class="per">/ hour</span></p>
+              <p class="job-price"><strong class="pay">$3–5</strong> <span class="per">/ ម៉ោង</span></p>
 
               <ul class="job-meta">
                 <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>១០ ធ្នូ ២០២៦</span></li>
-                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>10 hrs/week</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>10 ម៉ោង/សប្តាហ៍</span></li>
                 <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>ធ្វើការពីគ្រប់ទីកន្លែង</span></li>
-                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Remote</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · ពីចម្ងាយ</span></li>
               </ul>
             </div>
 
             <div class="job-footer">
               <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-8"
                 data-bs-backdrop="static"
-                aria-haspopup="dialog" aria-controls="applyModal-8">Apply <i class="fa-solid fa-arrow-right"
+                aria-haspopup="dialog" aria-controls="applyModal-8">ដាក់ពាក្យ <i class="fa-solid fa-arrow-right"
                   aria-hidden="true"></i></button>
             </div>
 
@@ -661,7 +668,7 @@
 
             <div class="job-media">
               <i class="job-media-icon fa-solid fa-chalkboard-user" aria-hidden="true"></i>
-              <span class="job-pill">Education</span>
+              <span class="job-pill">អប់រំ</span>
               <div class="company-logo" aria-hidden="true"></div>
             </div>
 
@@ -678,20 +685,20 @@
                 </label>
               </div>
 
-              <p class="job-price"><strong class="pay">$100–150</strong> <span class="per">/ month</span></p>
+              <p class="job-price"><strong class="pay">$100–150</strong> <span class="per">/ ខែ</span></p>
 
               <ul class="job-meta">
                 <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>៦ ធ្នូ ២០២៦</span></li>
-                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>15 hrs/week</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>15 ម៉ោង/សប្តាហ៍</span></li>
                 <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>បាត់ដំបង</span></li>
-                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Afternoons</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · ពេលរសៀល</span></li>
               </ul>
             </div>
 
             <div class="job-footer">
               <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-9"
                 data-bs-backdrop="static"
-                aria-haspopup="dialog" aria-controls="applyModal-9">Apply <i class="fa-solid fa-arrow-right"
+                aria-haspopup="dialog" aria-controls="applyModal-9">ដាក់ពាក្យ <i class="fa-solid fa-arrow-right"
                   aria-hidden="true"></i></button>
             </div>
 
@@ -704,7 +711,7 @@
 
             <div class="job-media">
               <i class="job-media-icon fa-solid fa-share-nodes" aria-hidden="true"></i>
-              <span class="job-pill">Online &amp; Admin</span>
+              <span class="job-pill">អនឡាញ និងរដ្ឋបាល</span>
               <div class="company-logo" aria-hidden="true"></div>
             </div>
 
@@ -721,20 +728,20 @@
                 </label>
               </div>
 
-              <p class="job-price"><strong class="pay">$120–180</strong> <span class="per">/ month</span></p>
+              <p class="job-price"><strong class="pay">$120–180</strong> <span class="per">/ ខែ</span></p>
 
               <ul class="job-meta">
                 <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>១៨ ធ្នូ ២០២៦</span></li>
-                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>15 hrs/week</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>15 ម៉ោង/សប្តាហ៍</span></li>
                 <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>ធ្វើការពីគ្រប់ទីកន្លែង</span></li>
-                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Remote</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · ពីចម្ងាយ</span></li>
               </ul>
             </div>
 
             <div class="job-footer">
               <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-10"
                 data-bs-backdrop="static"
-                aria-haspopup="dialog" aria-controls="applyModal-10">Apply <i class="fa-solid fa-arrow-right"
+                aria-haspopup="dialog" aria-controls="applyModal-10">ដាក់ពាក្យ <i class="fa-solid fa-arrow-right"
                   aria-hidden="true"></i></button>
             </div>
 
@@ -747,7 +754,7 @@
 
             <div class="job-media">
               <i class="job-media-icon fa-solid fa-keyboard" aria-hidden="true"></i>
-              <span class="job-pill">Online &amp; Admin</span>
+              <span class="job-pill">អនឡាញ និងរដ្ឋបាល</span>
               <div class="company-logo" aria-hidden="true"></div>
             </div>
 
@@ -764,20 +771,20 @@
                 </label>
               </div>
 
-              <p class="job-price"><strong class="pay">$100–160</strong> <span class="per">/ month</span></p>
+              <p class="job-price"><strong class="pay">$100–160</strong> <span class="per">/ ខែ</span></p>
 
               <ul class="job-meta">
                 <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>២២ វិច្ឆិកា ២០២៦</span></li>
-                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>20 hrs/week</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>20 ម៉ោង/សប្តាហ៍</span></li>
                 <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>ភ្នំពេញ</span></li>
-                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Afternoons</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · ពេលរសៀល</span></li>
               </ul>
             </div>
 
             <div class="job-footer">
               <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-11"
                 data-bs-backdrop="static"
-                aria-haspopup="dialog" aria-controls="applyModal-11">Apply <i class="fa-solid fa-arrow-right"
+                aria-haspopup="dialog" aria-controls="applyModal-11">ដាក់ពាក្យ <i class="fa-solid fa-arrow-right"
                   aria-hidden="true"></i></button>
             </div>
 
@@ -790,7 +797,7 @@
 
             <div class="job-media">
               <i class="job-media-icon fa-solid fa-headset" aria-hidden="true"></i>
-              <span class="job-pill">Online &amp; Admin</span>
+              <span class="job-pill">អនឡាញ និងរដ្ឋបាល</span>
               <div class="company-logo" aria-hidden="true"></div>
             </div>
 
@@ -807,20 +814,20 @@
                 </label>
               </div>
 
-              <p class="job-price"><strong class="pay">$120–180</strong> <span class="per">/ month</span></p>
+              <p class="job-price"><strong class="pay">$120–180</strong> <span class="per">/ ខែ</span></p>
 
               <ul class="job-meta">
                 <li><i class="fa-regular fa-calendar" aria-hidden="true"></i><span><span class="visually-hidden">ដាក់ពាក្យមុន </span>៨ ធ្នូ ២០២៦</span></li>
-                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>20 hrs/week</span></li>
+                <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i><span>20 ម៉ោង/សប្តាហ៍</span></li>
                 <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>ធ្វើការពីគ្រប់ទីកន្លែង</span></li>
-                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · Remote</span></li>
+                <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i><span>ភាគម៉ោង · ពីចម្ងាយ</span></li>
               </ul>
             </div>
 
             <div class="job-footer">
               <button type="button" class="btn btn-apply" data-bs-toggle="dialog" data-bs-target="#applyModal-12"
                 data-bs-backdrop="static"
-                aria-haspopup="dialog" aria-controls="applyModal-12">Apply <i class="fa-solid fa-arrow-right"
+                aria-haspopup="dialog" aria-controls="applyModal-12">ដាក់ពាក្យ <i class="fa-solid fa-arrow-right"
                   aria-hidden="true"></i></button>
             </div>
 
@@ -844,7 +851,7 @@
           <div class="apply-cover">
             <i class="fa-solid fa-mug-hot" aria-hidden="true"></i>
             <div class="company-logo" aria-hidden="true"></div>
-            <span class="cover-pill"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i> Food &amp; Service</span>
+            <span class="cover-pill"><i class="fa-solid fa-mug-hot" aria-hidden="true"></i> ម្ហូបអាហារ និងសេវាកម្ម</span>
           </div>
 
           <div class="apply-info">
@@ -852,53 +859,53 @@
             <p class="apply-company">Brew &amp; Bean Café</p>
 
             <ul class="apply-chips">
-              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $1.25–2 / hour</li>
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $1.25–2 / ម៉ោង</li>
               <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
-              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 20 hrs/week · Evenings</li>
-              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Phnom Penh</li>
-              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 20 ម៉ោង/សប្តាហ៍ · ពេលល្ងាច</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ភ្នំពេញ</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> នៅការិយាល័យ</li>
             </ul>
 
-            <p class="apply-dates">Closing date <strong>28 Nov 2026</strong></p>
+            <p class="apply-dates">កាលបរិច្ឆេទបិទទទួលពាក្យ <strong>28 វិច្ឆិកា ២០២៦</strong></p>
           </div>
         </section>
 
         <section class="apply-form" id="apply-fields-1" aria-labelledby="applyFormTitle-1">
-          <h4 class="apply-form-title" id="applyFormTitle-1">Your application</h4>
-          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+          <h4 class="apply-form-title" id="applyFormTitle-1">ពាក្យសុំការងាររបស់អ្នក</h4>
+          <p class="apply-form-note">ប្រអប់ដែលមានសញ្ញា <span class="req-mark" aria-hidden="true">*</span> ត្រូវតែបំពេញ។</p>
 
           <div class="apply-fields">
             <div>
-              <label class="form-label req" for="name-1">Full name</label>
-              <input type="text" class="form-control" id="name-1" name="Full name" placeholder="Your full name"
+              <label class="form-label req" for="name-1">ឈ្មោះពេញ</label>
+              <input type="text" class="form-control" id="name-1" name="Full name" placeholder="បញ្ចូលឈ្មោះពេញរបស់អ្នក"
                 autocomplete="name" required>
             </div>
             <div>
-              <label class="form-label req" for="email-1">Email</label>
+              <label class="form-label req" for="email-1">អ៊ីមែល</label>
               <input type="email" class="form-control" id="email-1" name="Email" placeholder="you@email.com"
                 autocomplete="email" required>
             </div>
             <div>
-              <label class="form-label req" for="phone-1">Phone</label>
+              <label class="form-label req" for="phone-1">លេខទូរស័ព្ទ</label>
               <input type="tel" class="form-control" id="phone-1" name="Phone" placeholder="012 345 678"
                 autocomplete="tel" required>
             </div>
             <div>
-              <label class="form-label" for="avail-1">Available days &amp; hours</label>
+              <label class="form-label" for="avail-1">ថ្ងៃ និងម៉ោងដែលអាចធ្វើការបាន</label>
               <input type="text" class="form-control" id="avail-1" name="Availability"
-                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+                placeholder="ឧ. ច័ន្ទ–សុក្រ ក្រោយម៉ោង ៥ ល្ងាច និងចុងសប្តាហ៍">
             </div>
             <div class="wide">
-              <label class="form-label" for="cv-1">Upload your CV</label>
+              <label class="form-label" for="cv-1">បញ្ចូលឯកសារ CV របស់អ្នក</label>
               <input type="file" class="form-control cv-file" id="cv-1" name="CV file"
                 accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 aria-describedby="cvHint-1">
-              <small class="field-hint" id="cvHint-1">PDF, DOC or DOCX file.</small>
+              <small class="field-hint" id="cvHint-1">ឯកសារ PDF, DOC ឬ DOCX។</small>
             </div>
             <div class="wide">
-              <label class="form-label" for="msg-1">Why do you want this part-time job?</label>
+              <label class="form-label" for="msg-1">ហេតុអ្វីបានជាអ្នកចង់ធ្វើការងារភាគម៉ោងនេះ?</label>
               <textarea class="form-control" id="msg-1" name="Message" rows="3"
-                placeholder="Write a short message"></textarea>
+                placeholder="សរសេរសារខ្លីៗអំពីអ្នក"></textarea>
             </div>
           </div>
         </section>
@@ -906,8 +913,8 @@
       </div>
 
       <div class="apply-foot">
-        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
-        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>បោះបង់</button>
+        <button type="submit" class="btn btn-sm btn-apply">ផ្ញើពាក្យសុំ</button>
       </div>
     </form>
   </dialog>
@@ -923,7 +930,7 @@
           <div class="apply-cover">
             <i class="fa-solid fa-utensils" aria-hidden="true"></i>
             <div class="company-logo" aria-hidden="true"></div>
-            <span class="cover-pill"><i class="fa-solid fa-utensils" aria-hidden="true"></i> Food &amp; Service</span>
+            <span class="cover-pill"><i class="fa-solid fa-utensils" aria-hidden="true"></i> ម្ហូបអាហារ និងសេវាកម្ម</span>
           </div>
 
           <div class="apply-info">
@@ -931,53 +938,53 @@
             <p class="apply-company">Khmer Kitchen</p>
 
             <ul class="apply-chips">
-              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $100–150 / month</li>
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $100–150 / ខែ</li>
               <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
-              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 16 hrs/week · Weekends</li>
-              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Siem Reap</li>
-              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 16 ម៉ោង/សប្តាហ៍ · ចុងសប្តាហ៍</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> សៀមរាប</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> នៅការិយាល័យ</li>
             </ul>
 
-            <p class="apply-dates">Closing date <strong>5 Dec 2026</strong></p>
+            <p class="apply-dates">កាលបរិច្ឆេទបិទទទួលពាក្យ <strong>5 ធ្នូ ២០២៦</strong></p>
           </div>
         </section>
 
         <section class="apply-form" id="apply-fields-2" aria-labelledby="applyFormTitle-2">
-          <h4 class="apply-form-title" id="applyFormTitle-2">Your application</h4>
-          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+          <h4 class="apply-form-title" id="applyFormTitle-2">ពាក្យសុំការងាររបស់អ្នក</h4>
+          <p class="apply-form-note">ប្រអប់ដែលមានសញ្ញា <span class="req-mark" aria-hidden="true">*</span> ត្រូវតែបំពេញ។</p>
 
           <div class="apply-fields">
             <div>
-              <label class="form-label req" for="name-2">Full name</label>
-              <input type="text" class="form-control" id="name-2" name="Full name" placeholder="Your full name"
+              <label class="form-label req" for="name-2">ឈ្មោះពេញ</label>
+              <input type="text" class="form-control" id="name-2" name="Full name" placeholder="បញ្ចូលឈ្មោះពេញរបស់អ្នក"
                 autocomplete="name" required>
             </div>
             <div>
-              <label class="form-label req" for="email-2">Email</label>
+              <label class="form-label req" for="email-2">អ៊ីមែល</label>
               <input type="email" class="form-control" id="email-2" name="Email" placeholder="you@email.com"
                 autocomplete="email" required>
             </div>
             <div>
-              <label class="form-label req" for="phone-2">Phone</label>
+              <label class="form-label req" for="phone-2">លេខទូរស័ព្ទ</label>
               <input type="tel" class="form-control" id="phone-2" name="Phone" placeholder="012 345 678"
                 autocomplete="tel" required>
             </div>
             <div>
-              <label class="form-label" for="avail-2">Available days &amp; hours</label>
+              <label class="form-label" for="avail-2">ថ្ងៃ និងម៉ោងដែលអាចធ្វើការបាន</label>
               <input type="text" class="form-control" id="avail-2" name="Availability"
-                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+                placeholder="ឧ. ច័ន្ទ–សុក្រ ក្រោយម៉ោង ៥ ល្ងាច និងចុងសប្តាហ៍">
             </div>
             <div class="wide">
-              <label class="form-label" for="cv-2">Upload your CV</label>
+              <label class="form-label" for="cv-2">បញ្ចូលឯកសារ CV របស់អ្នក</label>
               <input type="file" class="form-control cv-file" id="cv-2" name="CV file"
                 accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 aria-describedby="cvHint-2">
-              <small class="field-hint" id="cvHint-2">PDF, DOC or DOCX file.</small>
+              <small class="field-hint" id="cvHint-2">ឯកសារ PDF, DOC ឬ DOCX។</small>
             </div>
             <div class="wide">
-              <label class="form-label" for="msg-2">Why do you want this part-time job?</label>
+              <label class="form-label" for="msg-2">ហេតុអ្វីបានជាអ្នកចង់ធ្វើការងារភាគម៉ោងនេះ?</label>
               <textarea class="form-control" id="msg-2" name="Message" rows="3"
-                placeholder="Write a short message"></textarea>
+                placeholder="សរសេរសារខ្លីៗអំពីអ្នក"></textarea>
             </div>
           </div>
         </section>
@@ -985,8 +992,8 @@
       </div>
 
       <div class="apply-foot">
-        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
-        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>បោះបង់</button>
+        <button type="submit" class="btn btn-sm btn-apply">ផ្ញើពាក្យសុំ</button>
       </div>
     </form>
   </dialog>
@@ -1002,7 +1009,7 @@
           <div class="apply-cover">
             <i class="fa-solid fa-bread-slice" aria-hidden="true"></i>
             <div class="company-logo" aria-hidden="true"></div>
-            <span class="cover-pill"><i class="fa-solid fa-bread-slice" aria-hidden="true"></i> Food &amp; Service</span>
+            <span class="cover-pill"><i class="fa-solid fa-bread-slice" aria-hidden="true"></i> ម្ហូបអាហារ និងសេវាកម្ម</span>
           </div>
 
           <div class="apply-info">
@@ -1010,53 +1017,53 @@
             <p class="apply-company">Sweet Angkor Bakery</p>
 
             <ul class="apply-chips">
-              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $100–140 / month</li>
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $100–140 / ខែ</li>
               <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
-              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 18 hrs/week · Mornings</li>
-              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Battambang</li>
-              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 18 ម៉ោង/សប្តាហ៍ · ពេលព្រឹក</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> បាត់ដំបង</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> នៅការិយាល័យ</li>
             </ul>
 
-            <p class="apply-dates">Closing date <strong>12 Dec 2026</strong></p>
+            <p class="apply-dates">កាលបរិច្ឆេទបិទទទួលពាក្យ <strong>12 ធ្នូ ២០២៦</strong></p>
           </div>
         </section>
 
         <section class="apply-form" id="apply-fields-3" aria-labelledby="applyFormTitle-3">
-          <h4 class="apply-form-title" id="applyFormTitle-3">Your application</h4>
-          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+          <h4 class="apply-form-title" id="applyFormTitle-3">ពាក្យសុំការងាររបស់អ្នក</h4>
+          <p class="apply-form-note">ប្រអប់ដែលមានសញ្ញា <span class="req-mark" aria-hidden="true">*</span> ត្រូវតែបំពេញ។</p>
 
           <div class="apply-fields">
             <div>
-              <label class="form-label req" for="name-3">Full name</label>
-              <input type="text" class="form-control" id="name-3" name="Full name" placeholder="Your full name"
+              <label class="form-label req" for="name-3">ឈ្មោះពេញ</label>
+              <input type="text" class="form-control" id="name-3" name="Full name" placeholder="បញ្ចូលឈ្មោះពេញរបស់អ្នក"
                 autocomplete="name" required>
             </div>
             <div>
-              <label class="form-label req" for="email-3">Email</label>
+              <label class="form-label req" for="email-3">អ៊ីមែល</label>
               <input type="email" class="form-control" id="email-3" name="Email" placeholder="you@email.com"
                 autocomplete="email" required>
             </div>
             <div>
-              <label class="form-label req" for="phone-3">Phone</label>
+              <label class="form-label req" for="phone-3">លេខទូរស័ព្ទ</label>
               <input type="tel" class="form-control" id="phone-3" name="Phone" placeholder="012 345 678"
                 autocomplete="tel" required>
             </div>
             <div>
-              <label class="form-label" for="avail-3">Available days &amp; hours</label>
+              <label class="form-label" for="avail-3">ថ្ងៃ និងម៉ោងដែលអាចធ្វើការបាន</label>
               <input type="text" class="form-control" id="avail-3" name="Availability"
-                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+                placeholder="ឧ. ច័ន្ទ–សុក្រ ក្រោយម៉ោង ៥ ល្ងាច និងចុងសប្តាហ៍">
             </div>
             <div class="wide">
-              <label class="form-label" for="cv-3">Upload your CV</label>
+              <label class="form-label" for="cv-3">បញ្ចូលឯកសារ CV របស់អ្នក</label>
               <input type="file" class="form-control cv-file" id="cv-3" name="CV file"
                 accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 aria-describedby="cvHint-3">
-              <small class="field-hint" id="cvHint-3">PDF, DOC or DOCX file.</small>
+              <small class="field-hint" id="cvHint-3">ឯកសារ PDF, DOC ឬ DOCX។</small>
             </div>
             <div class="wide">
-              <label class="form-label" for="msg-3">Why do you want this part-time job?</label>
+              <label class="form-label" for="msg-3">ហេតុអ្វីបានជាអ្នកចង់ធ្វើការងារភាគម៉ោងនេះ?</label>
               <textarea class="form-control" id="msg-3" name="Message" rows="3"
-                placeholder="Write a short message"></textarea>
+                placeholder="សរសេរសារខ្លីៗអំពីអ្នក"></textarea>
             </div>
           </div>
         </section>
@@ -1064,8 +1071,8 @@
       </div>
 
       <div class="apply-foot">
-        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
-        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>បោះបង់</button>
+        <button type="submit" class="btn btn-sm btn-apply">ផ្ញើពាក្យសុំ</button>
       </div>
     </form>
   </dialog>
@@ -1081,7 +1088,7 @@
           <div class="apply-cover">
             <i class="fa-solid fa-bag-shopping" aria-hidden="true"></i>
             <div class="company-logo" aria-hidden="true"></div>
-            <span class="cover-pill"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> Retail &amp; Sales</span>
+            <span class="cover-pill"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i> លក់រាយ និងការលក់</span>
           </div>
 
           <div class="apply-info">
@@ -1089,53 +1096,53 @@
             <p class="apply-company">Metro Mart</p>
 
             <ul class="apply-chips">
-              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $110–170 / month</li>
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $110–170 / ខែ</li>
               <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
-              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 20 hrs/week · Flexible shifts</li>
-              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Phnom Penh</li>
-              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 20 ម៉ោង/សប្តាហ៍ · បត់បែន shifts</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ភ្នំពេញ</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> នៅការិយាល័យ</li>
             </ul>
 
-            <p class="apply-dates">Closing date <strong>20 Nov 2026</strong></p>
+            <p class="apply-dates">កាលបរិច្ឆេទបិទទទួលពាក្យ <strong>20 វិច្ឆិកា ២០២៦</strong></p>
           </div>
         </section>
 
         <section class="apply-form" id="apply-fields-4" aria-labelledby="applyFormTitle-4">
-          <h4 class="apply-form-title" id="applyFormTitle-4">Your application</h4>
-          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+          <h4 class="apply-form-title" id="applyFormTitle-4">ពាក្យសុំការងាររបស់អ្នក</h4>
+          <p class="apply-form-note">ប្រអប់ដែលមានសញ្ញា <span class="req-mark" aria-hidden="true">*</span> ត្រូវតែបំពេញ។</p>
 
           <div class="apply-fields">
             <div>
-              <label class="form-label req" for="name-4">Full name</label>
-              <input type="text" class="form-control" id="name-4" name="Full name" placeholder="Your full name"
+              <label class="form-label req" for="name-4">ឈ្មោះពេញ</label>
+              <input type="text" class="form-control" id="name-4" name="Full name" placeholder="បញ្ចូលឈ្មោះពេញរបស់អ្នក"
                 autocomplete="name" required>
             </div>
             <div>
-              <label class="form-label req" for="email-4">Email</label>
+              <label class="form-label req" for="email-4">អ៊ីមែល</label>
               <input type="email" class="form-control" id="email-4" name="Email" placeholder="you@email.com"
                 autocomplete="email" required>
             </div>
             <div>
-              <label class="form-label req" for="phone-4">Phone</label>
+              <label class="form-label req" for="phone-4">លេខទូរស័ព្ទ</label>
               <input type="tel" class="form-control" id="phone-4" name="Phone" placeholder="012 345 678"
                 autocomplete="tel" required>
             </div>
             <div>
-              <label class="form-label" for="avail-4">Available days &amp; hours</label>
+              <label class="form-label" for="avail-4">ថ្ងៃ និងម៉ោងដែលអាចធ្វើការបាន</label>
               <input type="text" class="form-control" id="avail-4" name="Availability"
-                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+                placeholder="ឧ. ច័ន្ទ–សុក្រ ក្រោយម៉ោង ៥ ល្ងាច និងចុងសប្តាហ៍">
             </div>
             <div class="wide">
-              <label class="form-label" for="cv-4">Upload your CV</label>
+              <label class="form-label" for="cv-4">បញ្ចូលឯកសារ CV របស់អ្នក</label>
               <input type="file" class="form-control cv-file" id="cv-4" name="CV file"
                 accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 aria-describedby="cvHint-4">
-              <small class="field-hint" id="cvHint-4">PDF, DOC or DOCX file.</small>
+              <small class="field-hint" id="cvHint-4">ឯកសារ PDF, DOC ឬ DOCX។</small>
             </div>
             <div class="wide">
-              <label class="form-label" for="msg-4">Why do you want this part-time job?</label>
+              <label class="form-label" for="msg-4">ហេតុអ្វីបានជាអ្នកចង់ធ្វើការងារភាគម៉ោងនេះ?</label>
               <textarea class="form-control" id="msg-4" name="Message" rows="3"
-                placeholder="Write a short message"></textarea>
+                placeholder="សរសេរសារខ្លីៗអំពីអ្នក"></textarea>
             </div>
           </div>
         </section>
@@ -1143,8 +1150,8 @@
       </div>
 
       <div class="apply-foot">
-        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
-        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>បោះបង់</button>
+        <button type="submit" class="btn btn-sm btn-apply">ផ្ញើពាក្យសុំ</button>
       </div>
     </form>
   </dialog>
@@ -1160,7 +1167,7 @@
           <div class="apply-cover">
             <i class="fa-solid fa-cash-register" aria-hidden="true"></i>
             <div class="company-logo" aria-hidden="true"></div>
-            <span class="cover-pill"><i class="fa-solid fa-cash-register" aria-hidden="true"></i> Retail &amp; Sales</span>
+            <span class="cover-pill"><i class="fa-solid fa-cash-register" aria-hidden="true"></i> លក់រាយ និងការលក់</span>
           </div>
 
           <div class="apply-info">
@@ -1168,53 +1175,53 @@
             <p class="apply-company">Fresh Mart</p>
 
             <ul class="apply-chips">
-              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $110–160 / month</li>
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $110–160 / ខែ</li>
               <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
-              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 20 hrs/week · Evenings</li>
-              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Siem Reap</li>
-              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 20 ម៉ោង/សប្តាហ៍ · ពេលល្ងាច</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> សៀមរាប</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> នៅការិយាល័យ</li>
             </ul>
 
-            <p class="apply-dates">Closing date <strong>30 Nov 2026</strong></p>
+            <p class="apply-dates">កាលបរិច្ឆេទបិទទទួលពាក្យ <strong>30 វិច្ឆិកា ២០២៦</strong></p>
           </div>
         </section>
 
         <section class="apply-form" id="apply-fields-5" aria-labelledby="applyFormTitle-5">
-          <h4 class="apply-form-title" id="applyFormTitle-5">Your application</h4>
-          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+          <h4 class="apply-form-title" id="applyFormTitle-5">ពាក្យសុំការងាររបស់អ្នក</h4>
+          <p class="apply-form-note">ប្រអប់ដែលមានសញ្ញា <span class="req-mark" aria-hidden="true">*</span> ត្រូវតែបំពេញ។</p>
 
           <div class="apply-fields">
             <div>
-              <label class="form-label req" for="name-5">Full name</label>
-              <input type="text" class="form-control" id="name-5" name="Full name" placeholder="Your full name"
+              <label class="form-label req" for="name-5">ឈ្មោះពេញ</label>
+              <input type="text" class="form-control" id="name-5" name="Full name" placeholder="បញ្ចូលឈ្មោះពេញរបស់អ្នក"
                 autocomplete="name" required>
             </div>
             <div>
-              <label class="form-label req" for="email-5">Email</label>
+              <label class="form-label req" for="email-5">អ៊ីមែល</label>
               <input type="email" class="form-control" id="email-5" name="Email" placeholder="you@email.com"
                 autocomplete="email" required>
             </div>
             <div>
-              <label class="form-label req" for="phone-5">Phone</label>
+              <label class="form-label req" for="phone-5">លេខទូរស័ព្ទ</label>
               <input type="tel" class="form-control" id="phone-5" name="Phone" placeholder="012 345 678"
                 autocomplete="tel" required>
             </div>
             <div>
-              <label class="form-label" for="avail-5">Available days &amp; hours</label>
+              <label class="form-label" for="avail-5">ថ្ងៃ និងម៉ោងដែលអាចធ្វើការបាន</label>
               <input type="text" class="form-control" id="avail-5" name="Availability"
-                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+                placeholder="ឧ. ច័ន្ទ–សុក្រ ក្រោយម៉ោង ៥ ល្ងាច និងចុងសប្តាហ៍">
             </div>
             <div class="wide">
-              <label class="form-label" for="cv-5">Upload your CV</label>
+              <label class="form-label" for="cv-5">បញ្ចូលឯកសារ CV របស់អ្នក</label>
               <input type="file" class="form-control cv-file" id="cv-5" name="CV file"
                 accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 aria-describedby="cvHint-5">
-              <small class="field-hint" id="cvHint-5">PDF, DOC or DOCX file.</small>
+              <small class="field-hint" id="cvHint-5">ឯកសារ PDF, DOC ឬ DOCX។</small>
             </div>
             <div class="wide">
-              <label class="form-label" for="msg-5">Why do you want this part-time job?</label>
+              <label class="form-label" for="msg-5">ហេតុអ្វីបានជាអ្នកចង់ធ្វើការងារភាគម៉ោងនេះ?</label>
               <textarea class="form-control" id="msg-5" name="Message" rows="3"
-                placeholder="Write a short message"></textarea>
+                placeholder="សរសេរសារខ្លីៗអំពីអ្នក"></textarea>
             </div>
           </div>
         </section>
@@ -1222,8 +1229,8 @@
       </div>
 
       <div class="apply-foot">
-        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
-        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>បោះបង់</button>
+        <button type="submit" class="btn btn-sm btn-apply">ផ្ញើពាក្យសុំ</button>
       </div>
     </form>
   </dialog>
@@ -1239,7 +1246,7 @@
           <div class="apply-cover">
             <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
             <div class="company-logo" aria-hidden="true"></div>
-            <span class="cover-pill"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i> Retail &amp; Sales</span>
+            <span class="cover-pill"><i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i> លក់រាយ និងការលក់</span>
           </div>
 
           <div class="apply-info">
@@ -1247,53 +1254,53 @@
             <p class="apply-company">Techzone</p>
 
             <ul class="apply-chips">
-              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $120–180 / month</li>
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $120–180 / ខែ</li>
               <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
-              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 16 hrs/week · Weekends</li>
-              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Phnom Penh</li>
-              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 16 ម៉ោង/សប្តាហ៍ · ចុងសប្តាហ៍</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ភ្នំពេញ</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> នៅការិយាល័យ</li>
             </ul>
 
-            <p class="apply-dates">Closing date <strong>15 Dec 2026</strong></p>
+            <p class="apply-dates">កាលបរិច្ឆេទបិទទទួលពាក្យ <strong>15 ធ្នូ ២០២៦</strong></p>
           </div>
         </section>
 
         <section class="apply-form" id="apply-fields-6" aria-labelledby="applyFormTitle-6">
-          <h4 class="apply-form-title" id="applyFormTitle-6">Your application</h4>
-          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+          <h4 class="apply-form-title" id="applyFormTitle-6">ពាក្យសុំការងាររបស់អ្នក</h4>
+          <p class="apply-form-note">ប្រអប់ដែលមានសញ្ញា <span class="req-mark" aria-hidden="true">*</span> ត្រូវតែបំពេញ។</p>
 
           <div class="apply-fields">
             <div>
-              <label class="form-label req" for="name-6">Full name</label>
-              <input type="text" class="form-control" id="name-6" name="Full name" placeholder="Your full name"
+              <label class="form-label req" for="name-6">ឈ្មោះពេញ</label>
+              <input type="text" class="form-control" id="name-6" name="Full name" placeholder="បញ្ចូលឈ្មោះពេញរបស់អ្នក"
                 autocomplete="name" required>
             </div>
             <div>
-              <label class="form-label req" for="email-6">Email</label>
+              <label class="form-label req" for="email-6">អ៊ីមែល</label>
               <input type="email" class="form-control" id="email-6" name="Email" placeholder="you@email.com"
                 autocomplete="email" required>
             </div>
             <div>
-              <label class="form-label req" for="phone-6">Phone</label>
+              <label class="form-label req" for="phone-6">លេខទូរស័ព្ទ</label>
               <input type="tel" class="form-control" id="phone-6" name="Phone" placeholder="012 345 678"
                 autocomplete="tel" required>
             </div>
             <div>
-              <label class="form-label" for="avail-6">Available days &amp; hours</label>
+              <label class="form-label" for="avail-6">ថ្ងៃ និងម៉ោងដែលអាចធ្វើការបាន</label>
               <input type="text" class="form-control" id="avail-6" name="Availability"
-                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+                placeholder="ឧ. ច័ន្ទ–សុក្រ ក្រោយម៉ោង ៥ ល្ងាច និងចុងសប្តាហ៍">
             </div>
             <div class="wide">
-              <label class="form-label" for="cv-6">Upload your CV</label>
+              <label class="form-label" for="cv-6">បញ្ចូលឯកសារ CV របស់អ្នក</label>
               <input type="file" class="form-control cv-file" id="cv-6" name="CV file"
                 accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 aria-describedby="cvHint-6">
-              <small class="field-hint" id="cvHint-6">PDF, DOC or DOCX file.</small>
+              <small class="field-hint" id="cvHint-6">ឯកសារ PDF, DOC ឬ DOCX។</small>
             </div>
             <div class="wide">
-              <label class="form-label" for="msg-6">Why do you want this part-time job?</label>
+              <label class="form-label" for="msg-6">ហេតុអ្វីបានជាអ្នកចង់ធ្វើការងារភាគម៉ោងនេះ?</label>
               <textarea class="form-control" id="msg-6" name="Message" rows="3"
-                placeholder="Write a short message"></textarea>
+                placeholder="សរសេរសារខ្លីៗអំពីអ្នក"></textarea>
             </div>
           </div>
         </section>
@@ -1301,8 +1308,8 @@
       </div>
 
       <div class="apply-foot">
-        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
-        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>បោះបង់</button>
+        <button type="submit" class="btn btn-sm btn-apply">ផ្ញើពាក្យសុំ</button>
       </div>
     </form>
   </dialog>
@@ -1318,7 +1325,7 @@
           <div class="apply-cover">
             <i class="fa-solid fa-book-open" aria-hidden="true"></i>
             <div class="company-logo" aria-hidden="true"></div>
-            <span class="cover-pill"><i class="fa-solid fa-book-open" aria-hidden="true"></i> Education</span>
+            <span class="cover-pill"><i class="fa-solid fa-book-open" aria-hidden="true"></i> អប់រំ</span>
           </div>
 
           <div class="apply-info">
@@ -1326,53 +1333,53 @@
             <p class="apply-company">Bright Minds Center</p>
 
             <ul class="apply-chips">
-              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $2.50–4 / hour</li>
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $2.50–4 / ម៉ោង</li>
               <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
-              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 12 hrs/week · Evenings</li>
-              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Phnom Penh</li>
-              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 12 ម៉ោង/សប្តាហ៍ · ពេលល្ងាច</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ភ្នំពេញ</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> នៅការិយាល័យ</li>
             </ul>
 
-            <p class="apply-dates">Closing date <strong>25 Nov 2026</strong></p>
+            <p class="apply-dates">កាលបរិច្ឆេទបិទទទួលពាក្យ <strong>25 វិច្ឆិកា ២០២៦</strong></p>
           </div>
         </section>
 
         <section class="apply-form" id="apply-fields-7" aria-labelledby="applyFormTitle-7">
-          <h4 class="apply-form-title" id="applyFormTitle-7">Your application</h4>
-          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+          <h4 class="apply-form-title" id="applyFormTitle-7">ពាក្យសុំការងាររបស់អ្នក</h4>
+          <p class="apply-form-note">ប្រអប់ដែលមានសញ្ញា <span class="req-mark" aria-hidden="true">*</span> ត្រូវតែបំពេញ។</p>
 
           <div class="apply-fields">
             <div>
-              <label class="form-label req" for="name-7">Full name</label>
-              <input type="text" class="form-control" id="name-7" name="Full name" placeholder="Your full name"
+              <label class="form-label req" for="name-7">ឈ្មោះពេញ</label>
+              <input type="text" class="form-control" id="name-7" name="Full name" placeholder="បញ្ចូលឈ្មោះពេញរបស់អ្នក"
                 autocomplete="name" required>
             </div>
             <div>
-              <label class="form-label req" for="email-7">Email</label>
+              <label class="form-label req" for="email-7">អ៊ីមែល</label>
               <input type="email" class="form-control" id="email-7" name="Email" placeholder="you@email.com"
                 autocomplete="email" required>
             </div>
             <div>
-              <label class="form-label req" for="phone-7">Phone</label>
+              <label class="form-label req" for="phone-7">លេខទូរស័ព្ទ</label>
               <input type="tel" class="form-control" id="phone-7" name="Phone" placeholder="012 345 678"
                 autocomplete="tel" required>
             </div>
             <div>
-              <label class="form-label" for="avail-7">Available days &amp; hours</label>
+              <label class="form-label" for="avail-7">ថ្ងៃ និងម៉ោងដែលអាចធ្វើការបាន</label>
               <input type="text" class="form-control" id="avail-7" name="Availability"
-                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+                placeholder="ឧ. ច័ន្ទ–សុក្រ ក្រោយម៉ោង ៥ ល្ងាច និងចុងសប្តាហ៍">
             </div>
             <div class="wide">
-              <label class="form-label" for="cv-7">Upload your CV</label>
+              <label class="form-label" for="cv-7">បញ្ចូលឯកសារ CV របស់អ្នក</label>
               <input type="file" class="form-control cv-file" id="cv-7" name="CV file"
                 accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 aria-describedby="cvHint-7">
-              <small class="field-hint" id="cvHint-7">PDF, DOC or DOCX file.</small>
+              <small class="field-hint" id="cvHint-7">ឯកសារ PDF, DOC ឬ DOCX។</small>
             </div>
             <div class="wide">
-              <label class="form-label" for="msg-7">Why do you want this part-time job?</label>
+              <label class="form-label" for="msg-7">ហេតុអ្វីបានជាអ្នកចង់ធ្វើការងារភាគម៉ោងនេះ?</label>
               <textarea class="form-control" id="msg-7" name="Message" rows="3"
-                placeholder="Write a short message"></textarea>
+                placeholder="សរសេរសារខ្លីៗអំពីអ្នក"></textarea>
             </div>
           </div>
         </section>
@@ -1380,8 +1387,8 @@
       </div>
 
       <div class="apply-foot">
-        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
-        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>បោះបង់</button>
+        <button type="submit" class="btn btn-sm btn-apply">ផ្ញើពាក្យសុំ</button>
       </div>
     </form>
   </dialog>
@@ -1397,7 +1404,7 @@
           <div class="apply-cover">
             <i class="fa-solid fa-calculator" aria-hidden="true"></i>
             <div class="company-logo" aria-hidden="true"></div>
-            <span class="cover-pill"><i class="fa-solid fa-calculator" aria-hidden="true"></i> Education</span>
+            <span class="cover-pill"><i class="fa-solid fa-calculator" aria-hidden="true"></i> អប់រំ</span>
           </div>
 
           <div class="apply-info">
@@ -1405,53 +1412,53 @@
             <p class="apply-company">LearnKH</p>
 
             <ul class="apply-chips">
-              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $3–5 / hour</li>
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $3–5 / ម៉ោង</li>
               <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
-              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 10 hrs/week · Flexible</li>
-              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Work from anywhere</li>
-              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> Remote</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 10 ម៉ោង/សប្តាហ៍ · បត់បែន</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ធ្វើការពីគ្រប់ទីកន្លែង</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> ពីចម្ងាយ</li>
             </ul>
 
-            <p class="apply-dates">Closing date <strong>10 Dec 2026</strong></p>
+            <p class="apply-dates">កាលបរិច្ឆេទបិទទទួលពាក្យ <strong>10 ធ្នូ ២០២៦</strong></p>
           </div>
         </section>
 
         <section class="apply-form" id="apply-fields-8" aria-labelledby="applyFormTitle-8">
-          <h4 class="apply-form-title" id="applyFormTitle-8">Your application</h4>
-          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+          <h4 class="apply-form-title" id="applyFormTitle-8">ពាក្យសុំការងាររបស់អ្នក</h4>
+          <p class="apply-form-note">ប្រអប់ដែលមានសញ្ញា <span class="req-mark" aria-hidden="true">*</span> ត្រូវតែបំពេញ។</p>
 
           <div class="apply-fields">
             <div>
-              <label class="form-label req" for="name-8">Full name</label>
-              <input type="text" class="form-control" id="name-8" name="Full name" placeholder="Your full name"
+              <label class="form-label req" for="name-8">ឈ្មោះពេញ</label>
+              <input type="text" class="form-control" id="name-8" name="Full name" placeholder="បញ្ចូលឈ្មោះពេញរបស់អ្នក"
                 autocomplete="name" required>
             </div>
             <div>
-              <label class="form-label req" for="email-8">Email</label>
+              <label class="form-label req" for="email-8">អ៊ីមែល</label>
               <input type="email" class="form-control" id="email-8" name="Email" placeholder="you@email.com"
                 autocomplete="email" required>
             </div>
             <div>
-              <label class="form-label req" for="phone-8">Phone</label>
+              <label class="form-label req" for="phone-8">លេខទូរស័ព្ទ</label>
               <input type="tel" class="form-control" id="phone-8" name="Phone" placeholder="012 345 678"
                 autocomplete="tel" required>
             </div>
             <div>
-              <label class="form-label" for="avail-8">Available days &amp; hours</label>
+              <label class="form-label" for="avail-8">ថ្ងៃ និងម៉ោងដែលអាចធ្វើការបាន</label>
               <input type="text" class="form-control" id="avail-8" name="Availability"
-                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+                placeholder="ឧ. ច័ន្ទ–សុក្រ ក្រោយម៉ោង ៥ ល្ងាច និងចុងសប្តាហ៍">
             </div>
             <div class="wide">
-              <label class="form-label" for="cv-8">Upload your CV</label>
+              <label class="form-label" for="cv-8">បញ្ចូលឯកសារ CV របស់អ្នក</label>
               <input type="file" class="form-control cv-file" id="cv-8" name="CV file"
                 accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 aria-describedby="cvHint-8">
-              <small class="field-hint" id="cvHint-8">PDF, DOC or DOCX file.</small>
+              <small class="field-hint" id="cvHint-8">ឯកសារ PDF, DOC ឬ DOCX។</small>
             </div>
             <div class="wide">
-              <label class="form-label" for="msg-8">Why do you want this part-time job?</label>
+              <label class="form-label" for="msg-8">ហេតុអ្វីបានជាអ្នកចង់ធ្វើការងារភាគម៉ោងនេះ?</label>
               <textarea class="form-control" id="msg-8" name="Message" rows="3"
-                placeholder="Write a short message"></textarea>
+                placeholder="សរសេរសារខ្លីៗអំពីអ្នក"></textarea>
             </div>
           </div>
         </section>
@@ -1459,8 +1466,8 @@
       </div>
 
       <div class="apply-foot">
-        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
-        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>បោះបង់</button>
+        <button type="submit" class="btn btn-sm btn-apply">ផ្ញើពាក្យសុំ</button>
       </div>
     </form>
   </dialog>
@@ -1476,7 +1483,7 @@
           <div class="apply-cover">
             <i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i>
             <div class="company-logo" aria-hidden="true"></div>
-            <span class="cover-pill"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i> Education</span>
+            <span class="cover-pill"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i> អប់រំ</span>
           </div>
 
           <div class="apply-info">
@@ -1484,53 +1491,53 @@
             <p class="apply-company">Sunrise School</p>
 
             <ul class="apply-chips">
-              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $100–150 / month</li>
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $100–150 / ខែ</li>
               <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
-              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 15 hrs/week · Afternoons</li>
-              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Battambang</li>
-              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 15 ម៉ោង/សប្តាហ៍ · ពេលរសៀល</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> បាត់ដំបង</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> នៅការិយាល័យ</li>
             </ul>
 
-            <p class="apply-dates">Closing date <strong>6 Dec 2026</strong></p>
+            <p class="apply-dates">កាលបរិច្ឆេទបិទទទួលពាក្យ <strong>6 ធ្នូ ២០២៦</strong></p>
           </div>
         </section>
 
         <section class="apply-form" id="apply-fields-9" aria-labelledby="applyFormTitle-9">
-          <h4 class="apply-form-title" id="applyFormTitle-9">Your application</h4>
-          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+          <h4 class="apply-form-title" id="applyFormTitle-9">ពាក្យសុំការងាររបស់អ្នក</h4>
+          <p class="apply-form-note">ប្រអប់ដែលមានសញ្ញា <span class="req-mark" aria-hidden="true">*</span> ត្រូវតែបំពេញ។</p>
 
           <div class="apply-fields">
             <div>
-              <label class="form-label req" for="name-9">Full name</label>
-              <input type="text" class="form-control" id="name-9" name="Full name" placeholder="Your full name"
+              <label class="form-label req" for="name-9">ឈ្មោះពេញ</label>
+              <input type="text" class="form-control" id="name-9" name="Full name" placeholder="បញ្ចូលឈ្មោះពេញរបស់អ្នក"
                 autocomplete="name" required>
             </div>
             <div>
-              <label class="form-label req" for="email-9">Email</label>
+              <label class="form-label req" for="email-9">អ៊ីមែល</label>
               <input type="email" class="form-control" id="email-9" name="Email" placeholder="you@email.com"
                 autocomplete="email" required>
             </div>
             <div>
-              <label class="form-label req" for="phone-9">Phone</label>
+              <label class="form-label req" for="phone-9">លេខទូរស័ព្ទ</label>
               <input type="tel" class="form-control" id="phone-9" name="Phone" placeholder="012 345 678"
                 autocomplete="tel" required>
             </div>
             <div>
-              <label class="form-label" for="avail-9">Available days &amp; hours</label>
+              <label class="form-label" for="avail-9">ថ្ងៃ និងម៉ោងដែលអាចធ្វើការបាន</label>
               <input type="text" class="form-control" id="avail-9" name="Availability"
-                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+                placeholder="ឧ. ច័ន្ទ–សុក្រ ក្រោយម៉ោង ៥ ល្ងាច និងចុងសប្តាហ៍">
             </div>
             <div class="wide">
-              <label class="form-label" for="cv-9">Upload your CV</label>
+              <label class="form-label" for="cv-9">បញ្ចូលឯកសារ CV របស់អ្នក</label>
               <input type="file" class="form-control cv-file" id="cv-9" name="CV file"
                 accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 aria-describedby="cvHint-9">
-              <small class="field-hint" id="cvHint-9">PDF, DOC or DOCX file.</small>
+              <small class="field-hint" id="cvHint-9">ឯកសារ PDF, DOC ឬ DOCX។</small>
             </div>
             <div class="wide">
-              <label class="form-label" for="msg-9">Why do you want this part-time job?</label>
+              <label class="form-label" for="msg-9">ហេតុអ្វីបានជាអ្នកចង់ធ្វើការងារភាគម៉ោងនេះ?</label>
               <textarea class="form-control" id="msg-9" name="Message" rows="3"
-                placeholder="Write a short message"></textarea>
+                placeholder="សរសេរសារខ្លីៗអំពីអ្នក"></textarea>
             </div>
           </div>
         </section>
@@ -1538,8 +1545,8 @@
       </div>
 
       <div class="apply-foot">
-        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
-        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>បោះបង់</button>
+        <button type="submit" class="btn btn-sm btn-apply">ផ្ញើពាក្យសុំ</button>
       </div>
     </form>
   </dialog>
@@ -1555,7 +1562,7 @@
           <div class="apply-cover">
             <i class="fa-solid fa-share-nodes" aria-hidden="true"></i>
             <div class="company-logo" aria-hidden="true"></div>
-            <span class="cover-pill"><i class="fa-solid fa-share-nodes" aria-hidden="true"></i> Online &amp; Admin</span>
+            <span class="cover-pill"><i class="fa-solid fa-share-nodes" aria-hidden="true"></i> អនឡាញ និងរដ្ឋបាល</span>
           </div>
 
           <div class="apply-info">
@@ -1563,53 +1570,53 @@
             <p class="apply-company">PixelPost</p>
 
             <ul class="apply-chips">
-              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $120–180 / month</li>
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $120–180 / ខែ</li>
               <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
-              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 15 hrs/week · Flexible</li>
-              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Work from anywhere</li>
-              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> Remote</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 15 ម៉ោង/សប្តាហ៍ · បត់បែន</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ធ្វើការពីគ្រប់ទីកន្លែង</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> ពីចម្ងាយ</li>
             </ul>
 
-            <p class="apply-dates">Closing date <strong>18 Dec 2026</strong></p>
+            <p class="apply-dates">កាលបរិច្ឆេទបិទទទួលពាក្យ <strong>18 ធ្នូ ២០២៦</strong></p>
           </div>
         </section>
 
         <section class="apply-form" id="apply-fields-10" aria-labelledby="applyFormTitle-10">
-          <h4 class="apply-form-title" id="applyFormTitle-10">Your application</h4>
-          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+          <h4 class="apply-form-title" id="applyFormTitle-10">ពាក្យសុំការងាររបស់អ្នក</h4>
+          <p class="apply-form-note">ប្រអប់ដែលមានសញ្ញា <span class="req-mark" aria-hidden="true">*</span> ត្រូវតែបំពេញ។</p>
 
           <div class="apply-fields">
             <div>
-              <label class="form-label req" for="name-10">Full name</label>
-              <input type="text" class="form-control" id="name-10" name="Full name" placeholder="Your full name"
+              <label class="form-label req" for="name-10">ឈ្មោះពេញ</label>
+              <input type="text" class="form-control" id="name-10" name="Full name" placeholder="បញ្ចូលឈ្មោះពេញរបស់អ្នក"
                 autocomplete="name" required>
             </div>
             <div>
-              <label class="form-label req" for="email-10">Email</label>
+              <label class="form-label req" for="email-10">អ៊ីមែល</label>
               <input type="email" class="form-control" id="email-10" name="Email" placeholder="you@email.com"
                 autocomplete="email" required>
             </div>
             <div>
-              <label class="form-label req" for="phone-10">Phone</label>
+              <label class="form-label req" for="phone-10">លេខទូរស័ព្ទ</label>
               <input type="tel" class="form-control" id="phone-10" name="Phone" placeholder="012 345 678"
                 autocomplete="tel" required>
             </div>
             <div>
-              <label class="form-label" for="avail-10">Available days &amp; hours</label>
+              <label class="form-label" for="avail-10">ថ្ងៃ និងម៉ោងដែលអាចធ្វើការបាន</label>
               <input type="text" class="form-control" id="avail-10" name="Availability"
-                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+                placeholder="ឧ. ច័ន្ទ–សុក្រ ក្រោយម៉ោង ៥ ល្ងាច និងចុងសប្តាហ៍">
             </div>
             <div class="wide">
-              <label class="form-label" for="cv-10">Upload your CV</label>
+              <label class="form-label" for="cv-10">បញ្ចូលឯកសារ CV របស់អ្នក</label>
               <input type="file" class="form-control cv-file" id="cv-10" name="CV file"
                 accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 aria-describedby="cvHint-10">
-              <small class="field-hint" id="cvHint-10">PDF, DOC or DOCX file.</small>
+              <small class="field-hint" id="cvHint-10">ឯកសារ PDF, DOC ឬ DOCX។</small>
             </div>
             <div class="wide">
-              <label class="form-label" for="msg-10">Why do you want this part-time job?</label>
+              <label class="form-label" for="msg-10">ហេតុអ្វីបានជាអ្នកចង់ធ្វើការងារភាគម៉ោងនេះ?</label>
               <textarea class="form-control" id="msg-10" name="Message" rows="3"
-                placeholder="Write a short message"></textarea>
+                placeholder="សរសេរសារខ្លីៗអំពីអ្នក"></textarea>
             </div>
           </div>
         </section>
@@ -1617,8 +1624,8 @@
       </div>
 
       <div class="apply-foot">
-        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
-        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>បោះបង់</button>
+        <button type="submit" class="btn btn-sm btn-apply">ផ្ញើពាក្យសុំ</button>
       </div>
     </form>
   </dialog>
@@ -1634,7 +1641,7 @@
           <div class="apply-cover">
             <i class="fa-solid fa-keyboard" aria-hidden="true"></i>
             <div class="company-logo" aria-hidden="true"></div>
-            <span class="cover-pill"><i class="fa-solid fa-keyboard" aria-hidden="true"></i> Online &amp; Admin</span>
+            <span class="cover-pill"><i class="fa-solid fa-keyboard" aria-hidden="true"></i> អនឡាញ និងរដ្ឋបាល</span>
           </div>
 
           <div class="apply-info">
@@ -1642,53 +1649,53 @@
             <p class="apply-company">OfficeLink</p>
 
             <ul class="apply-chips">
-              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $100–160 / month</li>
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $100–160 / ខែ</li>
               <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
-              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 20 hrs/week · Afternoons</li>
-              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Phnom Penh</li>
-              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> On-site</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 20 ម៉ោង/សប្តាហ៍ · ពេលរសៀល</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ភ្នំពេញ</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> នៅការិយាល័យ</li>
             </ul>
 
-            <p class="apply-dates">Closing date <strong>22 Nov 2026</strong></p>
+            <p class="apply-dates">កាលបរិច្ឆេទបិទទទួលពាក្យ <strong>22 វិច្ឆិកា ២០២៦</strong></p>
           </div>
         </section>
 
         <section class="apply-form" id="apply-fields-11" aria-labelledby="applyFormTitle-11">
-          <h4 class="apply-form-title" id="applyFormTitle-11">Your application</h4>
-          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+          <h4 class="apply-form-title" id="applyFormTitle-11">ពាក្យសុំការងាររបស់អ្នក</h4>
+          <p class="apply-form-note">ប្រអប់ដែលមានសញ្ញា <span class="req-mark" aria-hidden="true">*</span> ត្រូវតែបំពេញ។</p>
 
           <div class="apply-fields">
             <div>
-              <label class="form-label req" for="name-11">Full name</label>
-              <input type="text" class="form-control" id="name-11" name="Full name" placeholder="Your full name"
+              <label class="form-label req" for="name-11">ឈ្មោះពេញ</label>
+              <input type="text" class="form-control" id="name-11" name="Full name" placeholder="បញ្ចូលឈ្មោះពេញរបស់អ្នក"
                 autocomplete="name" required>
             </div>
             <div>
-              <label class="form-label req" for="email-11">Email</label>
+              <label class="form-label req" for="email-11">អ៊ីមែល</label>
               <input type="email" class="form-control" id="email-11" name="Email" placeholder="you@email.com"
                 autocomplete="email" required>
             </div>
             <div>
-              <label class="form-label req" for="phone-11">Phone</label>
+              <label class="form-label req" for="phone-11">លេខទូរស័ព្ទ</label>
               <input type="tel" class="form-control" id="phone-11" name="Phone" placeholder="012 345 678"
                 autocomplete="tel" required>
             </div>
             <div>
-              <label class="form-label" for="avail-11">Available days &amp; hours</label>
+              <label class="form-label" for="avail-11">ថ្ងៃ និងម៉ោងដែលអាចធ្វើការបាន</label>
               <input type="text" class="form-control" id="avail-11" name="Availability"
-                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+                placeholder="ឧ. ច័ន្ទ–សុក្រ ក្រោយម៉ោង ៥ ល្ងាច និងចុងសប្តាហ៍">
             </div>
             <div class="wide">
-              <label class="form-label" for="cv-11">Upload your CV</label>
+              <label class="form-label" for="cv-11">បញ្ចូលឯកសារ CV របស់អ្នក</label>
               <input type="file" class="form-control cv-file" id="cv-11" name="CV file"
                 accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 aria-describedby="cvHint-11">
-              <small class="field-hint" id="cvHint-11">PDF, DOC or DOCX file.</small>
+              <small class="field-hint" id="cvHint-11">ឯកសារ PDF, DOC ឬ DOCX។</small>
             </div>
             <div class="wide">
-              <label class="form-label" for="msg-11">Why do you want this part-time job?</label>
+              <label class="form-label" for="msg-11">ហេតុអ្វីបានជាអ្នកចង់ធ្វើការងារភាគម៉ោងនេះ?</label>
               <textarea class="form-control" id="msg-11" name="Message" rows="3"
-                placeholder="Write a short message"></textarea>
+                placeholder="សរសេរសារខ្លីៗអំពីអ្នក"></textarea>
             </div>
           </div>
         </section>
@@ -1696,8 +1703,8 @@
       </div>
 
       <div class="apply-foot">
-        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
-        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>បោះបង់</button>
+        <button type="submit" class="btn btn-sm btn-apply">ផ្ញើពាក្យសុំ</button>
       </div>
     </form>
   </dialog>
@@ -1713,7 +1720,7 @@
           <div class="apply-cover">
             <i class="fa-solid fa-headset" aria-hidden="true"></i>
             <div class="company-logo" aria-hidden="true"></div>
-            <span class="cover-pill"><i class="fa-solid fa-headset" aria-hidden="true"></i> Online &amp; Admin</span>
+            <span class="cover-pill"><i class="fa-solid fa-headset" aria-hidden="true"></i> អនឡាញ និងរដ្ឋបាល</span>
           </div>
 
           <div class="apply-info">
@@ -1721,53 +1728,53 @@
             <p class="apply-company">ChatNow KH</p>
 
             <ul class="apply-chips">
-              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $120–180 / month</li>
+              <li class="is-pay"><i class="fa-solid fa-money-bill-wave" aria-hidden="true"></i> $120–180 / ខែ</li>
               <li><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Part-time</li>
-              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 20 hrs/week · Evening shifts</li>
-              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Work from anywhere</li>
-              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> Remote</li>
+              <li><i class="fa-solid fa-hourglass-half" aria-hidden="true"></i> 20 ម៉ោង/សប្តាហ៍ · Evening shifts</li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ធ្វើការពីគ្រប់ទីកន្លែង</li>
+              <li><i class="fa-solid fa-shuffle" aria-hidden="true"></i> ពីចម្ងាយ</li>
             </ul>
 
-            <p class="apply-dates">Closing date <strong>8 Dec 2026</strong></p>
+            <p class="apply-dates">កាលបរិច្ឆេទបិទទទួលពាក្យ <strong>8 ធ្នូ ២០២៦</strong></p>
           </div>
         </section>
 
         <section class="apply-form" id="apply-fields-12" aria-labelledby="applyFormTitle-12">
-          <h4 class="apply-form-title" id="applyFormTitle-12">Your application</h4>
-          <p class="apply-form-note">Fields marked <span class="req-mark" aria-hidden="true">*</span> are required.</p>
+          <h4 class="apply-form-title" id="applyFormTitle-12">ពាក្យសុំការងាររបស់អ្នក</h4>
+          <p class="apply-form-note">ប្រអប់ដែលមានសញ្ញា <span class="req-mark" aria-hidden="true">*</span> ត្រូវតែបំពេញ។</p>
 
           <div class="apply-fields">
             <div>
-              <label class="form-label req" for="name-12">Full name</label>
-              <input type="text" class="form-control" id="name-12" name="Full name" placeholder="Your full name"
+              <label class="form-label req" for="name-12">ឈ្មោះពេញ</label>
+              <input type="text" class="form-control" id="name-12" name="Full name" placeholder="បញ្ចូលឈ្មោះពេញរបស់អ្នក"
                 autocomplete="name" required>
             </div>
             <div>
-              <label class="form-label req" for="email-12">Email</label>
+              <label class="form-label req" for="email-12">អ៊ីមែល</label>
               <input type="email" class="form-control" id="email-12" name="Email" placeholder="you@email.com"
                 autocomplete="email" required>
             </div>
             <div>
-              <label class="form-label req" for="phone-12">Phone</label>
+              <label class="form-label req" for="phone-12">លេខទូរស័ព្ទ</label>
               <input type="tel" class="form-control" id="phone-12" name="Phone" placeholder="012 345 678"
                 autocomplete="tel" required>
             </div>
             <div>
-              <label class="form-label" for="avail-12">Available days &amp; hours</label>
+              <label class="form-label" for="avail-12">ថ្ងៃ និងម៉ោងដែលអាចធ្វើការបាន</label>
               <input type="text" class="form-control" id="avail-12" name="Availability"
-                placeholder="e.g. Mon–Fri after 5 PM, weekends">
+                placeholder="ឧ. ច័ន្ទ–សុក្រ ក្រោយម៉ោង ៥ ល្ងាច និងចុងសប្តាហ៍">
             </div>
             <div class="wide">
-              <label class="form-label" for="cv-12">Upload your CV</label>
+              <label class="form-label" for="cv-12">បញ្ចូលឯកសារ CV របស់អ្នក</label>
               <input type="file" class="form-control cv-file" id="cv-12" name="CV file"
                 accept=".pdf,.doc,.docx,application/pdf,application/msword,application/vnd.openxmlformats-officedocument.wordprocessingml.document"
                 aria-describedby="cvHint-12">
-              <small class="field-hint" id="cvHint-12">PDF, DOC or DOCX file.</small>
+              <small class="field-hint" id="cvHint-12">ឯកសារ PDF, DOC ឬ DOCX។</small>
             </div>
             <div class="wide">
-              <label class="form-label" for="msg-12">Why do you want this part-time job?</label>
+              <label class="form-label" for="msg-12">ហេតុអ្វីបានជាអ្នកចង់ធ្វើការងារភាគម៉ោងនេះ?</label>
               <textarea class="form-control" id="msg-12" name="Message" rows="3"
-                placeholder="Write a short message"></textarea>
+                placeholder="សរសេរសារខ្លីៗអំពីអ្នក"></textarea>
             </div>
           </div>
         </section>
@@ -1775,8 +1782,8 @@
       </div>
 
       <div class="apply-foot">
-        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>Cancel</button>
-        <button type="submit" class="btn btn-sm btn-apply">Submit application</button>
+        <button type="submit" class="btn btn-sm btn-cancel" formnovalidate>បោះបង់</button>
+        <button type="submit" class="btn btn-sm btn-apply">ផ្ញើពាក្យសុំ</button>
       </div>
     </form>
   </dialog>
@@ -1879,7 +1886,25 @@
     import * as bootstrap from './assets/vendor/bootstrap/js/bootstrap.bundle.js';
     window.bootstrap = bootstrap;
   </script>
+  <script>
+    (function () {
+      var btn = document.getElementById('markAllReadBtn');
+      var pill = document.getElementById('notiCountPill');
+      var badge = document.getElementById('notiBadge');
+      if (!btn) return;
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        document.querySelectorAll('.noti-menu .menu-item.unread').forEach(function (item) {
+          item.classList.remove('unread');
+        });
+        if (pill) pill.textContent = '0 ថ្មី';
+        if (badge) badge.style.display = 'none';
+        btn.disabled = true;
+        btn.style.opacity = '0.5';
+      });
+    })();
+  </script>
 </body>
-
 
 </html>
