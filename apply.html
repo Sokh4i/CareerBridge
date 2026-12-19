@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="assets/css/phallyka.css">
   <link rel="stylesheet" href="assets/css/navbar-footer.css">
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  
+  <link rel="stylesheet" href="assets/css/hover.css">
 
   <style>
     :root {
@@ -26,28 +26,72 @@
       --cb-muted: #50573c;
       --cb-border: hwb(201 25% 2%);
     }
+
+    /* ===== Scroll animations (content only: no navbar / footer) ===== */
+    [data-anim] {
+      opacity: 0;
+      transition: opacity .7s ease, transform .7s ease;
+      transition-delay: var(--anim-delay, 0s);
+      will-change: opacity, transform;
+    }
+
+    [data-anim="fade-up"] {
+      transform: translateY(40px);
+    }
+
+    [data-anim="fade-down"] {
+      transform: translateY(-40px);
+    }
+
+    [data-anim="fade-left"] {
+      transform: translateX(-40px);
+    }
+
+    [data-anim="fade-right"] {
+      transform: translateX(40px);
+    }
+
+    [data-anim="zoom-in"] {
+      transform: scale(.92);
+    }
+
+    [data-anim].in-view {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* Respect users who turn off motion */
+    @media (prefers-reduced-motion: reduce) {
+      [data-anim] {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+    }
   </style>
+</head>
 
 <body>
 
 
-  <!-- Top Announcement Bar -->
-  <div class="top-bar py-3">
-    <div class="container d-flex justify-content-between align-items-center">
-      <div>
-        <span class="badge theme-warning me-3">NEW</span>
-        <small>វេទិកាការងារ & អាហារូបករណ៍លេខ១ សម្រាប់និស្សិតកម្ពុជា 🎓</small>
-      </div>
-      <div class="d-none md:d-block">
-        <small><i class="fa-solid fa-graduation-cap me-1"></i> CareerBridge</small>
-      </div>
+       <!-- Top Announcement Bar -->
+    <div class="top-bar py-3">
+        <div class="container d-flex justify-content-between align-items-center">
+            <div>
+                <span class="badge theme-warning me-3">NEW</span>
+                <small>វេទិកាការងារ & អាហារូបករណ៍លេខ១ សម្រាប់និស្សិតកម្ពុជា 🎓</small>
+            </div>
+            <div class="d-none md:d-block">
+                <small><i class="fa-solid fa-graduation-cap me-1"></i> CareerBridge</small>
+            </div>
+        </div>
     </div>
-  </div>
-  <!-- Main Navigation Bar -->
+
+ <!-- Main Navigation Bar -->
     <nav class="navbar lg:navbar-expand sticky-top border-bottom">
         <div class="container">
             <!-- Brand Logo -->
-            <a class="navbar-brand d-flex align-items-center" href="index.html">
+            <a class="navbar-brand d-flex align-items-center" href="Home-Page.html">
                 <img class="logo" src="assets/img/Logo head.png" alt="CareerBridge">
             </a>
 
@@ -70,12 +114,12 @@
                     <ul class="navbar-nav m-auto lg:mb-0 mb-3 lg:align-items-center ">
 
                         <li class="nav-item">
-                            <a class="nav-link " aria-current="page" href="Home-Page.html">ទំព័រដើម</a>
+                            <a class="nav-link hvr-underline-from-center" aria-current="page" href="Home-Page.html">ទំព័រដើម</a>
                         </li>
 
                         <!-- Jobs Menu -->
                         <li class="nav-item">
-                            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu" aria-expanded="false">
                                 ការងារ (Jobs) <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
@@ -92,8 +136,8 @@
                         </li>
 
                         <!-- Scholarships Menu -->
-                        <li class="nav-item">
-                            <button class="nav-link active" type="button" data-bs-toggle="menu" aria-expanded="false">
+                        <li class="nav-item ">
+                            <button class="nav-link  active" type="button" data-bs-toggle="menu" aria-expanded="false">
                                 អាហារូបករណ៍ <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
@@ -101,7 +145,7 @@
                                     <i class="fa-solid fa-graduation-cap me-3 fg-warning"></i>អាហារូបករណ៍ទូទៅ (All Scholarships)</a>
                                 <a class="menu-item" href="local.html"><i
                                         class="fa-solid fa-flag me-3 fg-danger"></i>អាហារូបករណ៍ក្នុងប្រទេស
-                                        (Local)</a>
+                                    (Local)</a>
                                 <a class="menu-item" href="international.html"><i
                                         class="fa-solid fa-globe me-3 fg-primary"></i>អាហារូបករណ៍ក្រៅប្រទេស
                                     (International)</a>
@@ -109,31 +153,29 @@
                             </div>
                         </li>
 
-
                         <!-- Career Resources Menu -->
                         <li class="nav-item">
-                            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
+                            <button class="nav-link hvr-underline-from-center" type="button" data-bs-toggle="menu" aria-expanded="false">
                                 ឯកសារផ្សេងៗ <i class="fa-solid fa-chevron-down ms-1 small"></i>
                             </button>
                             <div class="menu" data-bs-theme="light">
-                                <a class="menu-item" href="Cv-Cover-Letter.html"><i
-                                        class="fa-solid fa-file-lines me-3 fg-primary"></i>គន្លឹះសរសេរ CV & Cover
-                                    Letter</a>
-                                <a class="menu-item" href="CV-Templates.html"><i
+                                <a class="menu-item" href="Cv-Cover-letter.html"><i
+                                        class="fa-solid fa-file-lines me-3 fg-primary"></i>គន្លឹះសរសេរ CV & ពាក្យការងារ</a>
+                                <a class="menu-item" href="Cv-Cover-letter.html"><i
                                         class="fa-solid fa-download me-3 fg-success"></i>ទាញយក CV Templates
                                     ឥតគិតថ្លៃ</a>
-                                <a class="menu-item" href="Job-Interview-Tips.html"><i
+                                <a class="menu-item" href="Interview-Tips.html"><i
                                         class="fa-solid fa-comments me-3 fg-warning"></i>គន្លឹះសម្ភាសន៍ការងារ</a>
 
                             </div>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link" href="Contact.html">ទំនាក់ទំនង</a>
+                            <a class="nav-link hvr-underline-from-center" href="contact.html">ទំនាក់ទំនង</a>
                         </li>
+
                         <li class="nav-item">
-                            <a class="nav-link hvr-underline-from-center " aria-current="page"
-                                href="about.html">អំពីយើង</a>
+                            <a class="nav-link hvr-underline-from-center" href="about.html">អំពីយើង</a>
                         </li>
                     </ul>
 
@@ -199,7 +241,7 @@
                                             </p>
                                         </div>
                                     </a>
-                                    <!-- Alert 3: Deadline Alert -->
+                                     <!-- Alert 3: Deadline Alert -->
                                     <a class="menu-item p-5 unread d-flex align-items-start gap-5" href="#">
                                         <div
                                             class="noti-icon bg-subtle-warning fg-emphasis-warning rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
@@ -219,7 +261,7 @@
                                 </div>
 
                                 <div class="noti-footer text-center p-3 bg-1 border-top">
-                                    <a href="applications.html"
+                                    <a href="Profile.html"
                                         class="fg-primary fw-semibold text-decoration-none small">
                                         មើលប្រវត្តិដាក់ពាក្យទាំងអស់ <i class="fa-solid fa-arrow-right ms-1"></i>
                                     </a>
@@ -237,20 +279,17 @@
                             </button>
                             <!-- User list Menu  -->
                             <div class="menu user-menu shadow-lg" aria-labelledby="userDropdown">
-                                <a class="menu-item" href="#"><i
+                                <a class="menu-item" href="Profile.html"><i
                                         class="fa-regular fa-user me-3 fg-primary"></i>ព័ត៌មានផ្ទាល់ខ្លួន</a>
-                                <a class="menu-item" href="#"><i
+                                <a class="menu-item" href="settings.html"><i
                                         class="fa-solid fa-gear me-3 fg-secondary"></i>ការកំណត់</a>
+                                <a class="menu-item" href="Home-Page-dark.html" data-theme-toggle><i class="fa-solid fa-moon me-3 fg-secondary"></i><span>ងងឹត (Dark mode)</span></a>
                                 <hr class="menu-divider">
-                                <a class="menu-item" href="#"><i
-                                        class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
+                                <a class="menu-item" href="#" data-bs-toggle="dialog" data-bs-target="#logoutDialog">
+                                <i  class="fa-solid fa-right-from-bracket me-3 fg-danger"></i>ចាកចេញ</a>
                             </div>
                         </div>
 
-                        <!-- Auth Action Buttons -->
-                        <!-- <div class="d-flex align-items-center gap-3">
-
-                        </div> -->
                     </div>
                 </div>
             </dialog>
@@ -263,7 +302,7 @@
   <header class="sch-hero-appli">
     <div class="blur"></div>
     <div class="container" style="max-width: 900px;">
-      <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-3">
+      <div class="d-flex flex-wrap align-items-center justify-content-between gap-3 mb-3" data-anim="fade-down">
         <span class="cb-eyebrow ">
           <i class="fa-solid fa-graduation-cap"></i> APPLICATION FORM
         </span>
@@ -271,15 +310,15 @@
           <i class="fa-solid fa-arrow-left me-2"></i>ត្រឡប់ទៅជ្រើសរើស
         </a>
       </div>
-      <h1 class="fw-bold display-6 ">ទម្រង់ដាក់ពាក្យអាហារូបករណ៍</h1>
-      <p class="mb-4" style="color: var(--cb-surface-low);">
+      <h1 class="fw-bold display-6 " data-anim="fade-up" style="--anim-delay:.1s">ទម្រង់ដាក់ពាក្យអាហារូបករណ៍</h1>
+      <p class="mb-4" style="color: var(--cb-surface-low); --anim-delay:.2s;" data-anim="fade-up">
         សូមបំពេញព័ត៌មានរបស់អ្នកឱ្យបានត្រឹមត្រូវ និងពិនិត្យម្តងទៀតមុនពេលដាក់ស្នើ។
       </p>
 
 
       <!-- 3-Step Section Strip -->
       <div class="row g-3">
-        <div class="col-md-4">
+        <div class="col-md-4" data-anim="zoom-in" style="--anim-delay:.25s">
           <a href="#personal-info" class="cb-step-pill active d-flex align-items-center gap-3">
             <span class="cb-step-num">1</span>
             <div>
@@ -288,7 +327,7 @@
             </div>
           </a>
         </div>
-        <div class="col-md-4">
+        <div class="col-md-4" data-anim="zoom-in" style="--anim-delay:.35s">
           <a href="#academic-info" class="cb-step-pill d-flex align-items-center gap-3">
             <span class="cb-step-num">2</span>
             <div>
@@ -297,7 +336,7 @@
             </div>
           </a>
         </div>
-        <div class="col-md-4">
+        <div class="col-md-4" data-anim="zoom-in" style="--anim-delay:.45s">
           <a href="#documents-info" class="cb-step-pill d-flex align-items-center gap-3">
             <span class="cb-step-num">3</span>
             <div>
@@ -321,7 +360,7 @@
       <form id="applyForm" action="#" method="post" class="d-flex flex-column gap-4">
 
         <!-- Section 1: Personal Info -->
-        <section id="personal-info" class="cb-card">
+        <section id="personal-info" class="cb-card" data-anim="fade-up">
           <div class="cb-card-header d-flex justify-content-between align-items-start gap-3">
             <div>
               <h2 class="fs-4 fw-bold mb-1">ព័ត៌មានផ្ទាល់ខ្លួន</h2>
@@ -351,7 +390,7 @@
         </section>
 
         <!-- Section 2: Scholarship & Academic -->
-        <section id="academic-info" class="cb-card">
+        <section id="academic-info" class="cb-card" data-anim="fade-up">
           <div class="cb-card-header d-flex justify-content-between align-items-start gap-3">
             <div>
               <h2 class="fs-4 fw-bold mb-1">ប្រវត្តិសិក្សា និងអាហារូបករណ៍</h2>
@@ -401,7 +440,7 @@
         </section>
 
         <!-- Section 3: Motivation & Attachments -->
-        <section id="documents-info" class="cb-card">
+        <section id="documents-info" class="cb-card" data-anim="fade-up">
           <div class="cb-card-header d-flex justify-content-between align-items-start gap-3">
             <div>
               <h2 class="fs-4 fw-bold mb-1">គោលបំណង និងឯកសារភ្ជាប់</h2>
@@ -580,7 +619,8 @@
 
 
 
-  <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script type="module"
+    src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script>
     const successDialog = document.getElementById('successDialog');
@@ -601,8 +641,42 @@
     });
   </script>
 
+  <!-- Scroll animations (only elements with data-anim) -->
+  <script>
+    (() => {
+      const animEls = document.querySelectorAll('[data-anim]');
 
+      // Once an element has finished animating, drop the animation
+      // attributes so its own hover/transition styles work normally again.
+      const finish = el => {
+        const onEnd = e => {
+          if (e.target !== el || e.propertyName !== 'opacity') return;
+          el.removeEventListener('transitionend', onEnd);
+          el.removeAttribute('data-anim');
+          el.classList.remove('in-view');
+          el.style.removeProperty('--anim-delay');
+        };
+        el.addEventListener('transitionend', onEnd);
+      };
 
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver((entries, obs) => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              finish(entry.target);
+              entry.target.classList.add('in-view');
+              obs.unobserve(entry.target);   // animate once only
+            }
+          });
+        }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+        animEls.forEach(el => io.observe(el));
+      } else {
+        // Old browsers: just show everything
+        animEls.forEach(el => el.classList.add('in-view'));
+      }
+    })();
+  </script>
 
 </body>
 
