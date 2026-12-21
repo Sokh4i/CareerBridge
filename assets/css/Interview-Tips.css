@@ -26,6 +26,19 @@ html {
     /* keeps anchor targets clear of the sticky navbar */
 }
 
+/* Keep active and inactive navbar items aligned consistently (including dropdown chevrons) */
+.navbar .navbar-nav .nav-item .nav-link,
+.navbar .navbar-nav .nav-item.active .nav-link {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.navbar .navbar-nav .nav-item .nav-link i.fa-chevron-down,
+.navbar .navbar-nav .nav-item.active .nav-link i.fa-chevron-down {
+    vertical-align: middle;
+    line-height: 1;
+}
+
 .it-page {
     font-family: "Kantumruy Pro", "Inter", system-ui, sans-serif;
     color: var(--tp-text);
