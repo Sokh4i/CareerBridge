@@ -1646,7 +1646,12 @@ Photography</textarea></label>
 
     <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
     <script>
-        AOS.init();
+        AOS.init({
+            duration: 650,
+            easing: 'ease-out-cubic',
+            once: true,
+            offset: 80
+        });
     </script>
 
 </body>
