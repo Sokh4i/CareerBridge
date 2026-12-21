@@ -447,7 +447,7 @@
 
     <!-- ============ CTA ============ -->
     <div class="container">
-        <div class="it-cta" data-aos="zoom-in" >
+        <div class="it-cta" data-aos="zoom-in">
             <div>
                 <h3>ត្រៀមខ្លួនដាក់ពាក្យហើយឬនៅ?</h3>
                 <p>ទាញយកគំរូ CV ឥតគិតថ្លៃ ឬស្វែងរកឱកាសដែលសមនឹងអ្នក។</p>
@@ -1089,9 +1089,13 @@
 </script>
 <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
 <script>
-    AOS.init();
+    AOS.init({
+        duration: 650,
+        easing: 'ease-out-cubic',
+        once: true,
+        offset: 80
+    });
 </script>
-
 </body>
 
 </html>
