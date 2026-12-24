@@ -267,7 +267,7 @@
         <span aria-hidden="true">/</span>
         <span>ការងារ</span>
         <span aria-hidden="true">/</span>
-        <span aria-current="page">ការងារភាគម៉ោង</span>
+        <span aria-current="page">ការងារក្រៅម៉ោង</span>
       </nav>
       <h1 class="tp-title">ស្វែងរកការងារភាគម៉ោងដែលសមនឹងអ្នក</h1>
       <p class="tp-lead">
@@ -1908,6 +1908,39 @@
             });
         })();
     </script>
+  <!-- Apply success dialog -->
+  <dialog id="applySuccessDialog" lang="km" aria-labelledby="applySuccessTitle" aria-describedby="applySuccessText">
+    <div class="ok-icon" aria-hidden="true"><i class="fa-solid fa-circle-check"></i></div>
+    <h4 id="applySuccessTitle">ដាក់ពាក្យបានជោគជ័យ!</h4>
+    <p id="applySuccessText">ពាក្យសុំការងាររបស់អ្នកត្រូវបានបញ្ជូនរួចរាល់ហើយ។ សូមរង់ចាំការទាក់ទងពីផ្នែកធនធានមនុស្ស។</p>
+    <form method="dialog">
+      <button type="submit" autofocus>យល់ព្រម</button>
+    </form>
+  </dialog>
+
+  <style>
+    #applySuccessDialog { width: min(420px, calc(100% - 2rem)); margin: auto; padding: 2.25rem 1.75rem; border: 0; border-radius: 22px; background: #fff; color: #344054; text-align: center; font-family: "Kantumruy Pro", sans-serif; line-height: 1.8; box-shadow: 0 30px 70px -30px rgba(20, 33, 61, .7); }
+    #applySuccessDialog::backdrop { background: rgba(20, 33, 61, .62); }
+    #applySuccessDialog .ok-icon { font-size: 3.5rem; line-height: 1; color: #1a7f4b; margin-bottom: 1rem; }
+    #applySuccessDialog h4 { margin: 0 0 .75rem; font-weight: 700; line-height: 1.6; color: #14213d; }
+    #applySuccessDialog p { margin: 0 0 1.5rem; }
+    #applySuccessDialog button { padding: .6rem 2.5rem; border: 0; border-radius: 99px; background: #1f5fbf; color: #fff; font: inherit; font-weight: 700; cursor: pointer; }
+  </style>
+
+  <script>
+    // Runs only when the required fields are valid and the send button is pressed
+    document.addEventListener('submit', function (event) {
+      var dialog = event.target.closest('.apply-dialog');
+      var button = event.submitter;
+      if (!dialog || !button || !button.classList.contains('btn-apply')) return;
+
+      event.preventDefault();
+      if (window.bootstrap) bootstrap.Dialog.getOrCreateInstance(dialog).hide();
+      else dialog.close();
+      event.target.reset();
+      document.getElementById('applySuccessDialog').showModal();
+    });
+  </script>
 </body>
 
 </html>
