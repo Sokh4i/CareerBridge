@@ -852,12 +852,22 @@
                     <input type="password" class="form-control" placeholder="••••••••" required>
                 </div>
                 <button type="submit"
-                    class="btn-solid theme-primary w-100 py-3 rounded-5 fw-bold mb-5" data>Register</button>
+                    class="btn-solid theme-primary w-100 py-3 rounded-5 fw-bold mb-5" data-bs-toggle="dialog" data-bs-target="#registerSuccessDialog">Register</button>
             </form>
             <small class="fg-secondary">មានគណនីរួចហើយ?
                 <a href="#" data-bs-toggle="dialog" data-bs-target="#loginDialog"
                     data-bs-dismiss="dialog">ចូលប្រព័ន្ធ</a>
             </small>
+        </div>
+    </dialog>
+     <!-- Register success -->
+    <dialog class="dialog rounded-6 border-0" id="registerSuccessDialog" data-bs-theme="light">
+        <div class="dialog-body p-7 text-center">
+            <div class="mb-4 text-success" style="font-size:3rem"><i class="fa-solid fa-circle-check"></i></div>
+            <h4 class="fw-bold mb-3">ចុះឈ្មោះបានជោគជ័យ!</h4>
+            <p class="fg-secondary small mb-7">អ្នកបានចុះឈ្មោះរួចរាល់។ សូមពិនិត្យមើលអ៊ីម៉ែលរបស់អ្នកដើម្បីផ្ទៀងផ្ទាត់គណនី!</p>
+            <button type="button" class="btn-solid theme-primary w-100 py-3 rounded-5 fw-bold mb-5"
+                data-bs-toggle="dialog" data-bs-target="#loginDialog" data-bs-dismiss="dialog">ចូលប្រើប្រាស់ (Log In)</button>
         </div>
     </dialog>
     <script type="module">
